@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrr}
+\hline
+Task & Accuracy & Kappa & Macro F1 & ITR 3.0 s & ITR 4.5 s & Holm sig. \\
+\hline
+4class & 0.637 $\pm$ 0.146 & 0.515 $\pm$ 0.195 & 0.613 $\pm$ 0.164 & 10.78 $\pm$ 6.92 & 7.18 $\pm$ 4.61 & 9/9 \\
+left_right & 0.827 $\pm$ 0.163 & 0.654 $\pm$ 0.325 & 0.822 $\pm$ 0.170 & 9.02 $\pm$ 6.41 & 6.02 $\pm$ 4.27 & 9/9 \\
+\hline
+\end{tabular}
+
+% ITR 3.0 s uses the epoch length only (2.5--5.5 s after STI).
+% ITR 4.5 s uses 3.5 s from the cue to the end of the window plus a 1.0 s pause.
+% Processing time is excluded from both ITR columns and is logged separately.

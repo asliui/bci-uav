@@ -1,0 +1,6 @@
+within_subject_T_to_E is the only configuration-selection evaluation on E.
+The configuration was chosen from session T before this point.
+4class: {'task': '4class', 'pipeline': 'csp_lda', 'bands': '8-30', 'tmin': 2.5, 'tmax': 5.5, 'n_components': 6, 'csp_reg': 'ledoit_wolf'}
+left_right: {'task': 'left_right', 'pipeline': 'fbcsp_svm', 'bands': '4-8;8-12;12-16;16-20;20-24;24-28;28-32;32-36', 'tmin': 2.5, 'tmax': 5.5, 'n_components': 6, 'csp_reg': 'empirical'}
+LOSO is a separate secondary protocol and was not used to choose the configuration.
+Artifact flags stay in every test set.

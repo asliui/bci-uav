@@ -1,0 +1,11 @@
+# Direct dependencies for the MI-BCI experiments.
+# Interpreter: Python 3.11.9 (venv in .venv).
+mne==1.13.2
+moabb==1.7.2
+scikit-learn==1.9.1
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.2
+matplotlib==3.11.2
+pygame==2.6.1
+pyriemann==0.12

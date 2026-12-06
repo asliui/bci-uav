@@ -1,0 +1,73 @@
+subject,session,class_code,class_name,n_trials,n_flagged,removed_from_training_if_secondary,removed_from_test
+1,T,1,left hand,72,3,3,0
+1,T,2,right hand,72,3,3,0
+1,T,3,feet,72,4,4,0
+1,T,4,tongue,72,5,5,0
+2,T,1,left hand,72,5,5,0
+2,T,2,right hand,72,3,3,0
+2,T,3,feet,72,6,6,0
+2,T,4,tongue,72,4,4,0
+3,T,1,left hand,72,3,3,0
+3,T,2,right hand,72,4,4,0
+3,T,3,feet,72,6,6,0
+3,T,4,tongue,72,5,5,0
+4,T,1,left hand,72,10,10,0
+4,T,2,right hand,72,5,5,0
+4,T,3,feet,72,5,5,0
+4,T,4,tongue,72,6,6,0
+5,T,1,left hand,72,9,9,0
+5,T,2,right hand,72,6,6,0
+5,T,3,feet,72,6,6,0
+5,T,4,tongue,72,5,5,0
+6,T,1,left hand,72,16,16,0
+6,T,2,right hand,72,15,15,0
+6,T,3,feet,72,23,23,0
+6,T,4,tongue,72,15,15,0
+7,T,1,left hand,72,5,5,0
+7,T,2,right hand,72,6,6,0
+7,T,3,feet,72,5,5,0
+7,T,4,tongue,72,1,1,0
+8,T,1,left hand,72,6,6,0
+8,T,2,right hand,72,6,6,0
+8,T,3,feet,72,8,8,0
+8,T,4,tongue,72,4,4,0
+9,T,1,left hand,72,19,19,0
+9,T,2,right hand,72,9,9,0
+9,T,3,feet,72,11,11,0
+9,T,4,tongue,72,12,12,0
+1,E,1,left hand,72,1,1,0
+1,E,2,right hand,72,2,2,0
+1,E,3,feet,72,3,3,0
+1,E,4,tongue,72,1,1,0
+2,E,1,left hand,72,1,1,0
+2,E,2,right hand,72,1,1,0
+2,E,3,feet,72,3,3,0
+2,E,4,tongue,72,0,0,0
+3,E,1,left hand,72,5,5,0
+3,E,2,right hand,72,2,2,0
+3,E,3,feet,72,4,4,0
+3,E,4,tongue,72,4,4,0
+4,E,1,left hand,72,13,13,0
+4,E,2,right hand,72,15,15,0
+4,E,3,feet,72,13,13,0
+4,E,4,tongue,72,19,19,0
+5,E,1,left hand,72,2,2,0
+5,E,2,right hand,72,7,7,0
+5,E,3,feet,72,0,0,0
+5,E,4,tongue,72,3,3,0
+6,E,1,left hand,72,19,19,0
+6,E,2,right hand,72,17,17,0
+6,E,3,feet,72,18,18,0
+6,E,4,tongue,72,19,19,0
+7,E,1,left hand,72,1,1,0
+7,E,2,right hand,72,3,3,0
+7,E,3,feet,72,1,1,0
+7,E,4,tongue,72,6,6,0
+8,E,1,left hand,72,6,6,0
+8,E,2,right hand,72,4,4,0
+8,E,3,feet,72,3,3,0
+8,E,4,tongue,72,4,4,0
+9,E,1,left hand,72,7,7,0
+9,E,2,right hand,72,7,7,0
+9,E,3,feet,72,3,3,0
+9,E,4,tongue,72,7,7,0

@@ -1,0 +1,19 @@
+subject,session,file,readable,sfreq_hz,n_runs,n_non_mi_runs,n_mi_runs,mat_channel_count,trials_left_hand,trials_right_hand,trials_feet,trials_tongue,total_trials,artifacts_total,artifacts_left_hand,artifacts_right_hand,artifacts_feet,artifacts_tongue,nan_count,inf_count,unexpected_shapes,invalid_labels,non_mi_durations_s,notes
+1,T,A01T.mat,True,250.0,9,3,6,25,72,72,72,72,288,15,3,3,4,5,0,0,none,none,118.732;80.688;165.852,
+1,E,A01E.mat,True,250.0,9,3,6,25,72,72,72,72,288,7,1,2,3,1,0,0,none,none,137.164;137.836;148.16,structural_only
+2,T,A02T.mat,True,250.0,9,3,6,25,72,72,72,72,288,18,5,3,6,4,0,0,none,none,126.052;103.956;153.828,
+2,E,A02E.mat,True,250.0,9,3,6,25,72,72,72,72,288,5,1,1,3,0,0,0,none,none,91.604;92.46;141.76,structural_only
+3,T,A03T.mat,True,250.0,9,3,6,25,72,72,72,72,288,18,3,4,6,5,0,0,none,none,94.88;135.488;86.912,
+3,E,A03E.mat,True,250.0,9,3,6,25,72,72,72,72,288,15,5,2,4,4,0,0,none,none,79.536;103.62;87.104,structural_only
+4,T,A04T.mat,True,250.0,7,1,6,25,72,72,72,72,288,26,10,5,5,6,0,0,none,none,79.62,"non_mi_runs=1; durations_s=[79.62]; mi_runs=6; mi_trial_counts=[48, 48, 48, 48, 48, 48]"
+4,E,A04E.mat,True,250.0,9,3,6,25,72,72,72,72,288,60,13,15,13,19,0,0,none,none,97.064;85.036;133.248,structural_only
+5,T,A05T.mat,True,250.0,9,3,6,25,72,72,72,72,288,26,9,6,6,5,0,0,none,none,120.556;152.484;146.6,
+5,E,A05E.mat,True,250.0,9,3,6,25,72,72,72,72,288,12,2,7,0,3,0,0,none,none,126.356;108.92;159.336,structural_only
+6,T,A06T.mat,True,250.0,9,3,6,25,72,72,72,72,288,69,16,15,23,15,0,0,none,none,116.736;124.044;150.3,
+6,E,A06E.mat,True,250.0,9,3,6,25,72,72,72,72,288,73,19,17,18,19,0,0,none,none,102.456;94.248;143.948,structural_only
+7,T,A07T.mat,True,250.0,9,3,6,25,72,72,72,72,288,17,5,6,5,1,0,0,none,none,108.68;142.424;148.34,
+7,E,A07E.mat,True,250.0,9,3,6,25,72,72,72,72,288,11,1,3,1,6,0,0,none,none,108.644;109.932;149.124,structural_only
+8,T,A08T.mat,True,250.0,9,3,6,25,72,72,72,72,288,24,6,6,8,4,0,0,none,none,122.284;107.976;145.98,
+8,E,A08E.mat,True,250.0,9,3,6,25,72,72,72,72,288,17,6,4,3,4,0,0,none,none,131.16;143.16;152.008,structural_only
+9,T,A09T.mat,True,250.0,9,3,6,25,72,72,72,72,288,51,19,9,11,12,0,0,none,none,123.512;93.216;151.744,
+9,E,A09E.mat,True,250.0,9,3,6,25,72,72,72,72,288,24,7,7,3,7,0,0,none,none,103.232;108.076;164.244,structural_only

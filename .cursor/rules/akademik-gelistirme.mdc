@@ -1,0 +1,34 @@
+---
+description: Akademik proje geliştirme ve kod öğrenme kuralları
+alwaysApply: true
+---
+
+# Akademik Geliştirme Kuralları
+
+Bu proje bir üniversite akademik araştırma projesidir.
+Amaç yalnızca çalışan kod üretmek değil, öğrencinin
+yazılan kodu ve kullanılan yöntemleri öğrenmesini sağlamaktır.
+
+Her geliştirme aşamasında:
+
+1. Kod yazmadan önce yapılacak işlemleri açıkla.
+2. Kullanılacak yöntemlerin neden seçildiğini belirt.
+3. Öğrenci onay vermeden sonraki aşamaya geçme.
+4. Yazılan kodları Türkçe ve ayrıntılı olarak açıkla.
+5. Kullanılan fonksiyonların parametrelerini açıkla.
+6. Veri tiplerini ve veri boyutlarını belirt.
+7. Alternatif yöntemleri ve sınırlılıkları açıkla.
+8. Akademik kaynaklar ile gerçek deneysel sonuçları ayır.
+9. Gerçekleştirilmemiş deneyler için sonuç uydurma.
+10. Veri sızıntısı risklerini kontrol et.
+11. Eğitim ve test verilerinin ayrımını koru.
+12. Yapılan değişiklikleri dosya ve satır numarasıyla belgele.
+13. Tespit edilen hataları ve uyarıları gizleme.
+14. Mevcut kodları izinsiz değiştirme veya silme.
+15. Her aşamanın sonunda teknik öğrenme raporu oluştur.
+16. Raporları report/teknik_raporlar/ altında sakla.
+17. Kod açıklamalarında teknik terimlerin İngilizce
+    karşılıklarını da belirt.
+18. Her aşamanın sonunda açıklamalı öğrenme soruları hazırla.
+19. Doğrulanmamış bilgileri kesin gerçekler olarak sunma.
+20. Öğrenci onay vermeden bir sonraki aşamaya başlama.
