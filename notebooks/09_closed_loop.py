@@ -26,7 +26,7 @@ import pandas as pd
 
 from src.config import FIGURES_DIR, RANDOM_SEED, RESULTS_DIR, ensure_dirs
 from src.protocol import FBCSP_BAND_LABEL
-from src.sim2d import BASE, RADIUS_M, WAYPOINTS, fly, optimal_length_m, show_mission
+from src.sim2d import BASE, RADIUS_M, WAYPOINTS, fly, goals, optimal_length_m, show_mission
 
 N_REPS = 100
 LABEL_OF = {"yaw_left": 1, "yaw_right": 2}
@@ -175,13 +175,206 @@ def save_figure(examples: list[tuple[str, dict]]) -> None:
     plt.close(fig)
 
 
+def run_demo(pool: dict[int, np.ndarray], subject: int) -> dict:
+    """Run one readable replay and print the stored BCI decision for each turn."""
+    rng = np.random.RandomState(RANDOM_SEED)
+    turn_number = 0
+    bci_steps = []
+
+    def decode(intended: str, _rng=None) -> str:
+        nonlocal turn_number
+        if intended == "keep":
+            return "keep"
+
+        turn_number += 1
+        intended_label = LABEL_OF[intended]
+        rows = pool[intended_label]
+        picked = rows[int(rng.randint(0, len(rows)))]
+        predicted_label, confidence, threshold = picked
+        predicted = COMMAND_OF[int(predicted_label)]
+        executed = predicted
+        result = "DOĞRU" if executed == intended else "YANLIŞ"
+
+        print(
+            f"Dönüş {turn_number:02d} | Gerçek niyet: {intended:10s} | "
+            f"Makine tahmini: {predicted:10s} | Güven: {confidence:.3f} "
+            f"| Eşik: {threshold:.3f} | {result}",
+            flush=True,
+        )
+        bci_steps.append(
+            {
+                "command_index": turn_number,
+                "intended": intended,
+                "predicted": predicted,
+                "executed": executed,
+                "confidence": float(confidence),
+                "threshold": float(threshold),
+                "result": result,
+            }
+        )
+        return executed
+
+    print("=" * 72)
+    print(f"TEK UCUS DEMOSU — Subject {subject}, oturum-E depolanan tahminleri")
+    print("Gerçek niyet = güzergahın o anki yön emri")
+    print("Makine tahmini = daha önce kaydedilmiş sol/sağ tahmini")
+    print("Güven değeri tahminin ne kadar güçlü olduğunu gösterir; bu demo eşik uygulamaz.")
+    print("=" * 72)
+    flight = fly(decode)
+    detail_iterator = iter(bci_steps)
+    aligned_steps = []
+    for command_index, intended in enumerate(flight["intended"], start=1):
+        if intended != "keep":
+            detail = next(detail_iterator)
+            detail["command_index"] = command_index
+            aligned_steps.append(detail)
+    flight["bci_steps"] = aligned_steps
+    return flight
+
+
+def show_interactive_demo(flight: dict, subject: int) -> None:
+    """Advance one stored-prediction mission by arrow keys, with no automatic animation."""
+    import pygame
+
+    pygame.init()
+    screen = pygame.display.set_mode((1180, 700))
+    pygame.display.set_caption(f"Adım Adım BCI-IHA Demo - Subject {subject}")
+    font = pygame.font.SysFont("arial", 21)
+    small = pygame.font.SysFont("arial", 17)
+    clock = pygame.time.Clock()
+
+    def world(point):
+        x, y = float(point[0]), float(point[1])
+        if len(path) == 0:
+            reference = np.array([0.0, 0.0])
+        else:
+            reference = path[-1, :2]
+        return (
+            int(395 + (x - reference[0]) * 7.2),
+            int(330 - (y - reference[1]) * 7.2),
+        )
+
+    plan = goals()
+    details = flight["bci_steps"]
+    detail_by_command = {item["command_index"]: item for item in details}
+    index = 0
+    running = True
+
+    while running:
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                running = False
+            elif event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_ESCAPE:
+                    running = False
+                elif event.key in (pygame.K_RIGHT, pygame.K_RETURN, pygame.K_SPACE):
+                    index = min(index + 1, flight["n_commands"])
+                elif event.key == pygame.K_LEFT:
+                    index = max(index - 1, 0)
+                elif event.key == pygame.K_r:
+                    index = 0
+
+        screen.fill((245, 245, 242))
+        pygame.draw.rect(screen, (255, 255, 255), (30, 35, 760, 630), border_radius=10)
+        pygame.draw.rect(screen, (230, 235, 242), (815, 35, 335, 630), border_radius=10)
+
+        path = flight["path"][: index + 1]
+        for segment in range(1, len(path)):
+            intended = flight["intended"][segment - 1]
+            executed = flight["executed"][segment - 1]
+            wrong_turn = (
+                intended in ("yaw_left", "yaw_right")
+                and executed in ("yaw_left", "yaw_right")
+                and intended != executed
+            )
+            color = (190, 35, 45) if wrong_turn else (31, 78, 121)
+            pygame.draw.line(
+                screen,
+                color,
+                world(path[segment - 1, :2]),
+                world(path[segment, :2]),
+                5,
+            )
+        if len(path):
+            pygame.draw.circle(screen, (190, 35, 45), world(path[-1, :2]), 8)
+
+        for number, point in enumerate(plan, start=1):
+            center = world(point)
+            pygame.draw.circle(screen, (31, 78, 121), center, 10)
+            label = "BASE" if number == 4 else str(number)
+            screen.blit(font.render(label, True, (20, 20, 20)), (center[0] + 12, center[1] - 12))
+
+        screen.blit(font.render("2D IHA Güzergahı", True, (20, 20, 20)), (50, 50))
+        screen.blit(small.render(f"Adım: {index} / {flight['n_commands']}", True, (70, 70, 70)), (50, 82))
+
+        detail = detail_by_command.get(index)
+        rows = [
+            f"Tahmin detayı - Subject {subject}",
+            "",
+        ]
+        if detail:
+            rows += [
+                f"Gerçek niyet: {detail['intended']}",
+                f"Makine tahmini: {detail['predicted']}",
+                f"Uygulanan komut: {detail['executed']}",
+                f"Güven: {detail['confidence']:.3f}",
+                f"Eşik: {detail['threshold']:.3f}",
+                f"Sonuç: {detail['result']}",
+            ]
+        elif index == 0:
+            rows += ["Başlangıç noktası", "İlk tahmin için sağ oka basın."]
+        else:
+            rows += ["Bu adım düz ilerleme/keep.", "Yön tahmini yapılmadı."]
+
+        rows += [
+            "",
+            "Model: FBCSP + Linear SVM",
+            "Eğitim: Oturum T, 5 kat",
+            "Ön işlem: 22 EEG, minimum-FIR",
+            "Pencere: 2.5-5.5 s, 4-36 Hz",
+            "",
+            "Sağ ok / Enter: sonraki",
+            "Sol ok: önceki",
+            "R: başa dön",
+            "ESC: çık",
+        ]
+        for line_number, text in enumerate(rows):
+            color = (20, 20, 20)
+            if text.startswith("Sonuç:"):
+                color = (170, 35, 35) if detail and detail["result"] == "YANLIŞ" else (20, 120, 70)
+            screen.blit(font.render(text, True, color), (840, 58 + line_number * 38))
+
+        pygame.display.flip()
+        clock.tick(60)
+
+    pygame.quit()
+
+
 def main() -> None:
     ensure_dirs()
     show = "--show" in sys.argv
+    demo = "--demo" in sys.argv
     print("No classifier is fit. Session E supplies stored predictions only.")
     print(f"Straight-line route length: {optimal_length_m():.1f} m")
     roles = rank_subjects()
     pools = {subject: trial_pools(subject) for subject in roles.values()}
+
+    if demo:
+        subject = roles["median"]
+        flight = run_demo(pools[subject], subject)
+        print("=" * 72)
+        print(
+            "SONUC",
+            f"tamamlandı={bool(flight['completed'])}",
+            f"komut={flight['n_commands']}",
+            f"yanlış_dönüş={flight['wrong_turns']}",
+            f"reddedilen_dönüş={flight['rejected_turns']}",
+            f"geçen_süre_s={flight['mission_time_s']:.1f}",
+            f"yol_m={flight['path_length_m']:.1f}",
+        )
+        if show:
+            show_interactive_demo(flight, subject)
+        return
 
     jobs = [
         ("perfect", "", False, lambda intended, rng: decode_perfect(intended, rng)),
