@@ -1,0 +1,513 @@
+KOCAELİ ÜNİVERSİTESİ
+MÜHENDİSLİK FAKÜLTESİ
+BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ
+ARAŞTIRMA PROBLEMLERİ
+EEG TABANLI MOTOR İMGELEME SINIFLANDIRMASI İLE SANAL İHA KONTROL SİMÜLASYONU
+ASLI UZAR
+MEHMET EMİRHAN KUL
+KOCAELİ 2026
+KOCAELİ ÜNİVERSİTESİ
+MÜHENDİSLİK FAKÜLTESİ
+BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ
+ARAŞTIRMA PROBLEMLERİ
+EEG TABANLI MOTOR İMGELEME SINIFLANDIRMASI İLE SANAL İHA KONTROL SİMÜLASYONU
+ASLI UZAR
+MEHMET EMİRHAN KUL
+Prof. Dr. Pınar ONAY DURDUDanışman, Kocaeli Üniv.
+................................................
+................................................Jüri Üyesi, Kocaeli Üniv.
+................................................
+................................................Jüri Üyesi, Kocaeli Üniv.
+................................................
+Tezin Savunulduğu Tarih: …… / …… / 2027
+ÖNSÖZ VE TEŞEKKÜR
+Bu çalışma kapsamında BCI Competition IV-2a verisi üzerinde hem Lawhern ve ark. [9] yöntemini izleyen dört sınıflı denek-içi karşılaştırma hem de projeye özgü T→E sınıflandırma ve iki sınıflı sanal İHA deneyi yürütüldü. Makale-uyumlu analizde EEGNet ve üç referans yöntem; proje-özel analizde CSP/FBCSP hatları ve 2B görev çıktıları birbirinden ayrı protokollerle değerlendirildi. Bu ayrım, sonuçların doğrudan ve eşdeğer deneylermiş gibi karşılaştırılmasını önlemek için korundu.
+Çalışmanın planlanması, kapsamının belirlenmesi ve akademik olarak yönlendirilmesi süreçlerinde değerli görüş ve desteklerini esirgemeyen danışmanımız Prof. Dr. Pınar ONAY DURDU’ya içten teşekkürlerimizi sunarız.
+Lisans eğitimimiz boyunca bilgi birikimleriyle bizlere katkı sağlayan Kocaeli Üniversitesi Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü öğretim üyelerine ve proje süresince teknik paylaşımlarıyla destek olan çalışma arkadaşlarımıza teşekkür ederiz.
+Eğitim hayatımız boyunca her koşulda yanımızda olan, sabır ve desteklerini esirgemeyen sevgili ailelerimize sonsuz şükranlarımızı sunarız.
+Aralık – 2026Aslı UZAR – Mehmet Emirhan KUL
+ETİK BEYANI
+Bu dokümandaki tüm bilgiler, etik ve akademik kurallar çerçevesinde elde edilip sunulmuştur. Ayrıca yine bu kurallar çerçevesinde kendimize ait olmayan, tarafımızca üretilmeyen ve başka kaynaklardan elde edilen bilgiler ile materyaller (metin, resim, şekil, tablo vb.) gerekli şekilde referans edilmiş ve dokümanda belirtilmiştir.
+Öğrenci No: 230201044Adı Soyadı: Aslı UZARİmza: ………………………………
+Öğrenci No: 230201055Adı Soyadı: Mehmet Emirhan KULİmza: ………………………………
+İÇİNDEKİLER
+ÖNSÖZ VE TEŞEKKÜRi
+ETİK BEYANIii
+İÇİNDEKİLERiii
+ŞEKİLLER DİZİNİiv
+TABLOLAR DİZİNİv
+SİMGELER VE KISALTMALAR DİZİNİvi
+ÖZETviii
+ABSTRACTix
+GİRİŞ1
+1. GENEL BİLGİLER2
+1.1. Beyin-Bilgisayar Arayüzleri ve Motor İmgeleme Fizyolojisi2
+1.2. Literatürdeki Sınıflandırma Yöntemleri2
+1.3. İHA ve Sanal Hava Aracı Kontrol Çalışmaları3
+1.4. Açık Erişimli MI-EEG Veri Setleri ve Literatürdeki Boşluk4
+2. MALZEME VE YÖNTEM6
+2.1. Veri Kümesi ve Ön İşleme Protokolü6
+2.2. Karşılaştırmalı Sınıflandırma Modelleri7
+2.2.1. Ortak uzamsal örüntüler (CSP) vedoğrusal diskriminant analizi (LDA)7
+2.2.2. Filtre bankalı ortak uzamsal örüntüler (FBCSP)8
+2.2.3. Kompakt evrişimli sinir ağı (EEGNet)8
+2.3. Güven Eşikleme ve Komut Reddi Mekanizması9
+2.4. İki Boyutlu Sanal İHA Simülasyonu ve Komut Eşlemesi10
+2.5. Değerlendirme Ölçütleri11
+3. DENEYSEL SONUÇLAR VE TARTIŞMA12
+3.1. Literatür Referansları ve Makale-Uyumlu Sonuçlar12
+3.2. Araştırma Soruları ve Protokol Farkları13
+3.3. 2B Sanal İHA Görev Sonuçları13
+3.4. Sınırlılıklar, Etik Çerçeve ve Risk Yönetimi15
+4. SONUÇLAR VE ÖNERİLER16
+KAYNAKLAR17
+EKLER19
+KİŞİSEL YAYIN VE ESERLER22
+ÖZGEÇMİŞ23
+ŞEKİLLER DİZİNİ
+Şekil 2.1. İki ayrı sınıflandırma ve değerlendirme hattının sistem akışı7
+Şekil 2.2. SMR görevi için EEGNet-8,2 katman mimarisi ve tensör boyutları [9]9
+Şekil 2.3. İki sınıflı FBCSP+SVM için güven eşikleme ve 2B görev akışı11
+Şekil 3.1. Dört sınıflı SMR sonuçlarının Lawhern ve ark. [9] Şekil 3 ile karşılaştırılması14
+Şekil 3.2. İki sınıflı 2B görevde eşik politikasının tamamlama ve reddedilen dönüşlere etkisi15
+TABLOLAR DİZİNİ
+Tablo 1.1. İncelenen temel MI-EEG sınıflandırma ve İHA kontrol çalışmalarının karşılaştırması4
+Tablo 1.2. Açık erişimli MI-EEG veri setlerinin proje uygunluğu açısından karşılaştırılması5
+Tablo 2.1. EEGNet-4,2, EEGNet-8,2, ShallowConvNet ve DeepConvNet modellerinin SMR (2 s) için eğitilebilir parametre sayıları [9]9
+Tablo 2.2. Projede kullanılan komut eşlemeleri ve deney durumu10
+Tablo 3.1. Literatürden seçilmiş referans sonuçlar ve değerlendirme bağlamları12
+Tablo 3.2. Lawhern-uyumlu dört sınıflı denek-içi model karşılaştırması14
+Tablo 3.3. İki sınıflı kapalı döngü 2B İHA simülasyonu14
+SİMGELER VE KISALTMALAR DİZİNİ
+C: EEG kanal sayısı
+D: Derinlik yönlü evrişim çarpanı
+F₁: Zamansal evrişim filtresi sayısı
+F₂: Noktasal ayrılabilir evrişim filtresi sayısı
+fⱼ: j’inci CSP bileşeninin log-varyans özniteliği
+fₛ: Örnekleme frekansı, (Hz).
+iz(·): Matris izi (köşegen elemanları toplamı)
+m: Seçilen en uç uzamsal filtre çifti sayısı
+N: Çıkış sınıf sayısı
+p: Seyreltme (Dropout) olasılığı
+pₑ: Şans beklenen uyum oranı
+g(x): SVM karar fonksiyonunun mutlak değeri
+pₒ: Gözlenen sınıflandırma uyum oranı
+T: Zaman örneği sayısı
+û(x): Güven eşiği sonrası seçilen ayrık komut
+W: CSP uzamsal filtre projeksiyon matrisi
+X: Tek denemelik EEG sinyal matrisi (C × T)
+Z: Uzamsal olarak filtrelenmiş EEG matrisi
+θ: Sanal İHA yönelim dönüş açısı, (°).
+κ: Cohen kappa uyum katsayısı
+Σ: Normalize edilmiş sınıf kovaryans matrisi
+τ: Güven eşiği (komut reddi parametresi)
+Kısaltmalar
+2B: İki Boyutlu
+3B: Üç Boyutlu
+BCI: Brain-Computer Interface (Beyin-Bilgisayar Arayüzü)
+BNCI: Brain/Neural Computer Interaction (Beyin/Sinir Bilgisayar Etkileşimi)
+CNN: Convolutional Neural Network (Evrişimli Sinir Ağı)
+CSP: Common Spatial Patterns (Ortak Uzamsal Örüntüler)
+CV: Cross-Validation (Çapraz Doğrulama)
+DWT: Discrete Wavelet Transform (Ayrık Dalgacık Dönüşümü)
+EEG: Electroencephalography (Elektroensefalografi)
+EMA: Exponential Moving Average (Üstel Hareketli Ortalama)
+ELU: Exponential Linear Unit (Üstel Doğrusal Birim)
+EOG: Electrooculography (Elektrookülografi)
+ERD: Event-Related Desynchronization (Olaya Bağlı Desenkronizasyon)
+ERS: Event-Related Synchronization (Olaya Bağlı Senkronizasyon)
+FBCSP: Filter Bank Common Spatial Patterns (Filtre Bankalı Ortak Uzamsal Örüntüler)
+İHA: İnsansız Hava Aracı
+LDA: Linear Discriminant Analysis (Doğrusal Diskriminant Analizi)
+MDRM: Minimum Distance to Riemannian Mean (Riemann Ortalamasına En Kısa Mesafe)
+MI: Motor Imagery (Motor İmgeleme)
+MOABB: Mother of All BCI Benchmarks (Tüm BCI Kıyaslamalarının Ana Çerçevesi)
+OVR: One-Versus-Rest (Bire Karşı Tümü)
+PPC: Percent Partial Correct (Kısmi Doğruluk Yüzdesi)
+PTC: Percent Total Correct (Toplam Hedef Doğruluğu)
+PVC: Percent Valid Correct (Geçerli Hedef Doğruluğu)
+PW: Pairwise (İkili)
+SMR: Sensorimotor Rhythm (Sensörimotor Ritim)
+SVM: Support Vector Machine (Destek Vektör Makinesi)
+SSVEP: Steady-State Visual Evoked Potential (Kararlı Durum Görsel Uyarılmış Potansiyel)
+TSGL: Temporally Smoothed Group Lasso (Zamansal Düzgünleştirilmiş Grup Lasso)
+UWT: Undecimated Wavelet Transform (Örneklem Azaltmasız Dalgacık Dönüşümü)
+EEG TABANLI MOTOR İMGELEME SINIFLANDIRMASI İLE SANAL İHA KONTROL SİMÜLASYONU
+ÖZET
+Bu çalışmada, BCI Competition IV-2a veri kümesinde Lawhern ve ark. [9] tarafından tanımlanan SMR ön işleme ve EEGNet yaklaşımı uygulanmış; EEGNet-4,2, EEGNet-8,2, DeepConvNet, ShallowConvNet ve FBCSP dört sınıflı denek-içi dört katlı çapraz doğrulamada karşılaştırılmıştır. Dokuz denekte ortalama doğruluk EEGNet-4,2 için %59,8, EEGNet-8,2 için %62,8, DeepConvNet için %38,7, ShallowConvNet için %64,6 ve FBCSP için %69,5 bulunmuştur. Blok sınırları açıklanmadığından 288 deneme dört eşit bloğa ayrılmıştır (144 eğitim, 72 doğrulama, 72 test); bu bir uygulama tercihidir. Ayrı proje-özel T→E deneyinde dört sınıflı CSP+LDA doğruluğu %63,66 ± %14,64; sol/sağ FBCSP+SVM doğruluğu %82,72 ± %16,25 olarak ölçülmüştür (ortalama ± standart sapma). İki sınıflı kayıt-tekrarlı 2B İHA simülasyonunda 100 tekrarda T başarımına göre seçilen en iyi ve ortanca deneklerin eşik kapalı görev tamamlama oranı %100, en düşük T başarımına sahip deneğin oranı %88 olmuştur. Bu sonuçlar farklı protokollere aittir; canlı EEG veya fiziksel İHA kontrolünü göstermez.
+Anahtar Kelimeler: Beyin-Bilgisayar Arayüzü, EEGNet, İnsansız Hava Aracı, Motor İmgeleme, Sanal İHA.
+VIRTUAL UAV CONTROL SIMULATION WITH EEG-BASED MOTOR IMAGERY CLASSIFICATION
+ABSTRACT
+This study implemented the SMR preprocessing and EEGNet approach described by Lawhern et al. [9] on BCI Competition IV-2a. EEGNet-4,2, EEGNet-8,2, DeepConvNet, ShallowConvNet, and FBCSP were evaluated in a four-class, within-subject, four-fold protocol. Across nine subjects, mean accuracy was 59.8%, 62.8%, 38.7%, 64.6%, and 69.5%, respectively. Since the paper does not define the exact block boundaries, the 288 trials were divided into four equal blocks (144 training, 72 validation and 72 test trials per fold); this is an implementation choice. In a separate project-specific T-to-E experiment, four-class CSP+LDA achieved 63.66% ± 14.64% accuracy and left/right FBCSP+SVM achieved 82.72% ± 16.25% (mean ± standard deviation). In a separate replay-based 2D UAV simulation with 100 repetitions, with the threshold disabled, completion was 100% for the best and median subjects selected on training performance and 88% for the lowest-performing subject. These results come from distinct protocols and are not a direct model comparison. No live EEG or physical UAV control was performed.
+Keywords: Brain-Computer Interface, EEGNet, Motor Imagery, Simulated UAV, Unmanned Aerial Vehicle.
+GİRİŞ
+Beyin-bilgisayar arayüzleri (BCI), bireyin merkezi sinir sistemi kaynaklı fizyolojik sinyallerini doğrudan bilgisayar veya harici cihaz komutlarına dönüştüren iletişim ve kontrol sistemleridir [1]. Kas aktivitesine bağlı olmayan kontrol kanalları sunabilmeleri nedeniyle rehabilitasyon, yardımcı teknolojiler ve insan-makine etkileşimi alanlarında yoğun biçimde araştırılmaktadır [1, 2]. Girişimsel olmayan (non-invaziv) yaklaşımlar arasında elektroensefalografi (EEG), görece düşük maliyeti, taşınabilirliği ve yüksek zamansal çözünürlüğü sayesinde en yaygın kullanılan ölçüm yöntemidir.
+Motor imgeleme (MI) tabanlı EEG arayüzleri, kullanıcının fiziksel bir hareket gerçekleştirmeden o hareketi zihninde canlandırması sırasında sensörimotor korteks üzerindeki mü (8–12 Hz) ve beta (13–30 Hz) ritimlerinde oluşan genlik değişimlerine dayanır [2]. Bununla birlikte EEG sinyallerinin düşük sinyal-gürültü oranı, durağan olmayan yapısı ve denekler ile oturumlar arasındaki belirgin değişkenliği, tek denemelik sınıflandırma başarısını sınırlamaktadır [3]. Dolayısıyla bir BCI sınıflandırıcısının yalnızca ortalama doğruluk değeriyle değerlendirilmesi, özellikle kontrol uygulamalarında yanlış komutların yol açacağı riskleri tam olarak yansıtmamaktadır.
+Bu bölümde ilgili çalışmalar; ardından veri, iki deney protokolü, sınıflandırıcılar ve 2B simülasyon açıklanmıştır. Sonuçlar ve sınırlılıklar ayrı bölümlerde sunulmuştur.
+Çalışmanın amacı, Lawhern ve ark. [9] makalesindeki SMR ön işleme ve EEGNet adımlarını BCI Competition IV-2a üzerinde uygulamak, sonuçları protokol farklarını belirterek makaledeki yaklaşık grafik değerleriyle karşılaştırmaktır. Önceden geliştirilen T→E sınıflandırma hattının iki sınıflı çıktıları ise ayrı bir 2B sanal İHA görevinde değerlendirilmiştir. Sınıflandırma ve görev sonuçları kendi deney tasarımları içinde yorumlanmıştır.
+1. GENEL BİLGİLER
+1.1. Beyin-Bilgisayar Arayüzleri ve Motor İmgeleme Fizyolojisi
+Bir BCI sistemi genel olarak sinyal edinimi, ön işleme, öznitelik çıkarımı, sınıflandırma ve uygulama/geri bildirim katmanlarından oluşmaktadır [1]. Motor imgeleme paradigmasında, örneğin sol veya sağ el hareketi hayal edildiğinde karşı (kontralateral) yarıküredeki sensörimotor ritim gücünde azalma olarak tanımlanan olaya bağlı desenkronizasyon (ERD) ve aynı taraftaki (ipsilateral) bölgede artış olarak görülen olaya bağlı senkronizasyon (ERS) ortaya çıkmaktadır [2]. Ayak ve dil hareket hayallerinde ise bu modülasyonlar sırasıyla orta hat (Cz) ve alt-lateral sensörimotor bölgelerde belirginleşmektedir. Bu fizyolojik örüntüler, ek bir görsel veya işitsel uyarana ihtiyaç duymadan ayrık kontrol komutlarının üretilmesine olanak tanır; ancak gürültü ve kullanıcılar arası varyasyon nedeniyle güçlü uzamsal-spektral filtreleme gerektirir.
+1.2. Literatürdeki Sınıflandırma Yöntemleri
+Klasik MI-EEG sınıflandırmasında en köklü yaklaşımlardan biri, Ramoser ve ark. [4] tarafından tek denemelik el hareket hayallerinde yüksek ayrım gücü gösterilen Ortak Uzamsal Örüntüler (CSP) yöntemidir. Blankertz ve ark. [5], CSP’nin çok kanallı EEG verilerinde gürbüz biçimde uygulanmasına yönelik filtreleme ve bileşen seçimi ayrıntılarını ortaya koymuştur. Frekans bandı seçimindeki denek bağımlılığını azaltmak amacıyla Ang ve ark. [6], dokuz alt bant üzerinden CSP öznitelikleri çıkaran Filtre Bankalı CSP (FBCSP) algoritmasını geliştirmiş ve BCI Competition IV-2a ile 2b üzerinde değerlendirmiştir. Barachant ve ark. [7] ise kovaryans matrislerini doğrudan Riemann manifold geometrisinde sınıflandırarak CSP’ye alternatif bir yaklaşım sunmuştur.
+Derin öğrenme alanında Schirrmeister ve ark. [8], uçtan uca evrişimli sinir ağı (CNN) mimarilerini (ShallowConvNet ve DeepConvNet) EEG kod çözme problemine uyarlamıştır. Ardından Lawhern ve ark. [9], derinlik yönlü (depthwise) ve ayrılabilir (separable) evrişimler kullanarak yalnızca birkaç yüz ila birkaç bin parametreye sahip kompakt EEGNet mimarisini tanıtmış; sınırlı eğitim verisinde dahi FBCSP ile rekabetçi sonuçlar elde edilebileceğini göstermiştir. Deng ve ark. [10] ise EEGNet’in zamansal evrişimini ayrık dalgacık dönüşümüne, derinlik yönlü evrişimini ise CSP’ye benzeterek yorumlanabilirliği artırmaya yönelik TSGL-EEGNet yaklaşımını önermiştir. Liu ve ark. [11] da uzamsal-zamansal öz-dikkat mekanizmalı CNN yapısını ileri sınıflandırma performansına örnek olarak sunmuştur; ancak bu çalışma kapalı döngü PX4 veya fiziksel uçuş kontrol sistemi olarak değil, öncelikle sınıflandırma odaklı gelişmiş bir mimari olarak değerlendirilmelidir. Lotte ve ark. [3], Craik ve ark. [12] ve Roy ve ark. [13] tarafından yayımlanan derlemeler ise küçük veri büyüklüğünde aşırı öğrenme riski, ön işleme tutarlılığı ve tekrar üretilebilirliğin önemini vurgulamıştır.
+1.3. İHA ve Sanal Hava Aracı Kontrol Çalışmaları
+Hava aracı kontrolü bağlamında Royer ve ark. [14], akıllı kontrol stratejileriyle üç boyutlu (3B) sanal helikopter navigasyonunu incelemiştir. Doud ve ark. [15], 64 kanallı EEG ve üç sağlıklı katılımcıyla sürekli 3B sanal helikopter kontrolü gerçekleştirmiş; Denek 1’de %97,6 geçerli hedef doğruluğu (PVC) ve 331 denemede %87,31 toplam hedef doğruluğu (PTC), Denek 2’de ise %72,2 PVC elde etmiştir. LaFleur ve ark. [16], bu paradigmayı 5 sağlıklı denekle fiziksel bir quadcopter (AR Drone 1.0) platformuna taşıyarak ortalama %79,2 PVC, %66,3 PTC ve %82,6 kısmi doğruluk yüzdesi (PPC; hedefe ulaşma veya hedef halkasına çarpma dâhil) raporlamıştır. Daha yakın dönemde Dumitrescu ve ark. [17], 8 EEG kanalı ve dört komutla sanal İHA kontrolü incelemiş ve %95,67 sınıflandırma doğruluğu bildirmiş; Duan ve ark. [18] ise MI ve SSVEP’i birleştiren çok modlu bir quadcopter kontrol yaklaşımı sunmuştur. Binnendijk ve ark. [19] tarafından hazırlanan RAND raporu, BCI teknolojilerinin taktik ve askeri bağlamdaki potansiyelini tartışırken gürültülü ortamlardaki güvenilirlik, düşük bant genişliği ve insan kontrolü sınırlarına dikkat çekmektedir. Tablo 1.1, incelenen temel çalışmaların özet karşılaştırmasını sunmaktadır.
+Tablo 1.1. İncelenen temel MI-EEG sınıflandırma ve İHA kontrol çalışmalarının karşılaştırması
+Çalışma (Yıl)
+Veri Seti / Platform
+Yöntem
+Temel Bulgu
+Proje Bağlantısı
+Ramoser ve ark. (2000) [4]
+56 kanal, 3 denek, 2 sınıf
+CSP + LDA
+Çok kanallı tek deneme ayrımında yüksek doğruluk
+Klasik temel model
+Ang ve ark. (2012) [6]
+BCI Comp. IV-2a (4 sınıf)
+FBCSP (9 bant)
+Test κ = 0,569 (OVR), κ = 0,572 (PW)
+İsteğe bağlı genişletme
+Barachant ve ark. (2012) [7]
+BCI Comp. IV-2a (4 sınıf)
+CSP+LDA, MDRM
+CSP+LDA %64,6; MDRM %63,2 (çapraz doğrulama)
+IV-2a referans skoru
+Schirrmeister ve ark. (2017) [8]
+BCI Comp. IV-2a (4 sınıf)
+Shallow / DeepConvNet
+FBCSP %67,6–67,8 (farklı zaman pencereleri); CNN’ler benzer başarım
+Derin CNN referansı
+Lawhern ve ark. (2018) [9]
+BCI Comp. IV-2a (4 sınıf)
+EEGNet-4,2 / 8,2
+EEGNet-8,2 denek içi yaklaşık %68 (grafikten)
+Ana derin model
+Deng ve ark. (2021) [10]
+MI-EEG veri kümeleri
+Advanced TSGL-EEGNet
+DWT/CSP yorumlanabilirlik katkısı
+Mimari yorumlama
+Doud ve ark. (2011) [15]
+64 kanal, 3 denek, sanal 3B
+BCI2000 sürekli kontrol
+S1: %97,6 PVC / %87,31 PTC; S2: %72,2 PVC
+Sanal uçuş referansı
+LaFleur ve ark. (2013) [16]
+64 kanal, 5 denek, AR Drone
+AR + eşik kontrolü
+Ort. %79,2 PVC, %66,3 PTC, %82,6 PPC
+Gerçek İHA ve eşik
+Dumitrescu ve ark. (2021) [17]
+8 kanal, 60 katılımcı (45’inde ayırt edilebilir ritimler)
+UWT + ICA; RBF–MLP–RNN
+%95,67 sınıflandırma doğruluğu
+Ayrık komut eşlemesi
+Not: Sayısal değerler ilgili kaynaklardan [4, 6-10, 15-17] derlenmiştir; protokol ve kanal sayıları farklı olduğundan doğrudan sıralama hedefi olarak yorumlanmamalıdır.
+1.4. Açık Erişimli MI-EEG Veri Setleri ve Literatürdeki Boşluk
+Standartlaştırılmış ve tekrar üretilebilir karşılaştırmaların önemi Jayaram ve Barachant [20] tarafından sunulan MOABB altyapısıyla vurgulanmıştır. Tangermann ve ark. [21] tarafından belgelenen BCI Competition IV yarışması kapsamında yayımlanan Dataset 2a, dört farklı motor imgeleme sınıfı ve iki ayrı oturum yapısı (eğitim ve değerlendirme) nedeniyle literatürde en sık başvurulan referans veri setidir. PhysioNet EEGMMIDB [22] ve OpenBMI [23] alternatif açık veri kümeleridir. Tablo 1.2, bu veri kümelerinin temel özelliklerini karşılaştırmaktadır.
+Tablo 1.2. Açık erişimli MI-EEG veri setlerinin proje uygunluğu açısından karşılaştırılması
+Değerlendirme Boyutu
+BCI Comp. IV-2a [21]
+PhysioNet EEGMMIDB [22]
+OpenBMI [23]
+Denek / Kanal / Örnekleme
+9 denek, 22 EEG, 250 Hz
+109 denek, 64 EEG, 160 Hz
+54 denek, 62 EEG, 1000 Hz
+Sınıf Sayısı
+4 (Sol el, sağ el, ayak, dil)
+4 imgeleme türü (koşuya göre etiket; dinlenme ayrı)
+2 (Sol el, sağ el)
+Oturum Ayrımı
+Var (2 ayrı oturum: T ve E)
+T/E eşdeğeri yok (14 koşu)
+Var (2 ayrı oturum)
+4 komut için etiket uygunluğu
+Dört ayrı MI etiketi
+Farklı MI görevleri
+İki MI etiketi
+Projedeki Statü
+Ana veri seti
+Literatür / ek referans
+Literatür / ek referans
+Literatürde EEG sınıflandırması ile sanal veya fiziksel hava aracı kontrolü çoğunlukla ayrı araştırma hatlarında incelenmiştir. Bu projede bu iki hattı birleştirme amacı korunmakla birlikte, elde edilen sonuçlar henüz aynı sınıflandırıcı/protokol üzerinden uçtan uca doğrulanmamıştır: makale-uyumlu dört sınıflı karşılaştırma ile proje-özel T→E ve 2B İHA deneyleri farklı bölme, model ve kontrol düzenekleri kullanmıştır. Bu nedenle çalışma, bütünleşik ve canlı BCI kontrolünü kanıtlamaktan ziyade, iki bileşen için ayrı ve tekrar üretilebilir başlangıç sonuçları sunmaktadır.
+2. MALZEME VE YÖNTEM
+2.1. Veri Kümesi ve Ön İşleme Protokolü
+Ana veri kümesi, dokuz katılımcı, 22 EEG kanalı, dört sınıf ve her oturumda 288 etiketli deneme içeren BCI Competition IV Dataset 2a'dır (MOABB BNCI2014_001) [21]. Veriler 250 Hz'den 128 Hz'e yeniden örneklendi. Makale-uyumlu SMR hattında sürekli kayıt üzerinde nedensel üçüncü dereceden Butterworth 4–40 Hz süzgeci ve 0,999 sönümlü üstel hareketli ortalama standardizasyonu uygulandı; ipucundan 0,5–2,5 s sonrasındaki 2 saniyelik epoklar çıkarıldı. 22 EEG kanalı kullanıldı; EOG ve uyarıcı kanalı özelliklere alınmadı. Yerel MAT işaretlerinin ipucuna göre yorumu deneme işaretinin başlangıç olduğu varsayımına dayanır; orijinal GDF olaylarıyla kesin doğrulama yapılmadığından bu zaman eşlemesi sınırlılık olarak tutuldu.
+İki analiz hattı ayrı tutuldu. Lawhern-uyumlu denek-içi karşılaştırmada 250→128 Hz yeniden örnekleme, nedensel üçüncü dereceden 4–40 Hz Butterworth süzgeci, 0,999 sönümlü sürekli EMA standardizasyonu ve ipucundan 0,5–2,5 s epoklama kullanıldı. Dört katlı blok çapraz doğrulamada her turda iki blok eğitim, bir blok doğrulama ve bir blok test için ayrıldı; altı imgeleme koşusu kayıt sırasıyla birleştirildi ve T oturumundaki 288 deneme dört ardışık 72’lik bloğa bölündü (her katta 144 eğitim, 72 doğrulama ve 72 test denemesi). Bu blok sınırları makalede bildirilmediği için çalışmanın tercihidir. EMA epsilonu 1e-4 ve parti büyüklüğü 16 da makalede belirtilmeyen uygulama seçimleridir. Diğer proje-özel hat ise sürekli kayda nedensel minimum fazlı FIR uyguladı; yalnız T oturumunda katmanlı beş katlı seçim yapıp E oturumunu bir kez test etti. Bu iki ön işleme ve değerlendirme protokolü aynı deney gibi sunulmadı. İki deney hattının kapsamı Şekil 2.1’de gösterilmiştir.
+Şekil 2.1. İki ayrı sınıflandırma ve değerlendirme hattının sistem akışı
+2.2. Karşılaştırmalı Sınıflandırma Modelleri
+2.2.1. Ortak uzamsal örüntüler (CSP) ve doğrusal diskriminant analizi (LDA)
+Proje-özel T→E karşılaştırmasında CSP+LDA, dört sınıf için bire-karşı-tümü stratejisiyle değerlendirildi. Model seçimi yalnız T oturumundaki katmanlı beş katlı çapraz doğrulamada yapıldı; seçilen CSP(6)+LDA hattı 8–30 Hz bandı, STI işaretine göre 2,5–5,5 s pencere ve Ledoit–Wolf kovaryans düzenlileştirmesi kullandı. Seçilen ayar her denekte T'nin tamamında yeniden eğitilip E'de bir kez ölçüldü. Bu sonuçlar Lawhern-uyumlu dört bloklu SMR kıyaslamasındaki CNN ve FBCSP skorlarıyla eş protokollü başa baş karşılaştırma değildir.
+(2.1)
+burada iz(·) matrisin izini (köşegen elemanları toplamını) ifade eder. Seçilen ilk ve son m uzamsal filtre bileşeni W üzerinden projeksiyon Z = W⊤X ile elde edildikten sonra log-varyans öznitelikleri Denklem (2.2) ile hesaplanır;
+(2.2)
+ve elde edilen öznitelik vektörü LDA sınıflandırıcısına verilir. Deneylerde CSP ve kovaryans parametreleri her eğitim katında yalnızca eğitim verisiyle kestirildi.
+2.2.2. Filtre bankalı ortak uzamsal örüntüler (FBCSP)
+FBCSP iki farklı deneyde kullanıldı ve yapılandırmaları karıştırılmamalıdır. Proje-özel sol/sağ T→E hattında sekiz alt bant (4–36 Hz, 4 Hz genişlik), eğitim katında özellik seçimi ve doğrusal SVM kullanıldı. Lawhern-uyumlu dört sınıflı kıyaslamada ise dokuz 4 Hz filtre bankası, her bant ve bire-karşı-tümü sınıflandırıcısı için dört CSP bileşeni, Ledoit–Wolf kestirimi ve doğrulama kümesinde seçilen elastik-ağ lojistik regresyonu kullanıldı. İkinci hattın filtrelemesi çıkarılmış epoklarda yapıldığından sürekli kayıt FBCSP'siyle filtre kenarı davranışı aynı olmayabilir.
+2.2.3. Kompakt evrişimli sinir ağı (EEGNet)
+EEGNet [9] için EEGNet-4,2 ve EEGNet-8,2 varyantları, 128 Hz'de 2 saniyelik SMR epokları ve 32 örnekli zamansal çekirdekle kuruldu. Bu modeller makale-uyumlu dört katlı denek-içi deneyde eğitildi; makaledeki mimari, derinlik yönlü uzamsal evrişim ve ayrılabilir evrişim blokları korundu. Her kat için en fazla 500 epoch çalıştırıldı; Adam ve kategorik çapraz entropi kullanıldı, ağırlıklar en düşük doğrulama kaybındaki epoch'tan alındı. Denek-içi dropout 0,5 olarak uygulandı. Kesin blok eşlemesi, parti büyüklüğü ve EMA epsilonu makalede açıklanmayan tercihlerdir; sonuçlar tam ve birebir replikasyon olarak adlandırılmadı.
+İlk blokta (1, 32) zamansal evrişim ve ardından (22, 1) derinlik yönlü uzamsal evrişim uygulandı; F1 değeri EEGNet-4,2 için 4, EEGNet-8,2 için 8, derinlik çarpanı D ise 2'dir. BatchNorm, ELU, (1, 4) ortalama havuzlama ve denek-içi dropout p = 0,5 kullanıldı.
+İkinci blokta F2 = D × F1 filtreli (1, 16) ayrılabilir evrişim, BatchNorm, ELU, (1, 8) ortalama havuzlama ve dropout uygulandı.
+Sınıflandırma katmanında düzleştirme ve dört sınıf için Softmax çıkışlı yoğun katman kullanıldı; max_norm = 0,25 olarak ayarlandı.
+Eğitim ve doğrulama kaybı her kat için kaydedildi. EEGNet sonuçları yalnızca Lawhern-uyumlu denek-içi protokolü temsil eder; önceki proje-özel T→E CSP+LDA sonucuyla aynı fold ve ön işleme koşullarında elde edilmedi. Tablo 2.1'deki parametre sayıları makaledeki kaynak değerleridir [9], bu çalışmada yeniden sayılmış parametre ölçümü değildir. EEGNet-8,2 mimari görseli Şekil 2.2'de verilmiştir.
+Tablo 2.1. EEGNet-4,2, EEGNet-8,2, ShallowConvNet ve DeepConvNet modellerinin SMR (2 s) için eğitilebilir parametre sayıları [9]
+Model
+F1 / D
+Zamansal Çekirdek
+Eğitilebilir Parametre Sayısı
+DeepConvNet
+—
+(1, 5)
+152.219
+ShallowConvNet
+—
+(1, 13)
+40.644
+EEGNet-8,2
+8 / 2
+(1, 32)
+1.716
+EEGNet-4,2
+4 / 2
+(1, 32)
+796
+Not: Değerler Lawhern ve ark. [9] Tablo 3’ten (2 saniyelik SMR denemeleri, 128 Hz örnekleme) doğrudan alınmıştır.
+Şekil 2.2. SMR görevi için EEGNet-8,2 katman mimarisi ve tensör boyutları [9]
+2.3. Güven Eşikleme ve Komut Reddi Mekanizması
+Güven eşiği yalnız proje-özel T→E hattındaki sol/sağ FBCSP+SVM çıktısına uygulandı. SVM karar fonksiyonunun mutlak değeri olasılık değildir ve kalibre edilmiş güven olarak yorumlanmadı. Eşik T oturumundaki skor dağılımına göre önceden belirlenip E testinde değiştirilmedi. Lawhern-uyumlu CNN kıyaslaması için bir komut reddi eşiği veya İHA testi yapılmadı.
+(2.3)
+Denklem (2.3)’te g(x), SVM karar skorunun mutlak değeri; ŷ(x), sol/sağ sınıf tahmini; τ, T oturumunda seçilen eşiktir. İlk durumda tahmine karşılık gelen dönüş, ikinci durumda mevcut yönü koruyarak 3 m ilerleme komutu seçilir. Eşik kapalıyken her dönüş tahmini uygulanır. En az %50 kabul koşulunu sağlayan adaylardan seçilen eşik E’de değiştirilmemiştir. SVM skoru kalibre edilmiş olasılık olmadığından τ, 0–1 aralığıyla sınırlı değildir. Mekanizma bir güvenlik garantisi değildir.
+2.4. İki Boyutlu Sanal İHA Simülasyonu ve Komut Eşlemesi
+İki ayrı 2B simülasyon deneyi yürütüldü. Ana kapalı döngü gösteriminde yalnız sol/sağ el sınıfları kullanıldı: sol el sola, sağ el sağa dönüş komutuna eşlendi; her komutta araç 15° döndü ve 3 m ilerledi. Hedef yön hatasının mutlak değeri 15° altındaysa yön korundu ve 3 m ilerleme uygulandı. Üç kapılı ve üs dönüşlü rota, 10 m kapı yarıçapı ve 400 komut sınırı ve komut başına 4,5 s model süresiyle 100 tekrarda değerlendirildi. E oturumundaki kayıtlı tahminler istenen sınıftan yerine koyarak örneklendi; bu canlı EEG değildir. Dört sınıflı komut eşlemesi ve ayrı rota ayrıca keşif amaçlı olarak denendi; bu deneyin sonuçları iki sınıflı ana tabloya katılmadı. Tablo 2.2 uygulanan eşlemeleri ve kapsamlarını gösterir.
+Tablo 2.2. Projede kullanılan komut eşlemeleri ve deney durumu
+Görev hattı
+MI sınıfı
+Sanal İHA komutu
+Deney durumu
+İki sınıf
+Sol el
+15° sola dön ve 3 m ilerle
+Kapalı döngü; ana simülasyon
+İki sınıf
+Sağ el
+15° sağa dön ve 3 m ilerle
+Kapalı döngü; ana simülasyon
+Dört sınıf
+Sol el
+Sola dön
+Ayrı keşif simülasyonu
+Dört sınıf
+Sağ el
+Sağa dön
+Ayrı keşif simülasyonu
+Dört sınıf
+İki ayak
+İleri git
+Ayrı keşif simülasyonu
+Dört sınıf
+Dil
+Yönü koru / hover
+Ayrı keşif simülasyonu
+Not: Eşlemeler deneysel tasarım kararıdır. İki sınıflı görevde düşük güvenli tahmin yönü korur ve 3 m ilerler; dört sınıflı görevde dil sınıfı hover/konum koruma komutudur. Bu davranışlar birbirinin yerine kullanılamaz. Ana iki sınıflı kontrol döngüsü Şekil 2.3’te gösterilmiştir.
+Şekil 2.3. İki sınıflı FBCSP+SVM için güven eşikleme ve 2B görev akışı
+2.5. Değerlendirme Ölçütleri
+Sınıflandırma değerlendirmesinde doğruluk, Cohen kappa ve makro-F1 kullanıldı. Lawhern-uyumlu deneyde doğruluk birincil ölçüttür; tabloda her deneğin dört fold doğruluğu önce ortalanıp dokuz deneğin ortalaması ve ±2 standart hata verilmiştir. Makale Şekil 3'teki karşılaştırma değerleri grafikten yaklaşık okunduğu için yalnız bağlamsal kıyaslamadır. Proje-özel T→E sonuçlarında dokuz deneğin ortalaması ± örneklem standart sapması kullanıldı. İHA deneyinde görev tamamlama oranı, süre, yanlış dönüş, reddedilen komut ve yol uzunluğu raporlandı; farklı rota ve politikalar tek tabloda karıştırılmadı.
+(2.4)
+burada pₒ gözlenen uyum oranını, pₑ ise şans beklenen uyum oranını gösterir (dengeli dört sınıfta şans doğruluğu %25'tir). Simülasyon sonuçlarında tamamlama oranı, görev süresi, yanlış dönüş, reddedilen komut ve yol uzunluğu ölçüldü.
+3. DENEYSEL SONUÇLAR VE TARTIŞMA
+Denek-içi makale-uyumlu deney, proje-özel T→E deneyi ve iki sınıflı 2B görev deneyinin sonuçları elde edilmiştir; denekler arası makale protokolü henüz tamamlanmamıştır. Bu bölümde Lawhern-uyumlu denek-içi dört sınıflı model karşılaştırması, proje-özel T→E sınıflandırma sonuçları ve iki sınıflı 2B kapalı döngü simülasyonu ayrı ayrı sunulmuştur. Makale grafiğinden okunan yaklaşık skorlar kesin yayımlanmış sayılar gibi ele alınmamıştır.
+3.1. Literatür Referansları ve Makale-Uyumlu Sonuçlar
+Lawhern ve ark. [9], BCI Competition IV-2a SMR deneyinde dört katlı blok çapraz doğrulama ile EEGNet ve referans yöntemleri karşılaştırmıştır. Yerel uygulamada dokuz denekte her model için 36 kat (9 × 4), beş model için toplam 180 model-kat değerlendirmesi tamamlanmıştır. Tablo 3.1’de literatür referansları verilmiştir. Tablo 3.2 denek-içi ortalama doğrulukları makale Şekil 3'ten yaklaşık okunan değerlerle yan yana verir. Makaledeki dört bloğun sınırları açıklanmadığı için bu çalışmada 288 deneme kayıt sırasına göre dört ardışık 72'lik bloğa ayrılmıştır. Hata çubukları dokuz denek ortalamasının ±2 standart hata değeridir; anlamlılık testi olarak yorumlanmamalıdır. Karşılaştırma tam replikasyon iddiası taşımaz.
+Tablo 3.1. Literatürden seçilmiş referans sonuçlar ve değerlendirme bağlamları
+Kaynak
+Veri Seti / Protokol
+Model
+Doğrulanan Değer / Aralık
+Barachant ve ark. (2012) [7]
+IV-2a, 4 sınıf, çapraz doğrulama
+CSP+LDA / MDRM
+%64,6 / %63,2
+Ang ve ark. (2012) [6]
+IV-2a test, 4 sınıf
+FBCSP (OVR / PW)
+κ = 0,569 / κ = 0,572
+Schirrmeister ve ark. (2017) [8]
+IV-2a, 4 sınıf
+FBCSP; CNN karşılaştırması
+%67,6 (0,5–2,5 s); %67,8 (0,5–4 s)
+Lawhern ve ark. (2018) [9]
+IV-2a, 4 sınıf, 4-kat blok CV
+EEGNet-8,2
+~%68 (grafikten yaklaşık)
+Doud ve ark. (2011) [15]
+64 kanal, 3B sanal helikopter
+BCI2000
+S1: %97,6 PVC; S2: %72,2 PVC
+LaFleur ve ark. (2013) [16]
+64 kanal, fiziksel AR Drone
+AR + eşik kontrolü
+Ort. %79,2 PVC; %66,3 PTC; %82,6 PPC
+3.2. Araştırma Soruları ve Protokol Farkları
+Aşağıdaki araştırma soruları deney sonuçlarıyla değerlendirildi:
+• H1 (Model karşılaştırması): Makale-uyumlu dört sınıflı deneyde beş model aynı dört bloklu protokolde değerlendirildi. CSP+LDA bu koşuda yer almadığından CNN'lerle doğrudan aynı fold'larda karşılaştırılmadı.
+• H2 (Hata-görev ilişkisi): İki sınıflı kayıt-tekrarlı kapalı döngüde sınıflandırma hataları rota düzeltmelerine yansıdı; görev tamamlama, deneğe ve eşik politikasına göre değişti. Ayrı dört sınıflı rota deneyinde doğrudan komut, üçlü çoğunluk ve komut reddi politikalarının 100’er Monte Carlo tekrarında görev tamamlanamadı.
+• H3 (Güven eşiği ödünleşimi): T'de seçilen eşik yanlış dönüşleri azalttı; ancak reddedilen komutları ve görev süresini artırdı. Düşük performanslı deneğin tamamlama oranı eşik açıkken %88'den %48'e düştü.
+Proje-özel sınıflandırma ve simülasyon hattında eğitim/model seçimi T oturumunda yapıldı, E oturumu test ve kayıtlı tahmin havuzu olarak kullanıldı. Lawhern-uyumlu deney ise T oturumunun kendi içinde dört bloklu çapraz doğrulamaydı; bu deneyin sonuçları resmi T→E testi değildir. Denekler arası 90 tekrarlı Lawhern protokolü çalışma klasöründe tanımlanmış olmakla birlikte tamamlanmış sonuç kümesine dahil değildir. Ayrı T→E hattında dört sınıflı CSP+LDA doğruluğu %63,66 ± %14,64 (ortalama ± standart sapma), kappa 0,515 ± 0,195 ve makro-F1 0,613 ± 0,164 oldu; sol/sağ FBCSP+SVM için değerler sırasıyla %82,72 ± %16,25, 0,654 ± 0,325 ve 0,822 ± 0,170 olarak ölçüldü (dokuz denek; ortalama ± örneklem standart sapması). Bu görevler iki sınıflı CSP+LDA referansını içermedi.
+3.3. 2B Sanal İHA Görev Sonuçları
+Tablo 3.2'de Lawhern-uyumlu dört sınıflı denek-içi karşılaştırma; Tablo 3.3'te ise farklı bir protokole ait iki sınıflı 2B görev sonuçları verildi. Şekil 3.1’de Tablo 3.2’deki karşılaştırmayı görselleştirir. Bu tablolar aynı sınıflandırma görevini veya aynı deney protokolünü temsil etmez.
+Tablo 3.2. Lawhern-uyumlu dört sınıflı denek-içi model karşılaştırması
+Model
+Bu çalışma doğruluk (ortalama ± 2 standart hata, %)
+Makale Şekil 3 yaklaşık (%)
+Fark (yüzde puan)
+EEGNet-4,2
+59,8 ± 12,0
+~63
+−3,2
+EEGNet-8,2
+62,8 ± 11,4
+~68
+−5,2
+DeepConvNet
+38,7 ± 9,7
+~51
+−12,3
+ShallowConvNet
+64,6 ± 10,6
+~70
+−5,4
+FBCSP
+69,5 ± 11,3
+~68
++1,5
+Şekil 3.1. Dört sınıflı SMR sonuçlarının Lawhern ve ark. [9] Şekil 3 ile karşılaştırılması
+Tablo 3.3. İki sınıflı kapalı döngü 2B İHA simülasyonu
+Çözücü / politika
+Başarı (100 tekrar)
+Ort. süre (s)
+Yanlış dönüş (ort.)
+Ort. yol (m)
+Reddedilen dönüş (ort.)
+Mükemmel
+100/100
+270
+0
+180
+0
+Rastgele
+3/100
+1.789 ± 73
+161,28
+1.192,68
+0
+En iyi denek 7
+100/100
+286,92 ± 18,09
+1,39
+191,28
+0
+Ortanca denek 1
+100/100
+305,24 ± 30,85
+2,49
+203,49
+0
+En düşük denek 2
+88/100
+1.294,61 ± 340,23
+81,09
+863,07
+0
+Denek 7, eşik açık
+100/100
+693,63 ± 235,87
+0
+462,42
+71,83
+Denek 1, eşik açık
+100/100
+612,81 ± 219,58
+1,29
+408,54
+55,19
+Denek 2, eşik açık
+48/100
+1.649,03 ± 242,34
+41,21
+1.099,35
+150,75
+Not: İki sınıflı görev T→E sol/sağ FBCSP+SVM tahminlerini kullandı. Süre ortalama ± standart sapma, diğer sayısal sütunlar tekrar ortalamasıdır. Dört sınıflı keşif simülasyonu farklı bir rota ve komut eşlemesi kullandığından bu tabloya katılmamıştır.
+Tablo 3.3’te görev süreleri başarısız uçuşlarda 1.800 s zaman aşımını içerir. Denekler E’ye bakılmadan, T performansından seçilmiştir. Eşik yanlış dönüşleri azaltmış fakat reddedilen dönüşleri artırmış; denek 2’nin tamamlama oranını %88’den %48’e düşürmüştür. Ayrı dört sınıflı Monte Carlo rotasında doğrudan komut, üçlü çoğunluk ve reddetme politikalarının 100’er tekrarında görev tamamlanmamış, gerçek etiketli tekil referans koşulunda tamamlanmıştır. Bu deneyde 9 m adım ve 8 m kapı yarıçapı kullanıldığından sonuçlar ana 2B görevle birleştirilmemiştir (results/closed_loop_summary.csv; results/uav_simulation_summary.csv). Şekil 3.2, eşik politikasının sonuçlarını karşılaştırır.
+Şekil 3.2. İki sınıflı 2B görevde eşik politikasının tamamlama ve reddedilen dönüşlere etkisi
+3.4. Sınırlılıklar, Etik Çerçeve ve Risk Yönetimi
+Çalışma çevrimdışı EEG ve simülasyonla sınırlıdır. Kapalı döngüde E oturumundan kaydedilen sınıflandırıcı tahminleri yeniden örneklenmiş; canlı EEG, kullanıcı ko-adaptasyonu ve fiziksel uçuş değerlendirilmemiştir. Makale-uyumlu analizde EMA epsilonu ve blok sınırları uygulama tercihidir; FBCSP filtreleri epoklara uygulanmıştır. MAT ipucu zamanlaması GDF olay kodlarıyla kesin doğrulanmamıştır. Dört sınıflı Monte Carlo deneyindeki başarısızlık, rota geometrisi ve komut modeli de sonucu etkileyebileceğinden tek başına şans düzeyinde sınıflandırma kanıtı değildir. SVM skorları kalibre edilmiş olasılıklar değildir. Lawhern ve ark. [9] dört bloklu çapraz doğrulamayı açıklarken tartışmada SMR için 192 eğitim denemesinden söz etmektedir. Bu çalışmadaki 144 eğitim, 72 doğrulama, 72 test denemeli bölme tam birebir yeniden üretim olarak değerlendirilmemiştir.
+4. SONUÇLAR VE ÖNERİLER
+Çalışmada BCI Competition IV-2a veri yapısı incelenmiş, Lawhern ve ark. [9] makalesinin SMR ön işleme adımları uygulanmış ve beş sınıflandırıcıyla dokuz denekli denek-içi analiz tamamlanmıştır. Ayrı proje-özel T→E hattı ve iki sınıflı kayıt-tekrarlı 2B simülasyon sonuçları da elde edilmiştir. Bulgular, FBCSP'nin makale-uyumlu koşuda en yüksek ortalama doğruluğu verdiğini; ancak denekler arası değişkenliğin yüksek olduğunu göstermiştir. Farklı protokollerin skorları bir üstünlük sıralamasında birleştirilmemiştir. Simülasyon, çevrimdışı tahminlerin görev davranışına etkisini sınamış; canlı EEG veya gerçek İHA kontrolünü kanıtlamamıştır.
+Sonraki çalışmalarda aşağıdaki adımlar önerilmektedir:
+1. Lawhern-uyumlu denekler-arası 90 tekrarlı protokol tamamlanmalı; planlanan sonuçlar makale-uyumlu denek-içi sonuçlardan ayrı raporlanmalıdır.
+2. Danışman talebindeki iki sınıflı CSP+LDA T→E referansı eklenerek, sol/sağ görevinde FBCSP+SVM ile aynı eğitim/test bölmesinde karşılaştırma yapılmalıdır.
+3. MAT deneme işaretlerinin GDF olay kodlarıyla eşlemesi doğrulanmalı; ipucu zamanlaması kesinleştirildikten sonra epoklama raporu güncellenmelidir.
+4. 2B rotanın geometrisi, kapı toleransı ve komut modeli gerçekçi görev ölçütleriyle yeniden değerlendirilmelidir. Canlı EEG ve fiziksel İHA ancak ayrı güvenlik ve etik değerlendirmelerden sonra ele alınmalıdır.
+KAYNAKLAR
+[1]Wolpaw J. R., Birbaumer N., McFarland D. J., Pfurtscheller G., Vaughan T. M., Brain-computer interfaces for communication and control, Clinical Neurophysiology, 2002, 113, 767-791.
+[2]Pfurtscheller G., Neuper C., Motor imagery and direct brain-computer communication, Proceedings of the IEEE, 2001, 89, 1123-1134.
+[3]Lotte F., Bougrain L., Cichocki A., Clerc M., Congedo M., Rakotomamonjy A., Yger F., A review of classification algorithms for EEG-based brain-computer interfaces: a 10 year update, Journal of Neural Engineering, 2018, 15, 031005.
+[4]Ramoser H., Müller-Gerking J., Pfurtscheller G., Optimal spatial filtering of single trial EEG during imagined hand movement, IEEE Transactions on Rehabilitation Engineering, 2000, 8, 441-446.
+[5]Blankertz B., Tomioka R., Lemm S., Kawanabe M., Müller K.-R., Optimizing spatial filters for robust EEG single-trial analysis, IEEE Signal Processing Magazine, 2008, 25, 41-56.
+[6]Ang K. K., Chin Z. Y., Wang C., Guan C., Zhang H., Filter bank common spatial pattern algorithm on BCI Competition IV Datasets 2a and 2b, Frontiers in Neuroscience, 2012, 6, 39.
+[7]Barachant A., Bonnet S., Congedo M., Jutten C., Multiclass brain-computer interface classification by Riemannian geometry, IEEE Transactions on Biomedical Engineering, 2012, 59, 920-928.
+[8]Schirrmeister R. T., Springenberg J. T., Fiederer L. D. J., Glasstetter M., Eggensperger K., Tangermann M., Hutter F., Burgard W., Ball T., Deep learning with convolutional neural networks for EEG decoding and visualization, Human Brain Mapping, 2017, 38, 5391-5420.
+[9]Lawhern V. J., Solon A. J., Waytowich N. R., Gordon S. M., Hung C. P., Lance B. J., EEGNet: a compact convolutional neural network for EEG-based brain-computer interfaces, Journal of Neural Engineering, 2018, 15, 056013.
+[10]Deng X., Zhang B., Yu N., Liu K., Sun K., Advanced TSGL-EEGNet for motor imagery EEG-based brain-computer interfaces, IEEE Access, 2021, 9, 25118-25130.
+[11]Liu X., Shen Y., Liu J., Yang J., Xiong P., Lin F., Parallel spatial-temporal self-attention CNN-based motor imagery classification for BCI, Frontiers in Neuroscience, 2020, 14, 587520.
+[12]Craik A., He Y., Contreras-Vidal J. L., Deep learning for electroencephalogram (EEG) classification tasks: a review, Journal of Neural Engineering, 2019, 16, 031001.
+[13]Roy Y., Banville H., Albuquerque I., Gramfort A., Falk T. H., Faubert J., Deep learning-based electroencephalography analysis: a systematic review, Journal of Neural Engineering, 2019, 16, 051001.
+[14]Royer A. S., Doud A. J., Rose M. L., He B., EEG control of a virtual helicopter in 3-dimensional space using intelligent control strategies, IEEE Transactions on Neural Systems and Rehabilitation Engineering, 2010, 18, 581-589.
+[15]Doud A. J., Lucas J. P., Pisansky M. T., He B., Continuous three-dimensional control of a virtual helicopter using a motor imagery based brain-computer interface, PLOS ONE, 2011, 6(10), e26322.
+[16]LaFleur K., Cassady K., Doud A., Shades K., Rogin E., He B., Quadcopter control in three-dimensional space using a noninvasive motor imagery-based brain-computer interface, Journal of Neural Engineering, 2013, 10, 046003.
+[17]Dumitrescu C., Costea I.-M., Semenescu A., Using brain-computer interface to control a virtual drone using non-invasive motor imagery and machine learning, Applied Sciences, 2021, 11, 11876.
+[18]Duan X., Xie S., Xie X., Meng Y., Xu Z., Quadcopter flight control using a non-invasive multi-modal brain computer interface, Frontiers in Neurorobotics, 2019, 13, 23.
+[19]Binnendijk A., Marler T., Bartels E. M., Brain-Computer Interfaces: U.S. Military Applications and Implications — An Initial Assessment, RAND Corporation, 2020.
+[20]Jayaram V., Barachant A., MOABB: trustworthy algorithm benchmarking for BCIs, Journal of Neural Engineering, 2018, 15, 066011.
+[21]Tangermann M., Müller K.-R., Aertsen A., Birbaumer N., Braun C., Brunner C., Leeb R., Mehring C., Miller K. J., Müller-Putz G. R., Nolte G., Pfurtscheller G., Preissl H., Schalk G., Schlögl A., Vidaurre C., Waldert S., Blankertz B., Review of the BCI Competition IV, Frontiers in Neuroscience, 2012, 6, 55.
+[22]Schalk G., EEG Motor Movement/Imagery Dataset (version 1.0.0), PhysioNet, 2009, DOI: 10.13026/C28G6P.
+[23]Lee M.-H., Kwon O.-Y., Kim Y.-J., Kim H.-K., Lee Y.-E., Williamson J., Fazli S., Lee S.-W., EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy, GigaScience, 2019, 8(5), giz002, DOI: 10.1093/gigascience/giz002.
+EKLER
+Ek-A. Çalışma Paketleri ve Deney Durumu
+Ek A — Lawhern-uyumlu denek-içi çıktı: Lawhern_2018_J._Neural_Eng._15_056013/results/paper_smr/paper_20261219_031440/ (summary.csv, fold_scores.csv, paper_comparison.csv, paper_comparison.md ve figures/dogruluk_karsilastirma_tr.png). Proje-özel sonuçlar: results/final_T_to_E.csv, results/closed_loop_summary.csv, results/uav_simulation_summary.csv ve figures/closed_loop_trajectories.png. Çalışma kopyası henüz sabit bir commit/etiketle ilişkilendirilmedi. Kod deposu: https://github.com/asliui/bci-uav.
+Gerçekleştirilen deney ve yazım aşamalarının mevcut durumu Tablo A.1'de özetlenmiştir.
+Tablo A.1. Çalışma paketleri ve mevcut durum
+İş paketi
+Durum
+Gerçekleştirilen çıktı / açık iş
+Veri ve protokol
+Tamamlandı
+Dokuz denek ve T/E oturumları incelendi; yöntemler ayrı protokoller olarak kaydedildi.
+Makale-uyumlu SMR
+Denek içi tamamlandı
+9 denek × 4 fold × 5 model; denekler-arası 90 tekrar henüz tamamlanmadı.
+T→E ve 2B İHA
+İki sınıflı deney tamamlandı
+T→E metrikleri ve 100 tekrar; dört sınıflı rota ayrı keşif çalışmasıdır.
+Raporlama ve doğrulama
+Kısmi
+CSP+LDA iki sınıf referansı, GDF olay eşlemesi ve son ortam dökümü bekliyor.
+Ek-B. Tekrar Üretilebilirlik Kontrol Listesi
+Tamamlandı — BCI Competition IV-2a / MOABB BNCI2014_001 veri dosyaları ve dokuz katılımcının oturum yapısı belgelendi.
+Tamamlandı — EOG ve STI özellik olarak kullanılmadı; 22 EEG kanalı korundu.
+Protokole bağlı — T→E hattında seçim T ile sınırlandı. Makale-uyumlu hatta nedensel filtre ve EMA sürekli kayıt üzerinde uygulandı; model seçimi her fold'un eğitim/doğrulama blokları içinde yapıldı. Bu ayrım yöntem bölümünde açıklanmalıdır.
+Kısmen — Çalışma ortamı ve komutlar kayıtlıdır; son teslimde tüm doğrudan bağımlılık sürümleri ve rastgele tohumlar tek bir ortam dökümünde sabitlenmelidir.
+Tamamlandı — Kod, deney CSV'leri ve grafiklerin yolları Ek-A'da listelenmiştir; son teslim öncesinde çalışma kopyasının commit/etiket bilgisi sabitlenmelidir.
+Ek-C. Örnek uçuş yörüngeleri
+Şekil C.1, iki sınıflı deneyin ilk tekrarına ait özgün yörünge görselidir. Paneller sırasıyla mükemmel, rastgele, en iyi (7), ortanca (1) ve en düşük (2) deneği gösterir. “Done” görevin tamamlandığını, “timeout” zaman aşımını belirtir. Düz çizgi rotası 152 m, kapı yarıçapı 10 m’dir.
+Şekil C.1. İki sınıflı kayıt-tekrarlı deneyin örnek yörüngeleri (tekrar 0)
+KİŞİSEL YAYIN VE ESERLER
+Bu tez çalışması kapsamında henüz yayımlanmış bir bilimsel yayın veya bildiri bulunmamaktadır.
+ÖZGEÇMİŞ
+Mehmet Emirhan KUL
+2023 yılında Kocaeli Üniversitesi Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü’nde lisans eğitimine başladı. Ağustos–Eylül 2026 döneminde Yaltes bünyesinde yazılım mühendisliği stajı gerçekleştirdi. Teknopark bağlantılı Cyberus siber güvenlik takımı ve akademisi kapsamında sızma testi ve CTF çalışmalarına katıldı. İlgi alanları arasında beyin-bilgisayar arayüzleri, makine öğrenmesi ve siber güvenlik yer almaktadır.
+Aslı UZAR
+26 Mayıs 2005 tarihinde Ankara’nın Keçiören ilçesinde doğdu. Karabük Alparslan Gazi Anadolu Lisesi’nden mezun oldu. Kocaeli Üniversitesi Mühendislik Fakültesi Bilgisayar Mühendisliği Bölümü’nde lisans eğitimini sürdürmektedir. IEEE KOU Computer Society başkanlığı ve IEEE KOU İKTUAV takımında yazılım kaptanlığı görevlerinde bulundu. 2026 yılında Erasmus+ öğrenci değişim programı kapsamında Romanya’da Alexandru Ioan Cuza Üniversitesi’nde eğitim aldı; Politem Plastik ve Farel Plastik bünyesinde bilgi teknolojileri alanında staj yaptı. İlgi alanları arasında sistem mimarisi, DevOps, yazılım geliştirme ve insan-bilgisayar etkileşimi bulunmaktadır.
