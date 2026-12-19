@@ -1,0 +1,66 @@
+Run directory: C:\Users\Emirhan\Desktop\bci-uav\Lawhern_2018_J._Neural_Eng._15_056013\results\run_20261218_184525
+Subjects: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+CV: session T only; session E is held out until configuration selection.
+subject=1 session=T epochs=(288, 22, 751) artifact_flags_retained=15
+starting CV: subject=1 model=EEGNet-4,2
+subject=1 model=EEGNet-4,2 fold=1/5 epochs=286 best_epoch=236 accuracy=0.724 kappa=0.631 macro_f1=0.719 elapsed=243.0s
+subject=1 model=EEGNet-4,2 fold=2/5 epochs=404 best_epoch=354 accuracy=0.741 kappa=0.655 macro_f1=0.738 elapsed=327.6s
+subject=1 model=EEGNet-4,2 fold=3/5 epochs=324 best_epoch=274 accuracy=0.724 kappa=0.633 macro_f1=0.709 elapsed=263.4s
+subject=1 model=EEGNet-4,2 fold=4/5 epochs=367 best_epoch=317 accuracy=0.807 kappa=0.743 macro_f1=0.806 elapsed=293.0s
+subject=1 model=EEGNet-4,2 fold=5/5 epochs=295 best_epoch=245 accuracy=0.702 kappa=0.602 macro_f1=0.699 elapsed=236.4s
+starting CV: subject=1 model=EEGNet-8,2
+subject=1 model=EEGNet-8,2 fold=1/5 epochs=304 best_epoch=254 accuracy=0.724 kappa=0.631 macro_f1=0.717 elapsed=394.6s
+subject=1 model=EEGNet-8,2 fold=2/5 epochs=219 best_epoch=169 accuracy=0.810 kappa=0.747 macro_f1=0.810 elapsed=283.9s
+subject=1 model=EEGNet-8,2 fold=3/5 epochs=416 best_epoch=366 accuracy=0.793 kappa=0.725 macro_f1=0.784 elapsed=538.7s
+subject=1 model=EEGNet-8,2 fold=4/5 epochs=274 best_epoch=224 accuracy=0.825 kappa=0.766 macro_f1=0.821 elapsed=360.8s
+subject=1 model=EEGNet-8,2 fold=5/5 epochs=297 best_epoch=247 accuracy=0.789 kappa=0.719 macro_f1=0.770 elapsed=389.1s
+subject=2 session=T epochs=(288, 22, 751) artifact_flags_retained=18
+starting CV: subject=2 model=EEGNet-4,2
+subject=2 model=EEGNet-4,2 fold=1/5 epochs=281 best_epoch=231 accuracy=0.483 kappa=0.310 macro_f1=0.474 elapsed=228.6s
+subject=2 model=EEGNet-4,2 fold=2/5 epochs=404 best_epoch=354 accuracy=0.638 kappa=0.517 macro_f1=0.635 elapsed=332.2s
+subject=2 model=EEGNet-4,2 fold=3/5 epochs=55 best_epoch=5 accuracy=0.224 kappa=-0.028 macro_f1=0.208 elapsed=46.2s
+subject=2 model=EEGNet-4,2 fold=4/5 epochs=434 best_epoch=384 accuracy=0.614 kappa=0.486 macro_f1=0.609 elapsed=352.4s
+subject=2 model=EEGNet-4,2 fold=5/5 epochs=204 best_epoch=154 accuracy=0.649 kappa=0.532 macro_f1=0.642 elapsed=165.4s
+starting CV: subject=2 model=EEGNet-8,2
+subject=2 model=EEGNet-8,2 fold=1/5 epochs=379 best_epoch=329 accuracy=0.466 kappa=0.290 macro_f1=0.472 elapsed=480.6s
+subject=2 model=EEGNet-8,2 fold=2/5 epochs=96 best_epoch=46 accuracy=0.345 kappa=0.128 macro_f1=0.326 elapsed=143.5s
+subject=2 model=EEGNet-8,2 fold=3/5 epochs=60 best_epoch=10 accuracy=0.362 kappa=0.149 macro_f1=0.353 elapsed=89.6s
+subject=2 model=EEGNet-8,2 fold=4/5 epochs=228 best_epoch=178 accuracy=0.614 kappa=0.486 macro_f1=0.611 elapsed=335.9s
+subject=2 model=EEGNet-8,2 fold=5/5 epochs=210 best_epoch=160 accuracy=0.632 kappa=0.508 macro_f1=0.624 elapsed=277.4s
+subject=3 session=T epochs=(288, 22, 751) artifact_flags_retained=18
+starting CV: subject=3 model=EEGNet-4,2
+subject=3 model=EEGNet-4,2 fold=1/5 epochs=216 best_epoch=166 accuracy=0.741 kappa=0.655 macro_f1=0.741 elapsed=176.9s
+subject=3 model=EEGNet-4,2 fold=2/5 epochs=173 best_epoch=123 accuracy=0.638 kappa=0.518 macro_f1=0.620 elapsed=187.5s
+subject=3 model=EEGNet-4,2 fold=3/5 epochs=366 best_epoch=316 accuracy=0.862 kappa=0.816 macro_f1=0.860 elapsed=504.1s
+subject=3 model=EEGNet-4,2 fold=4/5 epochs=292 best_epoch=242 accuracy=0.789 kappa=0.719 macro_f1=0.783 elapsed=398.0s
+subject=3 model=EEGNet-4,2 fold=5/5 epochs=277 best_epoch=227 accuracy=0.754 kappa=0.672 macro_f1=0.753 elapsed=374.7s
+starting CV: subject=3 model=EEGNet-8,2
+subject=3 model=EEGNet-8,2 fold=1/5 epochs=410 best_epoch=360 accuracy=0.948 kappa=0.931 macro_f1=0.948 elapsed=709.5s
+subject=3 model=EEGNet-8,2 fold=2/5 epochs=178 best_epoch=128 accuracy=0.828 kappa=0.770 macro_f1=0.827 elapsed=308.6s
+subject=3 model=EEGNet-8,2 fold=3/5 epochs=386 best_epoch=336 accuracy=0.897 kappa=0.862 macro_f1=0.896 elapsed=596.6s
+subject=3 model=EEGNet-8,2 fold=4/5 epochs=400 best_epoch=350 accuracy=0.895 kappa=0.860 macro_f1=0.892 elapsed=716.3s
+subject=3 model=EEGNet-8,2 fold=5/5 epochs=260 best_epoch=210 accuracy=0.825 kappa=0.766 macro_f1=0.827 elapsed=466.2s
+subject=4 session=T epochs=(288, 22, 751) artifact_flags_retained=26
+starting CV: subject=4 model=EEGNet-4,2
+subject=4 model=EEGNet-4,2 fold=1/5 epochs=271 best_epoch=221 accuracy=0.379 kappa=0.175 macro_f1=0.373 elapsed=375.0s
+subject=4 model=EEGNet-4,2 fold=2/5 epochs=71 best_epoch=21 accuracy=0.293 kappa=0.057 macro_f1=0.285 elapsed=100.8s
+subject=4 model=EEGNet-4,2 fold=3/5 epochs=92 best_epoch=42 accuracy=0.328 kappa=0.105 macro_f1=0.322 elapsed=127.9s
+subject=4 model=EEGNet-4,2 fold=4/5 epochs=102 best_epoch=52 accuracy=0.368 kappa=0.154 macro_f1=0.343 elapsed=142.0s
+subject=4 model=EEGNet-4,2 fold=5/5 epochs=114 best_epoch=64 accuracy=0.491 kappa=0.321 macro_f1=0.494 elapsed=156.8s
+starting CV: subject=4 model=EEGNet-8,2
+subject=4 model=EEGNet-8,2 fold=1/5 epochs=219 best_epoch=169 accuracy=0.397 kappa=0.196 macro_f1=0.396 elapsed=374.8s
+subject=4 model=EEGNet-8,2 fold=2/5 epochs=255 best_epoch=205 accuracy=0.483 kappa=0.311 macro_f1=0.481 elapsed=439.8s
+subject=4 model=EEGNet-8,2 fold=3/5 epochs=182 best_epoch=132 accuracy=0.517 kappa=0.358 macro_f1=0.515 elapsed=314.8s
+subject=4 model=EEGNet-8,2 fold=4/5 epochs=51 best_epoch=1 accuracy=0.281 kappa=0.044 macro_f1=0.248 elapsed=89.2s
+subject=4 model=EEGNet-8,2 fold=5/5 epochs=242 best_epoch=192 accuracy=0.474 kappa=0.299 macro_f1=0.470 elapsed=411.9s
+subject=5 session=T epochs=(288, 22, 751) artifact_flags_retained=26
+starting CV: subject=5 model=EEGNet-4,2
+subject=5 model=EEGNet-4,2 fold=1/5 epochs=235 best_epoch=185 accuracy=0.534 kappa=0.381 macro_f1=0.531 elapsed=327.8s
+subject=5 model=EEGNet-4,2 fold=2/5 epochs=76 best_epoch=26 accuracy=0.362 kappa=0.149 macro_f1=0.361 elapsed=105.8s
+subject=5 model=EEGNet-4,2 fold=3/5 epochs=246 best_epoch=196 accuracy=0.431 kappa=0.240 macro_f1=0.422 elapsed=335.7s
+subject=5 model=EEGNet-4,2 fold=4/5 epochs=220 best_epoch=170 accuracy=0.351 kappa=0.135 macro_f1=0.337 elapsed=300.2s
+subject=5 model=EEGNet-4,2 fold=5/5 epochs=132 best_epoch=82 accuracy=0.368 kappa=0.158 macro_f1=0.370 elapsed=180.9s
+starting CV: subject=5 model=EEGNet-8,2
+subject=5 model=EEGNet-8,2 fold=1/5 epochs=205 best_epoch=155 accuracy=0.500 kappa=0.334 macro_f1=0.496 elapsed=352.3s
+subject=5 model=EEGNet-8,2 fold=2/5 epochs=54 best_epoch=4 accuracy=0.259 kappa=0.013 macro_f1=0.254 elapsed=95.2s
+subject=5 model=EEGNet-8,2 fold=3/5 epochs=129 best_epoch=79 accuracy=0.379 kappa=0.170 macro_f1=0.364 elapsed=222.2s

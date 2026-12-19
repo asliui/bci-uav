@@ -1,0 +1,289 @@
+analysis,subject,model,fold,train_blocks,validation_block,test_block,repeat,trial_index_in_session,true_label,true_class,predicted_label,predicted_class,confidence
+within,1,FBCSP,1,3 4,2,1,1,1,3,tongue,3,tongue,0.5739289030146923
+within,1,FBCSP,1,3 4,2,1,1,2,2,feet,2,feet,0.49212879153873
+within,1,FBCSP,1,3 4,2,1,1,3,1,right hand,1,right hand,0.5250523381670037
+within,1,FBCSP,1,3 4,2,1,1,4,0,left hand,0,left hand,0.5374890721319109
+within,1,FBCSP,1,3 4,2,1,1,5,0,left hand,0,left hand,0.24992295564744604
+within,1,FBCSP,1,3 4,2,1,1,6,1,right hand,1,right hand,0.7484971198099895
+within,1,FBCSP,1,3 4,2,1,1,7,2,feet,2,feet,0.5095884921611599
+within,1,FBCSP,1,3 4,2,1,1,8,3,tongue,2,feet,0.38216862145682484
+within,1,FBCSP,1,3 4,2,1,1,9,1,right hand,1,right hand,0.5325234005486957
+within,1,FBCSP,1,3 4,2,1,1,10,2,feet,2,feet,0.40035339115343677
+within,1,FBCSP,1,3 4,2,1,1,11,0,left hand,3,tongue,0.5594199059337019
+within,1,FBCSP,1,3 4,2,1,1,12,0,left hand,0,left hand,0.42467372126695485
+within,1,FBCSP,1,3 4,2,1,1,13,0,left hand,0,left hand,0.3776275438923925
+within,1,FBCSP,1,3 4,2,1,1,14,3,tongue,2,feet,0.36336544158667844
+within,1,FBCSP,1,3 4,2,1,1,15,1,right hand,1,right hand,0.5543351635637105
+within,1,FBCSP,1,3 4,2,1,1,16,1,right hand,1,right hand,0.42837399026694956
+within,1,FBCSP,1,3 4,2,1,1,17,0,left hand,0,left hand,0.6782020898310083
+within,1,FBCSP,1,3 4,2,1,1,18,0,left hand,0,left hand,0.7355725923899745
+within,1,FBCSP,1,3 4,2,1,1,19,2,feet,2,feet,0.28955081270543626
+within,1,FBCSP,1,3 4,2,1,1,20,0,left hand,0,left hand,0.41806020360300705
+within,1,FBCSP,1,3 4,2,1,1,21,1,right hand,1,right hand,0.3491452116923546
+within,1,FBCSP,1,3 4,2,1,1,22,3,tongue,2,feet,0.19885992749277756
+within,1,FBCSP,1,3 4,2,1,1,23,3,tongue,3,tongue,0.5158564637230532
+within,1,FBCSP,1,3 4,2,1,1,24,2,feet,0,left hand,0.5359520523720288
+within,1,FBCSP,1,3 4,2,1,1,25,0,left hand,0,left hand,0.31781986220128083
+within,1,FBCSP,1,3 4,2,1,1,26,3,tongue,3,tongue,0.6256337207263215
+within,1,FBCSP,1,3 4,2,1,1,27,3,tongue,3,tongue,0.6301671941903194
+within,1,FBCSP,1,3 4,2,1,1,28,1,right hand,1,right hand,0.3749423358422624
+within,1,FBCSP,1,3 4,2,1,1,29,3,tongue,3,tongue,0.6219309116578093
+within,1,FBCSP,1,3 4,2,1,1,30,3,tongue,3,tongue,0.5397750074717563
+within,1,FBCSP,1,3 4,2,1,1,31,1,right hand,1,right hand,0.5246351939265848
+within,1,FBCSP,1,3 4,2,1,1,32,0,left hand,0,left hand,0.6008431566185535
+within,1,FBCSP,1,3 4,2,1,1,33,1,right hand,1,right hand,0.6434190864753275
+within,1,FBCSP,1,3 4,2,1,1,34,2,feet,3,tongue,0.41881735171784523
+within,1,FBCSP,1,3 4,2,1,1,35,2,feet,1,right hand,0.195213835572265
+within,1,FBCSP,1,3 4,2,1,1,36,2,feet,3,tongue,0.6146931902257745
+within,1,FBCSP,1,3 4,2,1,1,37,3,tongue,3,tongue,0.7008521061247166
+within,1,FBCSP,1,3 4,2,1,1,38,2,feet,1,right hand,0.4361630600357361
+within,1,FBCSP,1,3 4,2,1,1,39,0,left hand,1,right hand,0.5272572558904337
+within,1,FBCSP,1,3 4,2,1,1,40,3,tongue,3,tongue,0.39204113442378813
+within,1,FBCSP,1,3 4,2,1,1,41,1,right hand,0,left hand,0.44973570312487865
+within,1,FBCSP,1,3 4,2,1,1,42,2,feet,3,tongue,0.3246919371387122
+within,1,FBCSP,1,3 4,2,1,1,43,1,right hand,0,left hand,0.5811199583806193
+within,1,FBCSP,1,3 4,2,1,1,44,2,feet,2,feet,0.367684443764512
+within,1,FBCSP,1,3 4,2,1,1,45,3,tongue,3,tongue,0.7045043219167042
+within,1,FBCSP,1,3 4,2,1,1,46,1,right hand,1,right hand,0.5376609672582305
+within,1,FBCSP,1,3 4,2,1,1,47,2,feet,2,feet,0.40764017199368585
+within,1,FBCSP,1,3 4,2,1,1,48,0,left hand,0,left hand,0.7208952107264348
+within,1,FBCSP,1,3 4,2,1,1,49,0,left hand,0,left hand,0.5434806371684353
+within,1,FBCSP,1,3 4,2,1,1,50,0,left hand,1,right hand,0.515682799628795
+within,1,FBCSP,1,3 4,2,1,1,51,3,tongue,2,feet,0.3994313180049567
+within,1,FBCSP,1,3 4,2,1,1,52,1,right hand,1,right hand,0.5794423439773707
+within,1,FBCSP,1,3 4,2,1,1,53,0,left hand,0,left hand,0.2842490659250942
+within,1,FBCSP,1,3 4,2,1,1,54,2,feet,2,feet,0.5389576998977007
+within,1,FBCSP,1,3 4,2,1,1,55,0,left hand,0,left hand,0.567361018284939
+within,1,FBCSP,1,3 4,2,1,1,56,2,feet,3,tongue,0.7317459223268249
+within,1,FBCSP,1,3 4,2,1,1,57,1,right hand,0,left hand,0.6448216168922739
+within,1,FBCSP,1,3 4,2,1,1,58,3,tongue,3,tongue,0.5180646799142359
+within,1,FBCSP,1,3 4,2,1,1,59,0,left hand,0,left hand,0.6878992407716296
+within,1,FBCSP,1,3 4,2,1,1,60,2,feet,3,tongue,0.6713658146173769
+within,1,FBCSP,1,3 4,2,1,1,61,2,feet,3,tongue,0.6995682078413277
+within,1,FBCSP,1,3 4,2,1,1,62,0,left hand,1,right hand,0.5928609727823151
+within,1,FBCSP,1,3 4,2,1,1,63,2,feet,2,feet,0.49043171121071305
+within,1,FBCSP,1,3 4,2,1,1,64,1,right hand,1,right hand,0.7100548583242231
+within,1,FBCSP,1,3 4,2,1,1,65,3,tongue,3,tongue,0.5791445788299602
+within,1,FBCSP,1,3 4,2,1,1,66,3,tongue,3,tongue,0.5970096625059873
+within,1,FBCSP,1,3 4,2,1,1,67,3,tongue,3,tongue,0.5364810588991621
+within,1,FBCSP,1,3 4,2,1,1,68,2,feet,3,tongue,0.20574710868468657
+within,1,FBCSP,1,3 4,2,1,1,69,0,left hand,0,left hand,0.4611344360566637
+within,1,FBCSP,1,3 4,2,1,1,70,3,tongue,3,tongue,0.6583228492473014
+within,1,FBCSP,1,3 4,2,1,1,71,1,right hand,1,right hand,0.5982959440447537
+within,1,FBCSP,1,3 4,2,1,1,72,3,tongue,2,feet,0.34144590832366883
+within,1,FBCSP,2,1 4,3,2,1,73,1,right hand,1,right hand,0.7652938673913707
+within,1,FBCSP,2,1 4,3,2,1,74,0,left hand,0,left hand,0.8022056419901148
+within,1,FBCSP,2,1 4,3,2,1,75,2,feet,3,tongue,0.4768969612698702
+within,1,FBCSP,2,1 4,3,2,1,76,1,right hand,1,right hand,0.616335613003656
+within,1,FBCSP,2,1 4,3,2,1,77,0,left hand,0,left hand,0.4858384388427692
+within,1,FBCSP,2,1 4,3,2,1,78,2,feet,2,feet,0.43293921807033364
+within,1,FBCSP,2,1 4,3,2,1,79,2,feet,3,tongue,0.5875310072612883
+within,1,FBCSP,2,1 4,3,2,1,80,0,left hand,0,left hand,0.6973276916724653
+within,1,FBCSP,2,1 4,3,2,1,81,2,feet,3,tongue,0.6203264189788908
+within,1,FBCSP,2,1 4,3,2,1,82,3,tongue,3,tongue,0.538090269653751
+within,1,FBCSP,2,1 4,3,2,1,83,3,tongue,3,tongue,0.47461023730010843
+within,1,FBCSP,2,1 4,3,2,1,84,1,right hand,1,right hand,0.51343233931922
+within,1,FBCSP,2,1 4,3,2,1,85,0,left hand,0,left hand,0.43305714182311
+within,1,FBCSP,2,1 4,3,2,1,86,1,right hand,2,feet,0.548816134914567
+within,1,FBCSP,2,1 4,3,2,1,87,3,tongue,3,tongue,0.627888813967307
+within,1,FBCSP,2,1 4,3,2,1,88,1,right hand,1,right hand,0.5637034933979763
+within,1,FBCSP,2,1 4,3,2,1,89,3,tongue,3,tongue,0.744830804955353
+within,1,FBCSP,2,1 4,3,2,1,90,2,feet,2,feet,0.31926534002320306
+within,1,FBCSP,2,1 4,3,2,1,91,1,right hand,0,left hand,0.5729972350177125
+within,1,FBCSP,2,1 4,3,2,1,92,1,right hand,1,right hand,0.5695782896992941
+within,1,FBCSP,2,1 4,3,2,1,93,1,right hand,1,right hand,0.6632765862214473
+within,1,FBCSP,2,1 4,3,2,1,94,2,feet,3,tongue,0.6917788388544436
+within,1,FBCSP,2,1 4,3,2,1,95,3,tongue,3,tongue,0.3538724217968829
+within,1,FBCSP,2,1 4,3,2,1,96,0,left hand,0,left hand,0.4371465869711363
+within,1,FBCSP,2,1 4,3,2,1,97,1,right hand,1,right hand,0.5055400896480619
+within,1,FBCSP,2,1 4,3,2,1,98,3,tongue,3,tongue,0.38108820143277294
+within,1,FBCSP,2,1 4,3,2,1,99,0,left hand,0,left hand,0.2597488466251964
+within,1,FBCSP,2,1 4,3,2,1,100,2,feet,2,feet,0.33349921178476927
+within,1,FBCSP,2,1 4,3,2,1,101,2,feet,2,feet,0.6146013672582051
+within,1,FBCSP,2,1 4,3,2,1,102,3,tongue,3,tongue,0.6393093631916803
+within,1,FBCSP,2,1 4,3,2,1,103,0,left hand,0,left hand,0.5112653445740638
+within,1,FBCSP,2,1 4,3,2,1,104,0,left hand,1,right hand,0.5589531799083844
+within,1,FBCSP,2,1 4,3,2,1,105,2,feet,3,tongue,0.5043566560257029
+within,1,FBCSP,2,1 4,3,2,1,106,1,right hand,1,right hand,0.6805086078965998
+within,1,FBCSP,2,1 4,3,2,1,107,3,tongue,3,tongue,0.7453389399917243
+within,1,FBCSP,2,1 4,3,2,1,108,3,tongue,3,tongue,0.5741247080298527
+within,1,FBCSP,2,1 4,3,2,1,109,3,tongue,3,tongue,0.4953945264115441
+within,1,FBCSP,2,1 4,3,2,1,110,1,right hand,1,right hand,0.4999419666601244
+within,1,FBCSP,2,1 4,3,2,1,111,0,left hand,3,tongue,0.36826304723720577
+within,1,FBCSP,2,1 4,3,2,1,112,2,feet,2,feet,0.5416159554772436
+within,1,FBCSP,2,1 4,3,2,1,113,1,right hand,1,right hand,0.6122491095841732
+within,1,FBCSP,2,1 4,3,2,1,114,3,tongue,3,tongue,0.6729818657971751
+within,1,FBCSP,2,1 4,3,2,1,115,0,left hand,3,tongue,0.32301352756877877
+within,1,FBCSP,2,1 4,3,2,1,116,3,tongue,3,tongue,0.6538660268848397
+within,1,FBCSP,2,1 4,3,2,1,117,2,feet,3,tongue,0.4534605370182644
+within,1,FBCSP,2,1 4,3,2,1,118,1,right hand,1,right hand,0.6069099013803086
+within,1,FBCSP,2,1 4,3,2,1,119,3,tongue,3,tongue,0.5900518839727072
+within,1,FBCSP,2,1 4,3,2,1,120,3,tongue,3,tongue,0.6928993891267006
+within,1,FBCSP,2,1 4,3,2,1,121,0,left hand,0,left hand,0.785330405438669
+within,1,FBCSP,2,1 4,3,2,1,122,1,right hand,0,left hand,0.40100586867586097
+within,1,FBCSP,2,1 4,3,2,1,123,1,right hand,1,right hand,0.5514035045070981
+within,1,FBCSP,2,1 4,3,2,1,124,2,feet,2,feet,0.32186383872973673
+within,1,FBCSP,2,1 4,3,2,1,125,3,tongue,3,tongue,0.4526600255591781
+within,1,FBCSP,2,1 4,3,2,1,126,1,right hand,1,right hand,0.36062906600824
+within,1,FBCSP,2,1 4,3,2,1,127,0,left hand,0,left hand,0.40509151530884585
+within,1,FBCSP,2,1 4,3,2,1,128,0,left hand,0,left hand,0.44707559361806876
+within,1,FBCSP,2,1 4,3,2,1,129,3,tongue,3,tongue,0.6938252655348219
+within,1,FBCSP,2,1 4,3,2,1,130,1,right hand,1,right hand,0.5716884942042605
+within,1,FBCSP,2,1 4,3,2,1,131,0,left hand,0,left hand,0.5598923162270418
+within,1,FBCSP,2,1 4,3,2,1,132,2,feet,3,tongue,0.5632097398570635
+within,1,FBCSP,2,1 4,3,2,1,133,1,right hand,0,left hand,0.60300850703715
+within,1,FBCSP,2,1 4,3,2,1,134,1,right hand,1,right hand,0.6038725004103297
+within,1,FBCSP,2,1 4,3,2,1,135,2,feet,2,feet,0.47752405359411987
+within,1,FBCSP,2,1 4,3,2,1,136,0,left hand,0,left hand,0.42057616474618625
+within,1,FBCSP,2,1 4,3,2,1,137,3,tongue,3,tongue,0.719554588889096
+within,1,FBCSP,2,1 4,3,2,1,138,2,feet,3,tongue,0.4738208866664112
+within,1,FBCSP,2,1 4,3,2,1,139,2,feet,2,feet,0.47996871681300274
+within,1,FBCSP,2,1 4,3,2,1,140,2,feet,3,tongue,0.624112847315325
+within,1,FBCSP,2,1 4,3,2,1,141,2,feet,3,tongue,0.32639121146752476
+within,1,FBCSP,2,1 4,3,2,1,142,0,left hand,0,left hand,0.5975665556575368
+within,1,FBCSP,2,1 4,3,2,1,143,1,right hand,1,right hand,0.49307176675428527
+within,1,FBCSP,2,1 4,3,2,1,144,0,left hand,0,left hand,0.34710889591101385
+within,1,FBCSP,3,1 2,4,3,1,145,1,right hand,1,right hand,0.6410548724802335
+within,1,FBCSP,3,1 2,4,3,1,146,0,left hand,0,left hand,0.5378531476671479
+within,1,FBCSP,3,1 2,4,3,1,147,0,left hand,0,left hand,0.5669251853728245
+within,1,FBCSP,3,1 2,4,3,1,148,2,feet,2,feet,0.4614482941082742
+within,1,FBCSP,3,1 2,4,3,1,149,2,feet,2,feet,0.32818359178410517
+within,1,FBCSP,3,1 2,4,3,1,150,1,right hand,1,right hand,0.5068006557129068
+within,1,FBCSP,3,1 2,4,3,1,151,2,feet,2,feet,0.23589635205861753
+within,1,FBCSP,3,1 2,4,3,1,152,3,tongue,3,tongue,0.347168148856287
+within,1,FBCSP,3,1 2,4,3,1,153,0,left hand,0,left hand,0.4582474012071211
+within,1,FBCSP,3,1 2,4,3,1,154,3,tongue,3,tongue,0.5728475843937252
+within,1,FBCSP,3,1 2,4,3,1,155,0,left hand,0,left hand,0.4274833801911196
+within,1,FBCSP,3,1 2,4,3,1,156,0,left hand,0,left hand,0.6245670684746761
+within,1,FBCSP,3,1 2,4,3,1,157,1,right hand,1,right hand,0.7027182511524408
+within,1,FBCSP,3,1 2,4,3,1,158,3,tongue,3,tongue,0.558706928482417
+within,1,FBCSP,3,1 2,4,3,1,159,2,feet,3,tongue,0.47135150398032244
+within,1,FBCSP,3,1 2,4,3,1,160,1,right hand,1,right hand,0.6795224159713444
+within,1,FBCSP,3,1 2,4,3,1,161,3,tongue,3,tongue,0.3692310749921733
+within,1,FBCSP,3,1 2,4,3,1,162,2,feet,2,feet,0.36020807682079276
+within,1,FBCSP,3,1 2,4,3,1,163,3,tongue,2,feet,0.5286846270904941
+within,1,FBCSP,3,1 2,4,3,1,164,2,feet,2,feet,0.23342703060389558
+within,1,FBCSP,3,1 2,4,3,1,165,3,tongue,3,tongue,0.6217969223728427
+within,1,FBCSP,3,1 2,4,3,1,166,1,right hand,1,right hand,0.6602863030274119
+within,1,FBCSP,3,1 2,4,3,1,167,1,right hand,1,right hand,0.5765474374709929
+within,1,FBCSP,3,1 2,4,3,1,168,3,tongue,2,feet,0.33842508020336076
+within,1,FBCSP,3,1 2,4,3,1,169,0,left hand,0,left hand,0.23593234132203306
+within,1,FBCSP,3,1 2,4,3,1,170,1,right hand,1,right hand,0.5563428908142248
+within,1,FBCSP,3,1 2,4,3,1,171,1,right hand,1,right hand,0.4942880885561213
+within,1,FBCSP,3,1 2,4,3,1,172,1,right hand,1,right hand,0.44523608609068854
+within,1,FBCSP,3,1 2,4,3,1,173,2,feet,3,tongue,0.5496640207863858
+within,1,FBCSP,3,1 2,4,3,1,174,3,tongue,2,feet,0.46155715035284056
+within,1,FBCSP,3,1 2,4,3,1,175,0,left hand,0,left hand,0.5436645237232829
+within,1,FBCSP,3,1 2,4,3,1,176,3,tongue,3,tongue,0.6673881065241464
+within,1,FBCSP,3,1 2,4,3,1,177,0,left hand,1,right hand,0.7553998254815378
+within,1,FBCSP,3,1 2,4,3,1,178,2,feet,2,feet,0.337405116400134
+within,1,FBCSP,3,1 2,4,3,1,179,0,left hand,1,right hand,0.4717741578570462
+within,1,FBCSP,3,1 2,4,3,1,180,3,tongue,3,tongue,0.738883107446724
+within,1,FBCSP,3,1 2,4,3,1,181,0,left hand,0,left hand,0.6549690797636935
+within,1,FBCSP,3,1 2,4,3,1,182,2,feet,2,feet,0.3588188753772817
+within,1,FBCSP,3,1 2,4,3,1,183,0,left hand,0,left hand,0.5779318603778594
+within,1,FBCSP,3,1 2,4,3,1,184,1,right hand,1,right hand,0.4508485692541167
+within,1,FBCSP,3,1 2,4,3,1,185,2,feet,3,tongue,0.517679353460843
+within,1,FBCSP,3,1 2,4,3,1,186,2,feet,2,feet,0.5831068812043949
+within,1,FBCSP,3,1 2,4,3,1,187,3,tongue,3,tongue,0.6717169631224214
+within,1,FBCSP,3,1 2,4,3,1,188,0,left hand,0,left hand,0.5804333769572284
+within,1,FBCSP,3,1 2,4,3,1,189,1,right hand,1,right hand,0.7155928867305611
+within,1,FBCSP,3,1 2,4,3,1,190,3,tongue,3,tongue,0.5168257287340293
+within,1,FBCSP,3,1 2,4,3,1,191,1,right hand,1,right hand,0.6965505960750161
+within,1,FBCSP,3,1 2,4,3,1,192,2,feet,2,feet,0.31770928595694076
+within,1,FBCSP,3,1 2,4,3,1,193,2,feet,2,feet,0.44382172395166997
+within,1,FBCSP,3,1 2,4,3,1,194,0,left hand,0,left hand,0.5797584520143145
+within,1,FBCSP,3,1 2,4,3,1,195,3,tongue,3,tongue,0.7330445910910385
+within,1,FBCSP,3,1 2,4,3,1,196,1,right hand,1,right hand,0.9124960313262894
+within,1,FBCSP,3,1 2,4,3,1,197,3,tongue,3,tongue,0.5852428544810301
+within,1,FBCSP,3,1 2,4,3,1,198,0,left hand,0,left hand,0.5448932930782123
+within,1,FBCSP,3,1 2,4,3,1,199,0,left hand,1,right hand,0.629509123659006
+within,1,FBCSP,3,1 2,4,3,1,200,2,feet,2,feet,0.45728026205955635
+within,1,FBCSP,3,1 2,4,3,1,201,2,feet,2,feet,0.498935284715722
+within,1,FBCSP,3,1 2,4,3,1,202,1,right hand,1,right hand,0.7674794654073388
+within,1,FBCSP,3,1 2,4,3,1,203,3,tongue,3,tongue,0.48001056334019715
+within,1,FBCSP,3,1 2,4,3,1,204,1,right hand,1,right hand,0.7350231710750552
+within,1,FBCSP,3,1 2,4,3,1,205,1,right hand,1,right hand,0.30206384503263073
+within,1,FBCSP,3,1 2,4,3,1,206,0,left hand,0,left hand,0.6905053655206719
+within,1,FBCSP,3,1 2,4,3,1,207,1,right hand,1,right hand,0.389926681108949
+within,1,FBCSP,3,1 2,4,3,1,208,3,tongue,2,feet,0.42198198651244384
+within,1,FBCSP,3,1 2,4,3,1,209,3,tongue,2,feet,0.7691700352858154
+within,1,FBCSP,3,1 2,4,3,1,210,1,right hand,2,feet,0.32049838270970976
+within,1,FBCSP,3,1 2,4,3,1,211,1,right hand,1,right hand,0.38350397161244326
+within,1,FBCSP,3,1 2,4,3,1,212,1,right hand,1,right hand,0.7094175578240418
+within,1,FBCSP,3,1 2,4,3,1,213,1,right hand,1,right hand,0.6068422162980882
+within,1,FBCSP,3,1 2,4,3,1,214,3,tongue,2,feet,0.43908819457190873
+within,1,FBCSP,3,1 2,4,3,1,215,3,tongue,3,tongue,0.3890638166982728
+within,1,FBCSP,3,1 2,4,3,1,216,2,feet,3,tongue,0.43463785194875815
+within,1,FBCSP,4,2 3,1,4,1,217,3,tongue,3,tongue,0.7014849654870877
+within,1,FBCSP,4,2 3,1,4,1,218,0,left hand,0,left hand,0.9148892555685094
+within,1,FBCSP,4,2 3,1,4,1,219,1,right hand,1,right hand,0.6964833097543738
+within,1,FBCSP,4,2 3,1,4,1,220,2,feet,3,tongue,0.35369014741328536
+within,1,FBCSP,4,2 3,1,4,1,221,1,right hand,1,right hand,0.8619005369726853
+within,1,FBCSP,4,2 3,1,4,1,222,0,left hand,0,left hand,0.7368242415046136
+within,1,FBCSP,4,2 3,1,4,1,223,3,tongue,3,tongue,0.8412974255464652
+within,1,FBCSP,4,2 3,1,4,1,224,0,left hand,0,left hand,0.5385249943380329
+within,1,FBCSP,4,2 3,1,4,1,225,3,tongue,2,feet,0.8863680445935855
+within,1,FBCSP,4,2 3,1,4,1,226,0,left hand,0,left hand,0.5799493627476439
+within,1,FBCSP,4,2 3,1,4,1,227,0,left hand,0,left hand,0.6571560656694697
+within,1,FBCSP,4,2 3,1,4,1,228,0,left hand,0,left hand,0.7620360159755548
+within,1,FBCSP,4,2 3,1,4,1,229,0,left hand,0,left hand,0.5859292709076229
+within,1,FBCSP,4,2 3,1,4,1,230,2,feet,1,right hand,0.8554130601691448
+within,1,FBCSP,4,2 3,1,4,1,231,2,feet,3,tongue,0.2710558661582044
+within,1,FBCSP,4,2 3,1,4,1,232,3,tongue,3,tongue,0.8233864515478593
+within,1,FBCSP,4,2 3,1,4,1,233,1,right hand,1,right hand,0.9486071409236612
+within,1,FBCSP,4,2 3,1,4,1,234,2,feet,2,feet,0.8081349129385008
+within,1,FBCSP,4,2 3,1,4,1,235,2,feet,3,tongue,0.4695899304012203
+within,1,FBCSP,4,2 3,1,4,1,236,2,feet,2,feet,0.41006346449805364
+within,1,FBCSP,4,2 3,1,4,1,237,3,tongue,3,tongue,0.7917880423966883
+within,1,FBCSP,4,2 3,1,4,1,238,2,feet,2,feet,0.5122701234435993
+within,1,FBCSP,4,2 3,1,4,1,239,0,left hand,0,left hand,0.7699313004731989
+within,1,FBCSP,4,2 3,1,4,1,240,2,feet,3,tongue,0.7656604665319776
+within,1,FBCSP,4,2 3,1,4,1,241,0,left hand,0,left hand,0.8320107881136264
+within,1,FBCSP,4,2 3,1,4,1,242,3,tongue,3,tongue,0.03713237103646855
+within,1,FBCSP,4,2 3,1,4,1,243,1,right hand,1,right hand,0.798743222404502
+within,1,FBCSP,4,2 3,1,4,1,244,3,tongue,3,tongue,0.7782373932072688
+within,1,FBCSP,4,2 3,1,4,1,245,3,tongue,3,tongue,0.3289060674726762
+within,1,FBCSP,4,2 3,1,4,1,246,2,feet,3,tongue,0.08108768233448964
+within,1,FBCSP,4,2 3,1,4,1,247,3,tongue,3,tongue,0.6599753372152024
+within,1,FBCSP,4,2 3,1,4,1,248,3,tongue,3,tongue,0.5477772761106425
+within,1,FBCSP,4,2 3,1,4,1,249,2,feet,1,right hand,0.11865915042722057
+within,1,FBCSP,4,2 3,1,4,1,250,1,right hand,1,right hand,0.6390689318853471
+within,1,FBCSP,4,2 3,1,4,1,251,3,tongue,2,feet,0.4211097070041693
+within,1,FBCSP,4,2 3,1,4,1,252,2,feet,2,feet,0.32360855571208647
+within,1,FBCSP,4,2 3,1,4,1,253,0,left hand,0,left hand,0.5955677804832443
+within,1,FBCSP,4,2 3,1,4,1,254,1,right hand,1,right hand,0.7609271303666284
+within,1,FBCSP,4,2 3,1,4,1,255,1,right hand,1,right hand,0.31728198901467897
+within,1,FBCSP,4,2 3,1,4,1,256,1,right hand,1,right hand,0.8350586448028461
+within,1,FBCSP,4,2 3,1,4,1,257,2,feet,3,tongue,0.7084522636832187
+within,1,FBCSP,4,2 3,1,4,1,258,1,right hand,0,left hand,0.732036406060312
+within,1,FBCSP,4,2 3,1,4,1,259,3,tongue,3,tongue,0.3156873429114931
+within,1,FBCSP,4,2 3,1,4,1,260,2,feet,3,tongue,0.5369134916256115
+within,1,FBCSP,4,2 3,1,4,1,261,3,tongue,3,tongue,0.7577006497923419
+within,1,FBCSP,4,2 3,1,4,1,262,1,right hand,1,right hand,0.6004403924117613
+within,1,FBCSP,4,2 3,1,4,1,263,2,feet,3,tongue,0.2399585148720058
+within,1,FBCSP,4,2 3,1,4,1,264,0,left hand,0,left hand,0.6878988029318972
+within,1,FBCSP,4,2 3,1,4,1,265,3,tongue,3,tongue,0.6706098986972364
+within,1,FBCSP,4,2 3,1,4,1,266,0,left hand,0,left hand,0.6624246430380726
+within,1,FBCSP,4,2 3,1,4,1,267,2,feet,3,tongue,0.5927362964326347
+within,1,FBCSP,4,2 3,1,4,1,268,3,tongue,3,tongue,0.42793799926181875
+within,1,FBCSP,4,2 3,1,4,1,269,0,left hand,0,left hand,0.5357412667014572
+within,1,FBCSP,4,2 3,1,4,1,270,2,feet,2,feet,0.6395271205642628
+within,1,FBCSP,4,2 3,1,4,1,271,0,left hand,0,left hand,0.7919110498194364
+within,1,FBCSP,4,2 3,1,4,1,272,1,right hand,1,right hand,0.8994752074690087
+within,1,FBCSP,4,2 3,1,4,1,273,1,right hand,1,right hand,0.5717818753605178
+within,1,FBCSP,4,2 3,1,4,1,274,0,left hand,0,left hand,0.7702778162293885
+within,1,FBCSP,4,2 3,1,4,1,275,3,tongue,3,tongue,0.42548975439846715
+within,1,FBCSP,4,2 3,1,4,1,276,0,left hand,0,left hand,0.3971304225711348
+within,1,FBCSP,4,2 3,1,4,1,277,3,tongue,3,tongue,0.5612878388081759
+within,1,FBCSP,4,2 3,1,4,1,278,2,feet,2,feet,0.08668332363745528
+within,1,FBCSP,4,2 3,1,4,1,279,2,feet,2,feet,0.15874741398291076
+within,1,FBCSP,4,2 3,1,4,1,280,0,left hand,1,right hand,0.245672021117589
+within,1,FBCSP,4,2 3,1,4,1,281,2,feet,2,feet,0.44464482593084476
+within,1,FBCSP,4,2 3,1,4,1,282,1,right hand,1,right hand,0.7173595038111781
+within,1,FBCSP,4,2 3,1,4,1,283,1,right hand,1,right hand,0.9527893637000512
+within,1,FBCSP,4,2 3,1,4,1,284,0,left hand,0,left hand,0.5887763764177366
+within,1,FBCSP,4,2 3,1,4,1,285,2,feet,2,feet,0.16133660863316965
+within,1,FBCSP,4,2 3,1,4,1,286,0,left hand,0,left hand,0.43486707963611454
+within,1,FBCSP,4,2 3,1,4,1,287,1,right hand,1,right hand,0.9310703216791721
+within,1,FBCSP,4,2 3,1,4,1,288,0,left hand,0,left hand,0.651321472470891

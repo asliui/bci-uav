@@ -1,0 +1,9 @@
+Run directory: C:\Users\Emirhan\Desktop\bci-uav\Lawhern_2018_J._Neural_Eng._15_056013\results\paper_smr\paper_20261219_030819
+Analyses: ('within',); models: ('FBCSP',)
+Preprocessing: causal third-order Butterworth and EMA standardization.
+subject=1 session=T shape=(288, 22, 257) class_counts=[72, 72, 72, 72] artifact_flags=15
+within subject=1 model=FBCSP fold=1/4 accuracy=0.694 elapsed=2.8s
+within subject=1 model=FBCSP fold=2/4 accuracy=0.764 elapsed=2.7s
+within subject=1 model=FBCSP fold=3/4 accuracy=0.806 elapsed=2.6s
+within subject=1 model=FBCSP fold=4/4 accuracy=0.792 elapsed=2.7s
+Completed. Results saved in C:\Users\Emirhan\Desktop\bci-uav\Lawhern_2018_J._Neural_Eng._15_056013\results\paper_smr\paper_20261219_030819

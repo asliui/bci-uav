@@ -1,0 +1,1657 @@
+subject,model,fold,trial_index_in_session,run,true_label,true_class,predicted_label,predicted_class,confidence
+1,"EEGNet-4,2",1,1,4,3,tongue,3,tongue,0.6211003065109253
+1,"EEGNet-4,2",1,2,4,2,feet,2,feet,0.9064487814903259
+1,"EEGNet-4,2",1,3,4,1,right hand,1,right hand,0.8146919012069702
+1,"EEGNet-4,2",1,4,4,0,left hand,3,tongue,0.6629281640052795
+1,"EEGNet-4,2",1,5,4,0,left hand,0,left hand,0.5733639001846313
+1,"EEGNet-4,2",1,6,4,1,right hand,1,right hand,0.7642240524291992
+1,"EEGNet-4,2",1,7,4,2,feet,2,feet,0.5463994741439819
+1,"EEGNet-4,2",1,8,4,3,tongue,2,feet,0.9741019010543823
+1,"EEGNet-4,2",1,9,4,1,right hand,1,right hand,0.8136985301971436
+1,"EEGNet-4,2",1,10,4,2,feet,2,feet,0.9533343315124512
+1,"EEGNet-4,2",1,11,4,0,left hand,3,tongue,0.7190839648246765
+1,"EEGNet-4,2",1,12,4,0,left hand,0,left hand,0.507881224155426
+1,"EEGNet-4,2",1,13,4,0,left hand,0,left hand,0.7792191505432129
+1,"EEGNet-4,2",1,14,4,3,tongue,2,feet,0.9865084886550903
+1,"EEGNet-4,2",1,15,4,1,right hand,1,right hand,0.7901424169540405
+1,"EEGNet-4,2",1,16,4,1,right hand,1,right hand,0.7430944442749023
+1,"EEGNet-4,2",1,17,4,0,left hand,1,right hand,0.6376311779022217
+1,"EEGNet-4,2",1,18,4,0,left hand,1,right hand,0.5789046287536621
+1,"EEGNet-4,2",1,19,4,2,feet,2,feet,0.9037808179855347
+1,"EEGNet-4,2",1,20,4,0,left hand,0,left hand,0.6240010261535645
+1,"EEGNet-4,2",1,21,4,1,right hand,1,right hand,0.5730975270271301
+1,"EEGNet-4,2",1,22,4,3,tongue,3,tongue,0.5700647830963135
+1,"EEGNet-4,2",1,23,4,3,tongue,3,tongue,0.7672407031059265
+1,"EEGNet-4,2",1,24,4,2,feet,1,right hand,0.5259379744529724
+1,"EEGNet-4,2",1,25,4,0,left hand,1,right hand,0.6767348051071167
+1,"EEGNet-4,2",1,26,4,3,tongue,2,feet,0.7318565249443054
+1,"EEGNet-4,2",1,27,4,3,tongue,3,tongue,0.9748200178146362
+1,"EEGNet-4,2",1,28,4,1,right hand,1,right hand,0.4926106631755829
+1,"EEGNet-4,2",1,29,4,3,tongue,3,tongue,0.903530478477478
+1,"EEGNet-4,2",1,30,4,3,tongue,3,tongue,0.8875525593757629
+1,"EEGNet-4,2",1,31,4,1,right hand,1,right hand,0.6095452308654785
+1,"EEGNet-4,2",1,32,4,0,left hand,0,left hand,0.5128187537193298
+1,"EEGNet-4,2",1,33,4,1,right hand,1,right hand,0.6148164868354797
+1,"EEGNet-4,2",1,34,4,2,feet,3,tongue,0.3462487757205963
+1,"EEGNet-4,2",1,35,4,2,feet,1,right hand,0.4894839823246002
+1,"EEGNet-4,2",1,36,4,2,feet,2,feet,0.5842792391777039
+1,"EEGNet-4,2",1,37,4,3,tongue,3,tongue,0.9657995104789734
+1,"EEGNet-4,2",1,38,4,2,feet,1,right hand,0.7808430194854736
+1,"EEGNet-4,2",1,39,4,0,left hand,0,left hand,0.5676205158233643
+1,"EEGNet-4,2",1,40,4,3,tongue,2,feet,0.8271934986114502
+1,"EEGNet-4,2",1,41,4,1,right hand,1,right hand,0.599269688129425
+1,"EEGNet-4,2",1,42,4,2,feet,3,tongue,0.6759359836578369
+1,"EEGNet-4,2",1,43,4,1,right hand,1,right hand,0.5154907703399658
+1,"EEGNet-4,2",1,44,4,2,feet,2,feet,0.412873238325119
+1,"EEGNet-4,2",1,45,4,3,tongue,3,tongue,0.9582951068878174
+1,"EEGNet-4,2",1,46,4,1,right hand,0,left hand,0.5748392343521118
+1,"EEGNet-4,2",1,47,4,2,feet,2,feet,0.9543612003326416
+1,"EEGNet-4,2",1,48,4,0,left hand,0,left hand,0.7275834679603577
+1,"EEGNet-4,2",1,49,5,0,left hand,0,left hand,0.7696913480758667
+1,"EEGNet-4,2",1,50,5,0,left hand,1,right hand,0.6067342162132263
+1,"EEGNet-4,2",1,51,5,3,tongue,3,tongue,0.8058514595031738
+1,"EEGNet-4,2",1,52,5,1,right hand,1,right hand,0.9020799994468689
+1,"EEGNet-4,2",1,53,5,0,left hand,0,left hand,0.5581009387969971
+1,"EEGNet-4,2",1,54,5,2,feet,2,feet,0.8447744846343994
+1,"EEGNet-4,2",1,55,5,0,left hand,0,left hand,0.7892640233039856
+1,"EEGNet-4,2",1,56,5,2,feet,3,tongue,0.9492442607879639
+1,"EEGNet-4,2",1,57,5,1,right hand,1,right hand,0.5995585918426514
+1,"EEGNet-4,2",1,58,5,3,tongue,2,feet,0.5296360850334167
+1,"EEGNet-4,2",1,59,5,0,left hand,0,left hand,0.5842253565788269
+1,"EEGNet-4,2",1,60,5,2,feet,3,tongue,0.5154507756233215
+1,"EEGNet-4,2",1,61,5,2,feet,3,tongue,0.7825378775596619
+1,"EEGNet-4,2",1,62,5,0,left hand,1,right hand,0.510638415813446
+1,"EEGNet-4,2",1,63,5,2,feet,3,tongue,0.37386757135391235
+1,"EEGNet-4,2",1,64,5,1,right hand,1,right hand,0.7342878580093384
+1,"EEGNet-4,2",1,65,5,3,tongue,3,tongue,0.967556357383728
+1,"EEGNet-4,2",1,66,5,3,tongue,2,feet,0.590520441532135
+1,"EEGNet-4,2",1,67,5,3,tongue,3,tongue,0.6128278970718384
+1,"EEGNet-4,2",1,68,5,2,feet,2,feet,0.5473077297210693
+1,"EEGNet-4,2",1,69,5,0,left hand,0,left hand,0.6216990947723389
+1,"EEGNet-4,2",1,70,5,3,tongue,3,tongue,0.9374122619628906
+1,"EEGNet-4,2",1,71,5,1,right hand,1,right hand,0.8329181671142578
+1,"EEGNet-4,2",1,72,5,3,tongue,2,feet,0.93169766664505
+1,"EEGNet-4,2",2,73,5,1,right hand,1,right hand,0.5522077083587646
+1,"EEGNet-4,2",2,74,5,0,left hand,1,right hand,0.5640153288841248
+1,"EEGNet-4,2",2,75,5,2,feet,3,tongue,0.5680028796195984
+1,"EEGNet-4,2",2,76,5,1,right hand,0,left hand,0.5490994453430176
+1,"EEGNet-4,2",2,77,5,0,left hand,0,left hand,0.6876312494277954
+1,"EEGNet-4,2",2,78,5,2,feet,0,left hand,0.38487187027931213
+1,"EEGNet-4,2",2,79,5,2,feet,3,tongue,0.8520586490631104
+1,"EEGNet-4,2",2,80,5,0,left hand,1,right hand,0.6324686408042908
+1,"EEGNet-4,2",2,81,5,2,feet,3,tongue,0.750411331653595
+1,"EEGNet-4,2",2,82,5,3,tongue,3,tongue,0.8900308012962341
+1,"EEGNet-4,2",2,83,5,3,tongue,3,tongue,0.6050658822059631
+1,"EEGNet-4,2",2,84,5,1,right hand,1,right hand,0.5024573802947998
+1,"EEGNet-4,2",2,85,5,0,left hand,3,tongue,0.6096703410148621
+1,"EEGNet-4,2",2,86,5,1,right hand,3,tongue,0.3847119212150574
+1,"EEGNet-4,2",2,87,5,3,tongue,3,tongue,0.7491146922111511
+1,"EEGNet-4,2",2,88,5,1,right hand,1,right hand,0.5640061497688293
+1,"EEGNet-4,2",2,89,5,3,tongue,3,tongue,0.6293473243713379
+1,"EEGNet-4,2",2,90,5,2,feet,0,left hand,0.8161287307739258
+1,"EEGNet-4,2",2,91,5,1,right hand,0,left hand,0.499359667301178
+1,"EEGNet-4,2",2,92,5,1,right hand,1,right hand,0.600883424282074
+1,"EEGNet-4,2",2,93,5,1,right hand,0,left hand,0.4712856411933899
+1,"EEGNet-4,2",2,94,5,2,feet,3,tongue,0.47187942266464233
+1,"EEGNet-4,2",2,95,5,3,tongue,3,tongue,0.5960931181907654
+1,"EEGNet-4,2",2,96,5,0,left hand,0,left hand,0.7019326686859131
+1,"EEGNet-4,2",2,97,6,1,right hand,0,left hand,0.5434719324111938
+1,"EEGNet-4,2",2,98,6,3,tongue,3,tongue,0.8519691228866577
+1,"EEGNet-4,2",2,99,6,0,left hand,0,left hand,0.33963972330093384
+1,"EEGNet-4,2",2,100,6,2,feet,2,feet,0.5611934065818787
+1,"EEGNet-4,2",2,101,6,2,feet,3,tongue,0.7108336091041565
+1,"EEGNet-4,2",2,102,6,3,tongue,3,tongue,0.9704346656799316
+1,"EEGNet-4,2",2,103,6,0,left hand,0,left hand,0.749710738658905
+1,"EEGNet-4,2",2,104,6,0,left hand,1,right hand,0.653765857219696
+1,"EEGNet-4,2",2,105,6,2,feet,3,tongue,0.8302178978919983
+1,"EEGNet-4,2",2,106,6,1,right hand,0,left hand,0.4902242124080658
+1,"EEGNet-4,2",2,107,6,3,tongue,3,tongue,0.9534739851951599
+1,"EEGNet-4,2",2,108,6,3,tongue,3,tongue,0.6975655555725098
+1,"EEGNet-4,2",2,109,6,3,tongue,3,tongue,0.7487136721611023
+1,"EEGNet-4,2",2,110,6,1,right hand,0,left hand,0.5824949741363525
+1,"EEGNet-4,2",2,111,6,0,left hand,2,feet,0.3970283567905426
+1,"EEGNet-4,2",2,112,6,2,feet,0,left hand,0.35338056087493896
+1,"EEGNet-4,2",2,113,6,1,right hand,1,right hand,0.622221052646637
+1,"EEGNet-4,2",2,114,6,3,tongue,3,tongue,0.8648235201835632
+1,"EEGNet-4,2",2,115,6,0,left hand,1,right hand,0.5298583507537842
+1,"EEGNet-4,2",2,116,6,3,tongue,3,tongue,0.9510498642921448
+1,"EEGNet-4,2",2,117,6,2,feet,2,feet,0.5061001777648926
+1,"EEGNet-4,2",2,118,6,1,right hand,0,left hand,0.596855640411377
+1,"EEGNet-4,2",2,119,6,3,tongue,2,feet,0.6173892021179199
+1,"EEGNet-4,2",2,120,6,3,tongue,3,tongue,0.38226693868637085
+1,"EEGNet-4,2",2,121,6,0,left hand,1,right hand,0.4557967782020569
+1,"EEGNet-4,2",2,122,6,1,right hand,0,left hand,0.46400320529937744
+1,"EEGNet-4,2",2,123,6,1,right hand,0,left hand,0.5620891451835632
+1,"EEGNet-4,2",2,124,6,2,feet,3,tongue,0.7418814897537231
+1,"EEGNet-4,2",2,125,6,3,tongue,2,feet,0.5649623870849609
+1,"EEGNet-4,2",2,126,6,1,right hand,0,left hand,0.6803084015846252
+1,"EEGNet-4,2",2,127,6,0,left hand,0,left hand,0.43788063526153564
+1,"EEGNet-4,2",2,128,6,0,left hand,1,right hand,0.7085281610488892
+1,"EEGNet-4,2",2,129,6,3,tongue,3,tongue,0.9508103728294373
+1,"EEGNet-4,2",2,130,6,1,right hand,1,right hand,0.5451268553733826
+1,"EEGNet-4,2",2,131,6,0,left hand,0,left hand,0.47770071029663086
+1,"EEGNet-4,2",2,132,6,2,feet,3,tongue,0.9089053273200989
+1,"EEGNet-4,2",2,133,6,1,right hand,1,right hand,0.5349892377853394
+1,"EEGNet-4,2",2,134,6,1,right hand,1,right hand,0.5502737760543823
+1,"EEGNet-4,2",2,135,6,2,feet,0,left hand,0.5156098008155823
+1,"EEGNet-4,2",2,136,6,0,left hand,0,left hand,0.4389037787914276
+1,"EEGNet-4,2",2,137,6,3,tongue,3,tongue,0.6864973902702332
+1,"EEGNet-4,2",2,138,6,2,feet,2,feet,0.5360618829727173
+1,"EEGNet-4,2",2,139,6,2,feet,3,tongue,0.8385461568832397
+1,"EEGNet-4,2",2,140,6,2,feet,3,tongue,0.7341803312301636
+1,"EEGNet-4,2",2,141,6,2,feet,3,tongue,0.8118384480476379
+1,"EEGNet-4,2",2,142,6,0,left hand,0,left hand,0.5301656723022461
+1,"EEGNet-4,2",2,143,6,1,right hand,1,right hand,0.6931078433990479
+1,"EEGNet-4,2",2,144,6,0,left hand,3,tongue,0.5630515813827515
+1,"EEGNet-4,2",3,145,7,1,right hand,1,right hand,0.5492878556251526
+1,"EEGNet-4,2",3,146,7,0,left hand,0,left hand,0.8337349891662598
+1,"EEGNet-4,2",3,147,7,0,left hand,0,left hand,0.9341263771057129
+1,"EEGNet-4,2",3,148,7,2,feet,3,tongue,0.6745904088020325
+1,"EEGNet-4,2",3,149,7,2,feet,3,tongue,0.5785452723503113
+1,"EEGNet-4,2",3,150,7,1,right hand,1,right hand,0.7215756177902222
+1,"EEGNet-4,2",3,151,7,2,feet,2,feet,0.4763740003108978
+1,"EEGNet-4,2",3,152,7,3,tongue,3,tongue,0.5307143330574036
+1,"EEGNet-4,2",3,153,7,0,left hand,0,left hand,0.856217086315155
+1,"EEGNet-4,2",3,154,7,3,tongue,3,tongue,0.8131498694419861
+1,"EEGNet-4,2",3,155,7,0,left hand,0,left hand,0.7111236453056335
+1,"EEGNet-4,2",3,156,7,0,left hand,1,right hand,0.4817817211151123
+1,"EEGNet-4,2",3,157,7,1,right hand,1,right hand,0.6601054072380066
+1,"EEGNet-4,2",3,158,7,3,tongue,3,tongue,0.7950233817100525
+1,"EEGNet-4,2",3,159,7,2,feet,3,tongue,0.49841028451919556
+1,"EEGNet-4,2",3,160,7,1,right hand,1,right hand,0.5808022618293762
+1,"EEGNet-4,2",3,161,7,3,tongue,3,tongue,0.5354689359664917
+1,"EEGNet-4,2",3,162,7,2,feet,1,right hand,0.4534778296947479
+1,"EEGNet-4,2",3,163,7,3,tongue,3,tongue,0.8205247521400452
+1,"EEGNet-4,2",3,164,7,2,feet,2,feet,0.7370871901512146
+1,"EEGNet-4,2",3,165,7,3,tongue,3,tongue,0.6828046441078186
+1,"EEGNet-4,2",3,166,7,1,right hand,1,right hand,0.8201243281364441
+1,"EEGNet-4,2",3,167,7,1,right hand,1,right hand,0.7637254595756531
+1,"EEGNet-4,2",3,168,7,3,tongue,3,tongue,0.5657002925872803
+1,"EEGNet-4,2",3,169,7,0,left hand,0,left hand,0.7200436592102051
+1,"EEGNet-4,2",3,170,7,1,right hand,1,right hand,0.7405152916908264
+1,"EEGNet-4,2",3,171,7,1,right hand,1,right hand,0.5873262286186218
+1,"EEGNet-4,2",3,172,7,1,right hand,1,right hand,0.7195873260498047
+1,"EEGNet-4,2",3,173,7,2,feet,3,tongue,0.7691054940223694
+1,"EEGNet-4,2",3,174,7,3,tongue,3,tongue,0.5766286849975586
+1,"EEGNet-4,2",3,175,7,0,left hand,0,left hand,0.9498493671417236
+1,"EEGNet-4,2",3,176,7,3,tongue,2,feet,0.6875216364860535
+1,"EEGNet-4,2",3,177,7,0,left hand,1,right hand,0.8314307928085327
+1,"EEGNet-4,2",3,178,7,2,feet,2,feet,0.6785457134246826
+1,"EEGNet-4,2",3,179,7,0,left hand,1,right hand,0.740784227848053
+1,"EEGNet-4,2",3,180,7,3,tongue,3,tongue,0.8968638777732849
+1,"EEGNet-4,2",3,181,7,0,left hand,0,left hand,0.8411145806312561
+1,"EEGNet-4,2",3,182,7,2,feet,2,feet,0.738157331943512
+1,"EEGNet-4,2",3,183,7,0,left hand,0,left hand,0.60150545835495
+1,"EEGNet-4,2",3,184,7,1,right hand,2,feet,0.49850109219551086
+1,"EEGNet-4,2",3,185,7,2,feet,3,tongue,0.9282424449920654
+1,"EEGNet-4,2",3,186,7,2,feet,2,feet,0.5933887362480164
+1,"EEGNet-4,2",3,187,7,3,tongue,3,tongue,0.7480939626693726
+1,"EEGNet-4,2",3,188,7,0,left hand,0,left hand,0.9881590604782104
+1,"EEGNet-4,2",3,189,7,1,right hand,2,feet,0.6393307447433472
+1,"EEGNet-4,2",3,190,7,3,tongue,3,tongue,0.926074206829071
+1,"EEGNet-4,2",3,191,7,1,right hand,1,right hand,0.557935357093811
+1,"EEGNet-4,2",3,192,7,2,feet,1,right hand,0.5181066989898682
+1,"EEGNet-4,2",3,193,8,2,feet,2,feet,0.8412525057792664
+1,"EEGNet-4,2",3,194,8,0,left hand,0,left hand,0.6054577231407166
+1,"EEGNet-4,2",3,195,8,3,tongue,3,tongue,0.770912230014801
+1,"EEGNet-4,2",3,196,8,1,right hand,1,right hand,0.7870426177978516
+1,"EEGNet-4,2",3,197,8,3,tongue,3,tongue,0.8781036734580994
+1,"EEGNet-4,2",3,198,8,0,left hand,0,left hand,0.8906388282775879
+1,"EEGNet-4,2",3,199,8,0,left hand,1,right hand,0.7981665134429932
+1,"EEGNet-4,2",3,200,8,2,feet,2,feet,0.7095567584037781
+1,"EEGNet-4,2",3,201,8,2,feet,2,feet,0.8345043659210205
+1,"EEGNet-4,2",3,202,8,1,right hand,1,right hand,0.6498825550079346
+1,"EEGNet-4,2",3,203,8,3,tongue,3,tongue,0.7980311512947083
+1,"EEGNet-4,2",3,204,8,1,right hand,1,right hand,0.7383103370666504
+1,"EEGNet-4,2",3,205,8,1,right hand,2,feet,0.6118956208229065
+1,"EEGNet-4,2",3,206,8,0,left hand,0,left hand,0.9168362617492676
+1,"EEGNet-4,2",3,207,8,1,right hand,2,feet,0.6730805039405823
+1,"EEGNet-4,2",3,208,8,3,tongue,2,feet,0.7690200805664062
+1,"EEGNet-4,2",3,209,8,3,tongue,2,feet,0.5594596862792969
+1,"EEGNet-4,2",3,210,8,1,right hand,0,left hand,0.5836710929870605
+1,"EEGNet-4,2",3,211,8,1,right hand,1,right hand,0.640386700630188
+1,"EEGNet-4,2",3,212,8,1,right hand,1,right hand,0.6642081141471863
+1,"EEGNet-4,2",3,213,8,1,right hand,1,right hand,0.8141492605209351
+1,"EEGNet-4,2",3,214,8,3,tongue,3,tongue,0.8169829845428467
+1,"EEGNet-4,2",3,215,8,3,tongue,3,tongue,0.45916616916656494
+1,"EEGNet-4,2",3,216,8,2,feet,2,feet,0.8880090713500977
+1,"EEGNet-4,2",4,217,8,3,tongue,3,tongue,0.6480908989906311
+1,"EEGNet-4,2",4,218,8,0,left hand,0,left hand,0.5730153918266296
+1,"EEGNet-4,2",4,219,8,1,right hand,1,right hand,0.7537728548049927
+1,"EEGNet-4,2",4,220,8,2,feet,2,feet,0.6249381303787231
+1,"EEGNet-4,2",4,221,8,1,right hand,1,right hand,0.863079845905304
+1,"EEGNet-4,2",4,222,8,0,left hand,0,left hand,0.9309603571891785
+1,"EEGNet-4,2",4,223,8,3,tongue,3,tongue,0.6185162663459778
+1,"EEGNet-4,2",4,224,8,0,left hand,0,left hand,0.6961712837219238
+1,"EEGNet-4,2",4,225,8,3,tongue,3,tongue,0.7744814157485962
+1,"EEGNet-4,2",4,226,8,0,left hand,0,left hand,0.7627335786819458
+1,"EEGNet-4,2",4,227,8,0,left hand,0,left hand,0.7047052383422852
+1,"EEGNet-4,2",4,228,8,0,left hand,1,right hand,0.5259358286857605
+1,"EEGNet-4,2",4,229,8,0,left hand,1,right hand,0.506409764289856
+1,"EEGNet-4,2",4,230,8,2,feet,1,right hand,0.6854722499847412
+1,"EEGNet-4,2",4,231,8,2,feet,3,tongue,0.5692954063415527
+1,"EEGNet-4,2",4,232,8,3,tongue,3,tongue,0.922823429107666
+1,"EEGNet-4,2",4,233,8,1,right hand,1,right hand,0.5109882354736328
+1,"EEGNet-4,2",4,234,8,2,feet,3,tongue,0.5688486695289612
+1,"EEGNet-4,2",4,235,8,2,feet,3,tongue,0.49101728200912476
+1,"EEGNet-4,2",4,236,8,2,feet,2,feet,0.44886258244514465
+1,"EEGNet-4,2",4,237,8,3,tongue,3,tongue,0.8617122173309326
+1,"EEGNet-4,2",4,238,8,2,feet,1,right hand,0.7093747854232788
+1,"EEGNet-4,2",4,239,8,0,left hand,0,left hand,0.5742542743682861
+1,"EEGNet-4,2",4,240,8,2,feet,3,tongue,0.8565192222595215
+1,"EEGNet-4,2",4,241,9,0,left hand,1,right hand,0.6472302675247192
+1,"EEGNet-4,2",4,242,9,3,tongue,1,right hand,0.48187384009361267
+1,"EEGNet-4,2",4,243,9,1,right hand,1,right hand,0.5231096744537354
+1,"EEGNet-4,2",4,244,9,3,tongue,3,tongue,0.7464820742607117
+1,"EEGNet-4,2",4,245,9,3,tongue,3,tongue,0.752472460269928
+1,"EEGNet-4,2",4,246,9,2,feet,2,feet,0.4763108789920807
+1,"EEGNet-4,2",4,247,9,3,tongue,3,tongue,0.778373122215271
+1,"EEGNet-4,2",4,248,9,3,tongue,2,feet,0.5105663537979126
+1,"EEGNet-4,2",4,249,9,2,feet,2,feet,0.439071923494339
+1,"EEGNet-4,2",4,250,9,1,right hand,1,right hand,0.7588019967079163
+1,"EEGNet-4,2",4,251,9,3,tongue,2,feet,0.9278984069824219
+1,"EEGNet-4,2",4,252,9,2,feet,1,right hand,0.4586140513420105
+1,"EEGNet-4,2",4,253,9,0,left hand,1,right hand,0.8331319093704224
+1,"EEGNet-4,2",4,254,9,1,right hand,1,right hand,0.8310478925704956
+1,"EEGNet-4,2",4,255,9,1,right hand,1,right hand,0.5887992978096008
+1,"EEGNet-4,2",4,256,9,1,right hand,1,right hand,0.6522473096847534
+1,"EEGNet-4,2",4,257,9,2,feet,3,tongue,0.9055502414703369
+1,"EEGNet-4,2",4,258,9,1,right hand,0,left hand,0.5287364721298218
+1,"EEGNet-4,2",4,259,9,3,tongue,3,tongue,0.6212866306304932
+1,"EEGNet-4,2",4,260,9,2,feet,3,tongue,0.7859436869621277
+1,"EEGNet-4,2",4,261,9,3,tongue,3,tongue,0.5374540686607361
+1,"EEGNet-4,2",4,262,9,1,right hand,1,right hand,0.7346508502960205
+1,"EEGNet-4,2",4,263,9,2,feet,3,tongue,0.6461976170539856
+1,"EEGNet-4,2",4,264,9,0,left hand,1,right hand,0.581702470779419
+1,"EEGNet-4,2",4,265,9,3,tongue,3,tongue,0.7731210589408875
+1,"EEGNet-4,2",4,266,9,0,left hand,0,left hand,0.8974443674087524
+1,"EEGNet-4,2",4,267,9,2,feet,3,tongue,0.5397610068321228
+1,"EEGNet-4,2",4,268,9,3,tongue,3,tongue,0.7452528476715088
+1,"EEGNet-4,2",4,269,9,0,left hand,0,left hand,0.7968701124191284
+1,"EEGNet-4,2",4,270,9,2,feet,2,feet,0.6925992369651794
+1,"EEGNet-4,2",4,271,9,0,left hand,1,right hand,0.5626873970031738
+1,"EEGNet-4,2",4,272,9,1,right hand,1,right hand,0.5703825354576111
+1,"EEGNet-4,2",4,273,9,1,right hand,1,right hand,0.8985809087753296
+1,"EEGNet-4,2",4,274,9,0,left hand,0,left hand,0.8083951473236084
+1,"EEGNet-4,2",4,275,9,3,tongue,3,tongue,0.7361221313476562
+1,"EEGNet-4,2",4,276,9,0,left hand,0,left hand,0.7012144923210144
+1,"EEGNet-4,2",4,277,9,3,tongue,3,tongue,0.9089658856391907
+1,"EEGNet-4,2",4,278,9,2,feet,3,tongue,0.45236364006996155
+1,"EEGNet-4,2",4,279,9,2,feet,1,right hand,0.47859153151512146
+1,"EEGNet-4,2",4,280,9,0,left hand,0,left hand,0.527383029460907
+1,"EEGNet-4,2",4,281,9,2,feet,3,tongue,0.6445255279541016
+1,"EEGNet-4,2",4,282,9,1,right hand,1,right hand,0.9068233370780945
+1,"EEGNet-4,2",4,283,9,1,right hand,1,right hand,0.8486514091491699
+1,"EEGNet-4,2",4,284,9,0,left hand,0,left hand,0.37544581294059753
+1,"EEGNet-4,2",4,285,9,2,feet,3,tongue,0.4550783336162567
+1,"EEGNet-4,2",4,286,9,0,left hand,0,left hand,0.6524112224578857
+1,"EEGNet-4,2",4,287,9,1,right hand,1,right hand,0.8955658674240112
+1,"EEGNet-4,2",4,288,9,0,left hand,0,left hand,0.8100125193595886
+1,"EEGNet-8,2",1,1,4,3,tongue,2,feet,0.741748571395874
+1,"EEGNet-8,2",1,2,4,2,feet,2,feet,0.5896782875061035
+1,"EEGNet-8,2",1,3,4,1,right hand,1,right hand,0.7341834902763367
+1,"EEGNet-8,2",1,4,4,0,left hand,3,tongue,0.7312437891960144
+1,"EEGNet-8,2",1,5,4,0,left hand,0,left hand,0.5341934561729431
+1,"EEGNet-8,2",1,6,4,1,right hand,1,right hand,0.8612061738967896
+1,"EEGNet-8,2",1,7,4,2,feet,2,feet,0.8179160952568054
+1,"EEGNet-8,2",1,8,4,3,tongue,2,feet,0.8878058195114136
+1,"EEGNet-8,2",1,9,4,1,right hand,1,right hand,0.9214043617248535
+1,"EEGNet-8,2",1,10,4,2,feet,2,feet,0.6064697504043579
+1,"EEGNet-8,2",1,11,4,0,left hand,3,tongue,0.7766094207763672
+1,"EEGNet-8,2",1,12,4,0,left hand,1,right hand,0.6968693733215332
+1,"EEGNet-8,2",1,13,4,0,left hand,0,left hand,0.9083133339881897
+1,"EEGNet-8,2",1,14,4,3,tongue,2,feet,0.9557154774665833
+1,"EEGNet-8,2",1,15,4,1,right hand,1,right hand,0.9913996458053589
+1,"EEGNet-8,2",1,16,4,1,right hand,1,right hand,0.9277809262275696
+1,"EEGNet-8,2",1,17,4,0,left hand,1,right hand,0.9313241243362427
+1,"EEGNet-8,2",1,18,4,0,left hand,1,right hand,0.5442519783973694
+1,"EEGNet-8,2",1,19,4,2,feet,2,feet,0.9160102009773254
+1,"EEGNet-8,2",1,20,4,0,left hand,1,right hand,0.48690104484558105
+1,"EEGNet-8,2",1,21,4,1,right hand,1,right hand,0.5395093560218811
+1,"EEGNet-8,2",1,22,4,3,tongue,2,feet,0.4581108093261719
+1,"EEGNet-8,2",1,23,4,3,tongue,2,feet,0.5179765224456787
+1,"EEGNet-8,2",1,24,4,2,feet,1,right hand,0.8673434257507324
+1,"EEGNet-8,2",1,25,4,0,left hand,1,right hand,0.8829318881034851
+1,"EEGNet-8,2",1,26,4,3,tongue,2,feet,0.9652301669120789
+1,"EEGNet-8,2",1,27,4,3,tongue,3,tongue,0.9861918687820435
+1,"EEGNet-8,2",1,28,4,1,right hand,1,right hand,0.9859182834625244
+1,"EEGNet-8,2",1,29,4,3,tongue,3,tongue,0.9397444128990173
+1,"EEGNet-8,2",1,30,4,3,tongue,3,tongue,0.7347981333732605
+1,"EEGNet-8,2",1,31,4,1,right hand,1,right hand,0.9425568580627441
+1,"EEGNet-8,2",1,32,4,0,left hand,0,left hand,0.6182880401611328
+1,"EEGNet-8,2",1,33,4,1,right hand,1,right hand,0.8834623098373413
+1,"EEGNet-8,2",1,34,4,2,feet,2,feet,0.3687991499900818
+1,"EEGNet-8,2",1,35,4,2,feet,0,left hand,0.5227832198143005
+1,"EEGNet-8,2",1,36,4,2,feet,2,feet,0.9063917994499207
+1,"EEGNet-8,2",1,37,4,3,tongue,3,tongue,0.9848774671554565
+1,"EEGNet-8,2",1,38,4,2,feet,1,right hand,0.6688265204429626
+1,"EEGNet-8,2",1,39,4,0,left hand,0,left hand,0.8997573852539062
+1,"EEGNet-8,2",1,40,4,3,tongue,2,feet,0.877301812171936
+1,"EEGNet-8,2",1,41,4,1,right hand,1,right hand,0.8454168438911438
+1,"EEGNet-8,2",1,42,4,2,feet,3,tongue,0.7528491020202637
+1,"EEGNet-8,2",1,43,4,1,right hand,0,left hand,0.525755763053894
+1,"EEGNet-8,2",1,44,4,2,feet,1,right hand,0.372993528842926
+1,"EEGNet-8,2",1,45,4,3,tongue,3,tongue,0.9883338212966919
+1,"EEGNet-8,2",1,46,4,1,right hand,1,right hand,0.5825536251068115
+1,"EEGNet-8,2",1,47,4,2,feet,2,feet,0.7677445411682129
+1,"EEGNet-8,2",1,48,4,0,left hand,0,left hand,0.6379056572914124
+1,"EEGNet-8,2",1,49,5,0,left hand,0,left hand,0.9288358092308044
+1,"EEGNet-8,2",1,50,5,0,left hand,0,left hand,0.7750974297523499
+1,"EEGNet-8,2",1,51,5,3,tongue,3,tongue,0.7444038987159729
+1,"EEGNet-8,2",1,52,5,1,right hand,1,right hand,0.9883240461349487
+1,"EEGNet-8,2",1,53,5,0,left hand,0,left hand,0.5271509289741516
+1,"EEGNet-8,2",1,54,5,2,feet,2,feet,0.6578419208526611
+1,"EEGNet-8,2",1,55,5,0,left hand,0,left hand,0.8981055021286011
+1,"EEGNet-8,2",1,56,5,2,feet,3,tongue,0.9593712687492371
+1,"EEGNet-8,2",1,57,5,1,right hand,1,right hand,0.5877626538276672
+1,"EEGNet-8,2",1,58,5,3,tongue,3,tongue,0.6305190324783325
+1,"EEGNet-8,2",1,59,5,0,left hand,0,left hand,0.7533934116363525
+1,"EEGNet-8,2",1,60,5,2,feet,2,feet,0.7432807087898254
+1,"EEGNet-8,2",1,61,5,2,feet,3,tongue,0.6547054052352905
+1,"EEGNet-8,2",1,62,5,0,left hand,0,left hand,0.6104191541671753
+1,"EEGNet-8,2",1,63,5,2,feet,2,feet,0.59795081615448
+1,"EEGNet-8,2",1,64,5,1,right hand,1,right hand,0.5755881071090698
+1,"EEGNet-8,2",1,65,5,3,tongue,3,tongue,0.9977353811264038
+1,"EEGNet-8,2",1,66,5,3,tongue,3,tongue,0.5949808955192566
+1,"EEGNet-8,2",1,67,5,3,tongue,2,feet,0.8933660387992859
+1,"EEGNet-8,2",1,68,5,2,feet,1,right hand,0.5137348175048828
+1,"EEGNet-8,2",1,69,5,0,left hand,0,left hand,0.6168287992477417
+1,"EEGNet-8,2",1,70,5,3,tongue,3,tongue,0.9529563784599304
+1,"EEGNet-8,2",1,71,5,1,right hand,1,right hand,0.9928792119026184
+1,"EEGNet-8,2",1,72,5,3,tongue,2,feet,0.9606746435165405
+1,"EEGNet-8,2",2,73,5,1,right hand,1,right hand,0.5369454622268677
+1,"EEGNet-8,2",2,74,5,0,left hand,0,left hand,0.6709233522415161
+1,"EEGNet-8,2",2,75,5,2,feet,3,tongue,0.928938090801239
+1,"EEGNet-8,2",2,76,5,1,right hand,1,right hand,0.6633634567260742
+1,"EEGNet-8,2",2,77,5,0,left hand,0,left hand,0.9636200070381165
+1,"EEGNet-8,2",2,78,5,2,feet,0,left hand,0.4244160056114197
+1,"EEGNet-8,2",2,79,5,2,feet,3,tongue,0.9545735120773315
+1,"EEGNet-8,2",2,80,5,0,left hand,0,left hand,0.7319982647895813
+1,"EEGNet-8,2",2,81,5,2,feet,3,tongue,0.5650543570518494
+1,"EEGNet-8,2",2,82,5,3,tongue,2,feet,0.6018010377883911
+1,"EEGNet-8,2",2,83,5,3,tongue,3,tongue,0.5319299697875977
+1,"EEGNet-8,2",2,84,5,1,right hand,1,right hand,0.43963146209716797
+1,"EEGNet-8,2",2,85,5,0,left hand,0,left hand,0.7323412299156189
+1,"EEGNet-8,2",2,86,5,1,right hand,2,feet,0.46311378479003906
+1,"EEGNet-8,2",2,87,5,3,tongue,3,tongue,0.9641013145446777
+1,"EEGNet-8,2",2,88,5,1,right hand,1,right hand,0.6949081420898438
+1,"EEGNet-8,2",2,89,5,3,tongue,3,tongue,0.6001718640327454
+1,"EEGNet-8,2",2,90,5,2,feet,2,feet,0.45366987586021423
+1,"EEGNet-8,2",2,91,5,1,right hand,1,right hand,0.6293557286262512
+1,"EEGNet-8,2",2,92,5,1,right hand,1,right hand,0.8877367377281189
+1,"EEGNet-8,2",2,93,5,1,right hand,1,right hand,0.865385115146637
+1,"EEGNet-8,2",2,94,5,2,feet,3,tongue,0.5419507026672363
+1,"EEGNet-8,2",2,95,5,3,tongue,2,feet,0.6262742280960083
+1,"EEGNet-8,2",2,96,5,0,left hand,0,left hand,0.7412306070327759
+1,"EEGNet-8,2",2,97,6,1,right hand,1,right hand,0.8265851140022278
+1,"EEGNet-8,2",2,98,6,3,tongue,3,tongue,0.5069775581359863
+1,"EEGNet-8,2",2,99,6,0,left hand,0,left hand,0.4447232186794281
+1,"EEGNet-8,2",2,100,6,2,feet,1,right hand,0.3583280146121979
+1,"EEGNet-8,2",2,101,6,2,feet,3,tongue,0.590660035610199
+1,"EEGNet-8,2",2,102,6,3,tongue,3,tongue,0.9567738175392151
+1,"EEGNet-8,2",2,103,6,0,left hand,0,left hand,0.6229397058486938
+1,"EEGNet-8,2",2,104,6,0,left hand,0,left hand,0.8562676310539246
+1,"EEGNet-8,2",2,105,6,2,feet,3,tongue,0.8996952176094055
+1,"EEGNet-8,2",2,106,6,1,right hand,1,right hand,0.4958033561706543
+1,"EEGNet-8,2",2,107,6,3,tongue,3,tongue,0.9284772276878357
+1,"EEGNet-8,2",2,108,6,3,tongue,3,tongue,0.9552034139633179
+1,"EEGNet-8,2",2,109,6,3,tongue,3,tongue,0.7019489407539368
+1,"EEGNet-8,2",2,110,6,1,right hand,1,right hand,0.48645612597465515
+1,"EEGNet-8,2",2,111,6,0,left hand,0,left hand,0.4889358580112457
+1,"EEGNet-8,2",2,112,6,2,feet,0,left hand,0.5074223875999451
+1,"EEGNet-8,2",2,113,6,1,right hand,1,right hand,0.8117831349372864
+1,"EEGNet-8,2",2,114,6,3,tongue,3,tongue,0.6742455363273621
+1,"EEGNet-8,2",2,115,6,0,left hand,0,left hand,0.8015367388725281
+1,"EEGNet-8,2",2,116,6,3,tongue,3,tongue,0.9892376661300659
+1,"EEGNet-8,2",2,117,6,2,feet,2,feet,0.9103923439979553
+1,"EEGNet-8,2",2,118,6,1,right hand,1,right hand,0.4957561194896698
+1,"EEGNet-8,2",2,119,6,3,tongue,3,tongue,0.7447876930236816
+1,"EEGNet-8,2",2,120,6,3,tongue,2,feet,0.5744550228118896
+1,"EEGNet-8,2",2,121,6,0,left hand,0,left hand,0.9287599325180054
+1,"EEGNet-8,2",2,122,6,1,right hand,0,left hand,0.5459938645362854
+1,"EEGNet-8,2",2,123,6,1,right hand,0,left hand,0.6089372038841248
+1,"EEGNet-8,2",2,124,6,2,feet,3,tongue,0.5486767292022705
+1,"EEGNet-8,2",2,125,6,3,tongue,3,tongue,0.5693655014038086
+1,"EEGNet-8,2",2,126,6,1,right hand,1,right hand,0.7284858226776123
+1,"EEGNet-8,2",2,127,6,0,left hand,0,left hand,0.4898274838924408
+1,"EEGNet-8,2",2,128,6,0,left hand,0,left hand,0.5829725861549377
+1,"EEGNet-8,2",2,129,6,3,tongue,3,tongue,0.9045417308807373
+1,"EEGNet-8,2",2,130,6,1,right hand,1,right hand,0.5644969940185547
+1,"EEGNet-8,2",2,131,6,0,left hand,1,right hand,0.5072447061538696
+1,"EEGNet-8,2",2,132,6,2,feet,3,tongue,0.8642686605453491
+1,"EEGNet-8,2",2,133,6,1,right hand,0,left hand,0.5221220254898071
+1,"EEGNet-8,2",2,134,6,1,right hand,1,right hand,0.865284264087677
+1,"EEGNet-8,2",2,135,6,2,feet,2,feet,0.5936216711997986
+1,"EEGNet-8,2",2,136,6,0,left hand,0,left hand,0.8628671169281006
+1,"EEGNet-8,2",2,137,6,3,tongue,3,tongue,0.8532146215438843
+1,"EEGNet-8,2",2,138,6,2,feet,2,feet,0.9706066846847534
+1,"EEGNet-8,2",2,139,6,2,feet,3,tongue,0.4779127240180969
+1,"EEGNet-8,2",2,140,6,2,feet,3,tongue,0.9760487675666809
+1,"EEGNet-8,2",2,141,6,2,feet,3,tongue,0.6622949838638306
+1,"EEGNet-8,2",2,142,6,0,left hand,0,left hand,0.8328491449356079
+1,"EEGNet-8,2",2,143,6,1,right hand,1,right hand,0.7884811162948608
+1,"EEGNet-8,2",2,144,6,0,left hand,0,left hand,0.45229843258857727
+1,"EEGNet-8,2",3,145,7,1,right hand,1,right hand,0.5701255798339844
+1,"EEGNet-8,2",3,146,7,0,left hand,0,left hand,0.5587553977966309
+1,"EEGNet-8,2",3,147,7,0,left hand,0,left hand,0.8695133328437805
+1,"EEGNet-8,2",3,148,7,2,feet,3,tongue,0.7072489857673645
+1,"EEGNet-8,2",3,149,7,2,feet,3,tongue,0.5753710269927979
+1,"EEGNet-8,2",3,150,7,1,right hand,1,right hand,0.6062453985214233
+1,"EEGNet-8,2",3,151,7,2,feet,2,feet,0.8370741605758667
+1,"EEGNet-8,2",3,152,7,3,tongue,3,tongue,0.9424518942832947
+1,"EEGNet-8,2",3,153,7,0,left hand,0,left hand,0.9708765149116516
+1,"EEGNet-8,2",3,154,7,3,tongue,3,tongue,0.9599475264549255
+1,"EEGNet-8,2",3,155,7,0,left hand,0,left hand,0.6810137629508972
+1,"EEGNet-8,2",3,156,7,0,left hand,0,left hand,0.8579063415527344
+1,"EEGNet-8,2",3,157,7,1,right hand,1,right hand,0.647182822227478
+1,"EEGNet-8,2",3,158,7,3,tongue,3,tongue,0.95760178565979
+1,"EEGNet-8,2",3,159,7,2,feet,2,feet,0.5480664968490601
+1,"EEGNet-8,2",3,160,7,1,right hand,0,left hand,0.5073738694190979
+1,"EEGNet-8,2",3,161,7,3,tongue,3,tongue,0.6631048917770386
+1,"EEGNet-8,2",3,162,7,2,feet,2,feet,0.5908710360527039
+1,"EEGNet-8,2",3,163,7,3,tongue,3,tongue,0.6813254952430725
+1,"EEGNet-8,2",3,164,7,2,feet,2,feet,0.9591259956359863
+1,"EEGNet-8,2",3,165,7,3,tongue,3,tongue,0.9186915159225464
+1,"EEGNet-8,2",3,166,7,1,right hand,0,left hand,0.7023043632507324
+1,"EEGNet-8,2",3,167,7,1,right hand,1,right hand,0.8433663845062256
+1,"EEGNet-8,2",3,168,7,3,tongue,0,left hand,0.6289693117141724
+1,"EEGNet-8,2",3,169,7,0,left hand,0,left hand,0.9309574365615845
+1,"EEGNet-8,2",3,170,7,1,right hand,1,right hand,0.5985886454582214
+1,"EEGNet-8,2",3,171,7,1,right hand,1,right hand,0.6494389176368713
+1,"EEGNet-8,2",3,172,7,1,right hand,1,right hand,0.706760585308075
+1,"EEGNet-8,2",3,173,7,2,feet,3,tongue,0.7833982706069946
+1,"EEGNet-8,2",3,174,7,3,tongue,2,feet,0.5573127865791321
+1,"EEGNet-8,2",3,175,7,0,left hand,0,left hand,0.960176944732666
+1,"EEGNet-8,2",3,176,7,3,tongue,3,tongue,0.8867458701133728
+1,"EEGNet-8,2",3,177,7,0,left hand,1,right hand,0.5860793590545654
+1,"EEGNet-8,2",3,178,7,2,feet,2,feet,0.49804216623306274
+1,"EEGNet-8,2",3,179,7,0,left hand,1,right hand,0.8257657289505005
+1,"EEGNet-8,2",3,180,7,3,tongue,3,tongue,0.9750423431396484
+1,"EEGNet-8,2",3,181,7,0,left hand,0,left hand,0.5328285694122314
+1,"EEGNet-8,2",3,182,7,2,feet,3,tongue,0.6597847938537598
+1,"EEGNet-8,2",3,183,7,0,left hand,1,right hand,0.6644268035888672
+1,"EEGNet-8,2",3,184,7,1,right hand,2,feet,0.6755113005638123
+1,"EEGNet-8,2",3,185,7,2,feet,3,tongue,0.8712208271026611
+1,"EEGNet-8,2",3,186,7,2,feet,3,tongue,0.864349901676178
+1,"EEGNet-8,2",3,187,7,3,tongue,2,feet,0.5160746574401855
+1,"EEGNet-8,2",3,188,7,0,left hand,0,left hand,0.9967304468154907
+1,"EEGNet-8,2",3,189,7,1,right hand,2,feet,0.6439508199691772
+1,"EEGNet-8,2",3,190,7,3,tongue,3,tongue,0.9473841190338135
+1,"EEGNet-8,2",3,191,7,1,right hand,0,left hand,0.5262847542762756
+1,"EEGNet-8,2",3,192,7,2,feet,2,feet,0.8406599164009094
+1,"EEGNet-8,2",3,193,8,2,feet,3,tongue,0.5856093764305115
+1,"EEGNet-8,2",3,194,8,0,left hand,1,right hand,0.6482905745506287
+1,"EEGNet-8,2",3,195,8,3,tongue,3,tongue,0.987894594669342
+1,"EEGNet-8,2",3,196,8,1,right hand,0,left hand,0.5059552788734436
+1,"EEGNet-8,2",3,197,8,3,tongue,3,tongue,0.9810845255851746
+1,"EEGNet-8,2",3,198,8,0,left hand,0,left hand,0.9864820241928101
+1,"EEGNet-8,2",3,199,8,0,left hand,0,left hand,0.4985429346561432
+1,"EEGNet-8,2",3,200,8,2,feet,2,feet,0.8032021522521973
+1,"EEGNet-8,2",3,201,8,2,feet,2,feet,0.8040818572044373
+1,"EEGNet-8,2",3,202,8,1,right hand,0,left hand,0.6893272399902344
+1,"EEGNet-8,2",3,203,8,3,tongue,3,tongue,0.7506384253501892
+1,"EEGNet-8,2",3,204,8,1,right hand,1,right hand,0.9636855721473694
+1,"EEGNet-8,2",3,205,8,1,right hand,3,tongue,0.4442395269870758
+1,"EEGNet-8,2",3,206,8,0,left hand,0,left hand,0.7945255041122437
+1,"EEGNet-8,2",3,207,8,1,right hand,2,feet,0.7889177203178406
+1,"EEGNet-8,2",3,208,8,3,tongue,2,feet,0.7391762733459473
+1,"EEGNet-8,2",3,209,8,3,tongue,2,feet,0.9572195410728455
+1,"EEGNet-8,2",3,210,8,1,right hand,0,left hand,0.3880119025707245
+1,"EEGNet-8,2",3,211,8,1,right hand,1,right hand,0.8152379989624023
+1,"EEGNet-8,2",3,212,8,1,right hand,0,left hand,0.7627429366111755
+1,"EEGNet-8,2",3,213,8,1,right hand,0,left hand,0.5008151531219482
+1,"EEGNet-8,2",3,214,8,3,tongue,3,tongue,0.7781339883804321
+1,"EEGNet-8,2",3,215,8,3,tongue,2,feet,0.6522571444511414
+1,"EEGNet-8,2",3,216,8,2,feet,2,feet,0.6049190759658813
+1,"EEGNet-8,2",4,217,8,3,tongue,3,tongue,0.6239906549453735
+1,"EEGNet-8,2",4,218,8,0,left hand,0,left hand,0.8583781123161316
+1,"EEGNet-8,2",4,219,8,1,right hand,1,right hand,0.8907672166824341
+1,"EEGNet-8,2",4,220,8,2,feet,2,feet,0.7909204363822937
+1,"EEGNet-8,2",4,221,8,1,right hand,1,right hand,0.8757438659667969
+1,"EEGNet-8,2",4,222,8,0,left hand,0,left hand,0.9601318836212158
+1,"EEGNet-8,2",4,223,8,3,tongue,3,tongue,0.9387197494506836
+1,"EEGNet-8,2",4,224,8,0,left hand,0,left hand,0.9377369284629822
+1,"EEGNet-8,2",4,225,8,3,tongue,3,tongue,0.7498385906219482
+1,"EEGNet-8,2",4,226,8,0,left hand,0,left hand,0.9746726751327515
+1,"EEGNet-8,2",4,227,8,0,left hand,0,left hand,0.9244452714920044
+1,"EEGNet-8,2",4,228,8,0,left hand,0,left hand,0.8438200950622559
+1,"EEGNet-8,2",4,229,8,0,left hand,1,right hand,0.5330740809440613
+1,"EEGNet-8,2",4,230,8,2,feet,1,right hand,0.9383846521377563
+1,"EEGNet-8,2",4,231,8,2,feet,3,tongue,0.9041567444801331
+1,"EEGNet-8,2",4,232,8,3,tongue,3,tongue,0.9698032736778259
+1,"EEGNet-8,2",4,233,8,1,right hand,1,right hand,0.7383630871772766
+1,"EEGNet-8,2",4,234,8,2,feet,2,feet,0.9505994915962219
+1,"EEGNet-8,2",4,235,8,2,feet,2,feet,0.7388620972633362
+1,"EEGNet-8,2",4,236,8,2,feet,2,feet,0.7123812437057495
+1,"EEGNet-8,2",4,237,8,3,tongue,3,tongue,0.8899257183074951
+1,"EEGNet-8,2",4,238,8,2,feet,1,right hand,0.888322114944458
+1,"EEGNet-8,2",4,239,8,0,left hand,0,left hand,0.7705145478248596
+1,"EEGNet-8,2",4,240,8,2,feet,3,tongue,0.9663491249084473
+1,"EEGNet-8,2",4,241,9,0,left hand,1,right hand,0.6927511096000671
+1,"EEGNet-8,2",4,242,9,3,tongue,2,feet,0.9023482203483582
+1,"EEGNet-8,2",4,243,9,1,right hand,1,right hand,0.8555907011032104
+1,"EEGNet-8,2",4,244,9,3,tongue,3,tongue,0.6490713357925415
+1,"EEGNet-8,2",4,245,9,3,tongue,3,tongue,0.9041272401809692
+1,"EEGNet-8,2",4,246,9,2,feet,2,feet,0.825340986251831
+1,"EEGNet-8,2",4,247,9,3,tongue,3,tongue,0.939185619354248
+1,"EEGNet-8,2",4,248,9,3,tongue,3,tongue,0.968428373336792
+1,"EEGNet-8,2",4,249,9,2,feet,0,left hand,0.2727539539337158
+1,"EEGNet-8,2",4,250,9,1,right hand,0,left hand,0.8513766527175903
+1,"EEGNet-8,2",4,251,9,3,tongue,2,feet,0.6424124836921692
+1,"EEGNet-8,2",4,252,9,2,feet,2,feet,0.39945682883262634
+1,"EEGNet-8,2",4,253,9,0,left hand,1,right hand,0.699731707572937
+1,"EEGNet-8,2",4,254,9,1,right hand,1,right hand,0.7694590091705322
+1,"EEGNet-8,2",4,255,9,1,right hand,1,right hand,0.6729120016098022
+1,"EEGNet-8,2",4,256,9,1,right hand,0,left hand,0.5149663686752319
+1,"EEGNet-8,2",4,257,9,2,feet,3,tongue,0.7343140244483948
+1,"EEGNet-8,2",4,258,9,1,right hand,1,right hand,0.6275327205657959
+1,"EEGNet-8,2",4,259,9,3,tongue,3,tongue,0.8932004570960999
+1,"EEGNet-8,2",4,260,9,2,feet,3,tongue,0.6383631825447083
+1,"EEGNet-8,2",4,261,9,3,tongue,3,tongue,0.8220715522766113
+1,"EEGNet-8,2",4,262,9,1,right hand,1,right hand,0.951302707195282
+1,"EEGNet-8,2",4,263,9,2,feet,3,tongue,0.5721657872200012
+1,"EEGNet-8,2",4,264,9,0,left hand,1,right hand,0.5017510056495667
+1,"EEGNet-8,2",4,265,9,3,tongue,3,tongue,0.8875977396965027
+1,"EEGNet-8,2",4,266,9,0,left hand,0,left hand,0.9634191393852234
+1,"EEGNet-8,2",4,267,9,2,feet,3,tongue,0.6658545136451721
+1,"EEGNet-8,2",4,268,9,3,tongue,2,feet,0.8660745024681091
+1,"EEGNet-8,2",4,269,9,0,left hand,0,left hand,0.9741524457931519
+1,"EEGNet-8,2",4,270,9,2,feet,2,feet,0.8245217204093933
+1,"EEGNet-8,2",4,271,9,0,left hand,1,right hand,0.7802020311355591
+1,"EEGNet-8,2",4,272,9,1,right hand,1,right hand,0.6026517152786255
+1,"EEGNet-8,2",4,273,9,1,right hand,1,right hand,0.9149947762489319
+1,"EEGNet-8,2",4,274,9,0,left hand,0,left hand,0.9549464583396912
+1,"EEGNet-8,2",4,275,9,3,tongue,3,tongue,0.8819447755813599
+1,"EEGNet-8,2",4,276,9,0,left hand,0,left hand,0.9574731588363647
+1,"EEGNet-8,2",4,277,9,3,tongue,3,tongue,0.9933843016624451
+1,"EEGNet-8,2",4,278,9,2,feet,3,tongue,0.9230180978775024
+1,"EEGNet-8,2",4,279,9,2,feet,2,feet,0.4819340109825134
+1,"EEGNet-8,2",4,280,9,0,left hand,0,left hand,0.7994480133056641
+1,"EEGNet-8,2",4,281,9,2,feet,3,tongue,0.6002974510192871
+1,"EEGNet-8,2",4,282,9,1,right hand,1,right hand,0.5832408666610718
+1,"EEGNet-8,2",4,283,9,1,right hand,1,right hand,0.8556995987892151
+1,"EEGNet-8,2",4,284,9,0,left hand,0,left hand,0.6262013912200928
+1,"EEGNet-8,2",4,285,9,2,feet,2,feet,0.4664759337902069
+1,"EEGNet-8,2",4,286,9,0,left hand,0,left hand,0.8216320872306824
+1,"EEGNet-8,2",4,287,9,1,right hand,1,right hand,0.9390197396278381
+1,"EEGNet-8,2",4,288,9,0,left hand,0,left hand,0.9723074436187744
+2,"EEGNet-4,2",1,1,4,0,left hand,3,tongue,0.3644962012767792
+2,"EEGNet-4,2",1,2,4,1,right hand,0,left hand,0.3452637195587158
+2,"EEGNet-4,2",1,3,4,1,right hand,2,feet,0.5915653109550476
+2,"EEGNet-4,2",1,4,4,0,left hand,3,tongue,0.3267844617366791
+2,"EEGNet-4,2",1,5,4,1,right hand,3,tongue,0.408829927444458
+2,"EEGNet-4,2",1,6,4,0,left hand,2,feet,0.31121498346328735
+2,"EEGNet-4,2",1,7,4,1,right hand,0,left hand,0.33069831132888794
+2,"EEGNet-4,2",1,8,4,2,feet,2,feet,0.34471872448921204
+2,"EEGNet-4,2",1,9,4,1,right hand,2,feet,0.3799755871295929
+2,"EEGNet-4,2",1,10,4,3,tongue,3,tongue,0.37557873129844666
+2,"EEGNet-4,2",1,11,4,0,left hand,3,tongue,0.4217464327812195
+2,"EEGNet-4,2",1,12,4,2,feet,1,right hand,0.32585403323173523
+2,"EEGNet-4,2",1,13,4,1,right hand,2,feet,0.40963616967201233
+2,"EEGNet-4,2",1,14,4,0,left hand,3,tongue,0.2665335536003113
+2,"EEGNet-4,2",1,15,4,3,tongue,1,right hand,0.2922491133213043
+2,"EEGNet-4,2",1,16,4,3,tongue,3,tongue,0.26732566952705383
+2,"EEGNet-4,2",1,17,4,3,tongue,3,tongue,0.3246868848800659
+2,"EEGNet-4,2",1,18,4,3,tongue,3,tongue,0.4857352077960968
+2,"EEGNet-4,2",1,19,4,3,tongue,0,left hand,0.3538404107093811
+2,"EEGNet-4,2",1,20,4,0,left hand,1,right hand,0.30442550778388977
+2,"EEGNet-4,2",1,21,4,2,feet,2,feet,0.32685545086860657
+2,"EEGNet-4,2",1,22,4,1,right hand,2,feet,0.3464735746383667
+2,"EEGNet-4,2",1,23,4,0,left hand,0,left hand,0.33502471446990967
+2,"EEGNet-4,2",1,24,4,0,left hand,1,right hand,0.30523133277893066
+2,"EEGNet-4,2",1,25,4,2,feet,2,feet,0.35938575863838196
+2,"EEGNet-4,2",1,26,4,3,tongue,3,tongue,0.2822760343551636
+2,"EEGNet-4,2",1,27,4,0,left hand,0,left hand,0.4105722904205322
+2,"EEGNet-4,2",1,28,4,2,feet,3,tongue,0.34919995069503784
+2,"EEGNet-4,2",1,29,4,2,feet,1,right hand,0.3610934317111969
+2,"EEGNet-4,2",1,30,4,2,feet,2,feet,0.38389697670936584
+2,"EEGNet-4,2",1,31,4,0,left hand,3,tongue,0.4052472710609436
+2,"EEGNet-4,2",1,32,4,1,right hand,2,feet,0.37011322379112244
+2,"EEGNet-4,2",1,33,4,0,left hand,3,tongue,0.30928367376327515
+2,"EEGNet-4,2",1,34,4,1,right hand,1,right hand,0.32788988947868347
+2,"EEGNet-4,2",1,35,4,1,right hand,1,right hand,0.3529561161994934
+2,"EEGNet-4,2",1,36,4,0,left hand,0,left hand,0.3614785373210907
+2,"EEGNet-4,2",1,37,4,1,right hand,1,right hand,0.32853958010673523
+2,"EEGNet-4,2",1,38,4,2,feet,2,feet,0.4326913058757782
+2,"EEGNet-4,2",1,39,4,1,right hand,3,tongue,0.3289048969745636
+2,"EEGNet-4,2",1,40,4,2,feet,2,feet,0.46115678548812866
+2,"EEGNet-4,2",1,41,4,2,feet,2,feet,0.4178210496902466
+2,"EEGNet-4,2",1,42,4,3,tongue,1,right hand,0.2820296585559845
+2,"EEGNet-4,2",1,43,4,2,feet,3,tongue,0.3371347188949585
+2,"EEGNet-4,2",1,44,4,2,feet,3,tongue,0.298292338848114
+2,"EEGNet-4,2",1,45,4,3,tongue,1,right hand,0.3273887634277344
+2,"EEGNet-4,2",1,46,4,3,tongue,3,tongue,0.410966694355011
+2,"EEGNet-4,2",1,47,4,3,tongue,0,left hand,0.3084661662578583
+2,"EEGNet-4,2",1,48,4,3,tongue,2,feet,0.2951180636882782
+2,"EEGNet-4,2",1,49,5,3,tongue,1,right hand,0.29830247163772583
+2,"EEGNet-4,2",1,50,5,2,feet,3,tongue,0.3502615988254547
+2,"EEGNet-4,2",1,51,5,1,right hand,2,feet,0.42274460196495056
+2,"EEGNet-4,2",1,52,5,0,left hand,1,right hand,0.2896726727485657
+2,"EEGNet-4,2",1,53,5,0,left hand,2,feet,0.270097941160202
+2,"EEGNet-4,2",1,54,5,1,right hand,1,right hand,0.3481493890285492
+2,"EEGNet-4,2",1,55,5,2,feet,2,feet,0.4872099757194519
+2,"EEGNet-4,2",1,56,5,3,tongue,0,left hand,0.26774489879608154
+2,"EEGNet-4,2",1,57,5,1,right hand,1,right hand,0.3540475368499756
+2,"EEGNet-4,2",1,58,5,2,feet,2,feet,0.3143937587738037
+2,"EEGNet-4,2",1,59,5,0,left hand,3,tongue,0.3099744915962219
+2,"EEGNet-4,2",1,60,5,0,left hand,2,feet,0.31915658712387085
+2,"EEGNet-4,2",1,61,5,0,left hand,1,right hand,0.38457807898521423
+2,"EEGNet-4,2",1,62,5,3,tongue,1,right hand,0.33594053983688354
+2,"EEGNet-4,2",1,63,5,1,right hand,2,feet,0.295017808675766
+2,"EEGNet-4,2",1,64,5,1,right hand,2,feet,0.4015136957168579
+2,"EEGNet-4,2",1,65,5,0,left hand,1,right hand,0.34695371985435486
+2,"EEGNet-4,2",1,66,5,0,left hand,0,left hand,0.30236586928367615
+2,"EEGNet-4,2",1,67,5,2,feet,2,feet,0.3701584041118622
+2,"EEGNet-4,2",1,68,5,0,left hand,0,left hand,0.367475688457489
+2,"EEGNet-4,2",1,69,5,1,right hand,0,left hand,0.2749355435371399
+2,"EEGNet-4,2",1,70,5,3,tongue,2,feet,0.3535183370113373
+2,"EEGNet-4,2",1,71,5,3,tongue,1,right hand,0.3849557936191559
+2,"EEGNet-4,2",1,72,5,2,feet,2,feet,0.4264472424983978
+2,"EEGNet-4,2",2,73,5,0,left hand,3,tongue,0.3684269189834595
+2,"EEGNet-4,2",2,74,5,3,tongue,2,feet,0.4252863824367523
+2,"EEGNet-4,2",2,75,5,3,tongue,1,right hand,0.44770169258117676
+2,"EEGNet-4,2",2,76,5,1,right hand,1,right hand,0.4001550078392029
+2,"EEGNet-4,2",2,77,5,3,tongue,2,feet,0.8124872446060181
+2,"EEGNet-4,2",2,78,5,3,tongue,3,tongue,0.505631685256958
+2,"EEGNet-4,2",2,79,5,1,right hand,3,tongue,0.4129558205604553
+2,"EEGNet-4,2",2,80,5,0,left hand,2,feet,0.6817184090614319
+2,"EEGNet-4,2",2,81,5,1,right hand,1,right hand,0.3758319020271301
+2,"EEGNet-4,2",2,82,5,2,feet,1,right hand,0.39257827401161194
+2,"EEGNet-4,2",2,83,5,2,feet,2,feet,0.6198988556861877
+2,"EEGNet-4,2",2,84,5,2,feet,2,feet,0.6915372014045715
+2,"EEGNet-4,2",2,85,5,3,tongue,3,tongue,0.6028584837913513
+2,"EEGNet-4,2",2,86,5,2,feet,2,feet,0.4904434084892273
+2,"EEGNet-4,2",2,87,5,0,left hand,3,tongue,0.5028344392776489
+2,"EEGNet-4,2",2,88,5,3,tongue,3,tongue,0.45265090465545654
+2,"EEGNet-4,2",2,89,5,1,right hand,1,right hand,0.4835651218891144
+2,"EEGNet-4,2",2,90,5,2,feet,2,feet,0.8149040937423706
+2,"EEGNet-4,2",2,91,5,1,right hand,3,tongue,0.5818470120429993
+2,"EEGNet-4,2",2,92,5,2,feet,2,feet,0.36338508129119873
+2,"EEGNet-4,2",2,93,5,3,tongue,3,tongue,0.48076003789901733
+2,"EEGNet-4,2",2,94,5,1,right hand,2,feet,0.5133845806121826
+2,"EEGNet-4,2",2,95,5,2,feet,2,feet,0.6709493398666382
+2,"EEGNet-4,2",2,96,5,0,left hand,1,right hand,0.41049492359161377
+2,"EEGNet-4,2",2,97,6,0,left hand,1,right hand,0.38236644864082336
+2,"EEGNet-4,2",2,98,6,0,left hand,3,tongue,0.4853594899177551
+2,"EEGNet-4,2",2,99,6,3,tongue,1,right hand,0.6128312945365906
+2,"EEGNet-4,2",2,100,6,1,right hand,0,left hand,0.4953404366970062
+2,"EEGNet-4,2",2,101,6,0,left hand,1,right hand,0.315487265586853
+2,"EEGNet-4,2",2,102,6,2,feet,2,feet,0.4983709156513214
+2,"EEGNet-4,2",2,103,6,0,left hand,1,right hand,0.47012069821357727
+2,"EEGNet-4,2",2,104,6,2,feet,2,feet,0.5556142330169678
+2,"EEGNet-4,2",2,105,6,1,right hand,1,right hand,0.4078429341316223
+2,"EEGNet-4,2",2,106,6,3,tongue,2,feet,0.34483686089515686
+2,"EEGNet-4,2",2,107,6,0,left hand,3,tongue,0.45868805050849915
+2,"EEGNet-4,2",2,108,6,2,feet,3,tongue,0.36714884638786316
+2,"EEGNet-4,2",2,109,6,2,feet,3,tongue,0.31355300545692444
+2,"EEGNet-4,2",2,110,6,0,left hand,1,right hand,0.7204170227050781
+2,"EEGNet-4,2",2,111,6,2,feet,2,feet,0.9523443579673767
+2,"EEGNet-4,2",2,112,6,1,right hand,3,tongue,0.42345598340034485
+2,"EEGNet-4,2",2,113,6,3,tongue,3,tongue,0.5214470028877258
+2,"EEGNet-4,2",2,114,6,3,tongue,3,tongue,0.45537614822387695
+2,"EEGNet-4,2",2,115,6,3,tongue,1,right hand,0.38991090655326843
+2,"EEGNet-4,2",2,116,6,2,feet,2,feet,0.5224553346633911
+2,"EEGNet-4,2",2,117,6,0,left hand,3,tongue,0.5547763109207153
+2,"EEGNet-4,2",2,118,6,3,tongue,3,tongue,0.3864547610282898
+2,"EEGNet-4,2",2,119,6,1,right hand,1,right hand,0.42513176798820496
+2,"EEGNet-4,2",2,120,6,3,tongue,3,tongue,0.6722059845924377
+2,"EEGNet-4,2",2,121,6,1,right hand,2,feet,0.400919109582901
+2,"EEGNet-4,2",2,122,6,0,left hand,2,feet,0.3579353094100952
+2,"EEGNet-4,2",2,123,6,2,feet,2,feet,0.37159132957458496
+2,"EEGNet-4,2",2,124,6,1,right hand,1,right hand,0.5184251070022583
+2,"EEGNet-4,2",2,125,6,0,left hand,3,tongue,0.4744146168231964
+2,"EEGNet-4,2",2,126,6,2,feet,2,feet,0.8940532207489014
+2,"EEGNet-4,2",2,127,6,2,feet,2,feet,0.4786090850830078
+2,"EEGNet-4,2",2,128,6,0,left hand,3,tongue,0.4463905990123749
+2,"EEGNet-4,2",2,129,6,2,feet,2,feet,0.4791402816772461
+2,"EEGNet-4,2",2,130,6,3,tongue,3,tongue,0.5246487855911255
+2,"EEGNet-4,2",2,131,6,3,tongue,3,tongue,0.4729563295841217
+2,"EEGNet-4,2",2,132,6,1,right hand,0,left hand,0.3593522906303406
+2,"EEGNet-4,2",2,133,6,0,left hand,1,right hand,0.44842517375946045
+2,"EEGNet-4,2",2,134,6,1,right hand,3,tongue,0.5183879733085632
+2,"EEGNet-4,2",2,135,6,3,tongue,1,right hand,0.391038179397583
+2,"EEGNet-4,2",2,136,6,1,right hand,0,left hand,0.5187357664108276
+2,"EEGNet-4,2",2,137,6,3,tongue,0,left hand,0.43446552753448486
+2,"EEGNet-4,2",2,138,6,2,feet,2,feet,0.6289838552474976
+2,"EEGNet-4,2",2,139,6,1,right hand,3,tongue,0.5116785168647766
+2,"EEGNet-4,2",2,140,6,1,right hand,1,right hand,0.4682927131652832
+2,"EEGNet-4,2",2,141,6,1,right hand,3,tongue,0.41492435336112976
+2,"EEGNet-4,2",2,142,6,2,feet,2,feet,0.9988195300102234
+2,"EEGNet-4,2",2,143,6,3,tongue,3,tongue,0.4713798463344574
+2,"EEGNet-4,2",2,144,6,0,left hand,3,tongue,0.41399332880973816
+2,"EEGNet-4,2",3,145,7,1,right hand,3,tongue,0.6174159049987793
+2,"EEGNet-4,2",3,146,7,3,tongue,0,left hand,0.5722191333770752
+2,"EEGNet-4,2",3,147,7,0,left hand,3,tongue,0.6347761154174805
+2,"EEGNet-4,2",3,148,7,2,feet,3,tongue,0.36769118905067444
+2,"EEGNet-4,2",3,149,7,2,feet,0,left hand,0.40318310260772705
+2,"EEGNet-4,2",3,150,7,3,tongue,1,right hand,0.6823171377182007
+2,"EEGNet-4,2",3,151,7,0,left hand,3,tongue,0.5182516574859619
+2,"EEGNet-4,2",3,152,7,0,left hand,0,left hand,0.5830873250961304
+2,"EEGNet-4,2",3,153,7,2,feet,2,feet,0.43782052397727966
+2,"EEGNet-4,2",3,154,7,1,right hand,2,feet,0.6253890991210938
+2,"EEGNet-4,2",3,155,7,3,tongue,3,tongue,0.40007516741752625
+2,"EEGNet-4,2",3,156,7,3,tongue,0,left hand,0.5053567886352539
+2,"EEGNet-4,2",3,157,7,3,tongue,3,tongue,0.5381752252578735
+2,"EEGNet-4,2",3,158,7,1,right hand,2,feet,0.6117098331451416
+2,"EEGNet-4,2",3,159,7,0,left hand,0,left hand,0.6028857827186584
+2,"EEGNet-4,2",3,160,7,2,feet,1,right hand,0.3982692062854767
+2,"EEGNet-4,2",3,161,7,1,right hand,1,right hand,0.5541926026344299
+2,"EEGNet-4,2",3,162,7,3,tongue,0,left hand,0.41163915395736694
+2,"EEGNet-4,2",3,163,7,0,left hand,3,tongue,0.5317659974098206
+2,"EEGNet-4,2",3,164,7,3,tongue,3,tongue,0.4190598726272583
+2,"EEGNet-4,2",3,165,7,2,feet,2,feet,0.8270142078399658
+2,"EEGNet-4,2",3,166,7,1,right hand,0,left hand,0.3040838837623596
+2,"EEGNet-4,2",3,167,7,3,tongue,1,right hand,0.38481247425079346
+2,"EEGNet-4,2",3,168,7,3,tongue,0,left hand,0.5065612196922302
+2,"EEGNet-4,2",3,169,7,0,left hand,1,right hand,0.3884839117527008
+2,"EEGNet-4,2",3,170,7,1,right hand,1,right hand,0.4235806465148926
+2,"EEGNet-4,2",3,171,7,1,right hand,2,feet,0.3259485065937042
+2,"EEGNet-4,2",3,172,7,2,feet,2,feet,0.5519123077392578
+2,"EEGNet-4,2",3,173,7,3,tongue,3,tongue,0.7588294744491577
+2,"EEGNet-4,2",3,174,7,1,right hand,2,feet,0.3765103220939636
+2,"EEGNet-4,2",3,175,7,0,left hand,2,feet,0.6524147987365723
+2,"EEGNet-4,2",3,176,7,0,left hand,3,tongue,0.6231335997581482
+2,"EEGNet-4,2",3,177,7,3,tongue,3,tongue,0.3154398798942566
+2,"EEGNet-4,2",3,178,7,1,right hand,3,tongue,0.32713067531585693
+2,"EEGNet-4,2",3,179,7,0,left hand,1,right hand,0.39906007051467896
+2,"EEGNet-4,2",3,180,7,2,feet,2,feet,0.8906083703041077
+2,"EEGNet-4,2",3,181,7,1,right hand,0,left hand,0.4475143849849701
+2,"EEGNet-4,2",3,182,7,1,right hand,0,left hand,0.5309863686561584
+2,"EEGNet-4,2",3,183,7,2,feet,2,feet,0.9970430731773376
+2,"EEGNet-4,2",3,184,7,0,left hand,1,right hand,0.40898197889328003
+2,"EEGNet-4,2",3,185,7,3,tongue,3,tongue,0.752682626247406
+2,"EEGNet-4,2",3,186,7,2,feet,2,feet,0.9929896593093872
+2,"EEGNet-4,2",3,187,7,2,feet,2,feet,0.41302183270454407
+2,"EEGNet-4,2",3,188,7,2,feet,2,feet,0.7814124226570129
+2,"EEGNet-4,2",3,189,7,2,feet,2,feet,0.5420219898223877
+2,"EEGNet-4,2",3,190,7,0,left hand,2,feet,0.5189655423164368
+2,"EEGNet-4,2",3,191,7,1,right hand,1,right hand,0.5304244756698608
+2,"EEGNet-4,2",3,192,7,0,left hand,2,feet,0.42125460505485535
+2,"EEGNet-4,2",3,193,8,1,right hand,1,right hand,0.3695261776447296
+2,"EEGNet-4,2",3,194,8,0,left hand,3,tongue,0.6263331174850464
+2,"EEGNet-4,2",3,195,8,0,left hand,1,right hand,0.3473288118839264
+2,"EEGNet-4,2",3,196,8,2,feet,2,feet,0.9990776777267456
+2,"EEGNet-4,2",3,197,8,2,feet,2,feet,0.6877851486206055
+2,"EEGNet-4,2",3,198,8,1,right hand,0,left hand,0.461437463760376
+2,"EEGNet-4,2",3,199,8,2,feet,2,feet,0.5414847731590271
+2,"EEGNet-4,2",3,200,8,3,tongue,3,tongue,0.5849562287330627
+2,"EEGNet-4,2",3,201,8,0,left hand,3,tongue,0.5095537900924683
+2,"EEGNet-4,2",3,202,8,3,tongue,3,tongue,0.4183604121208191
+2,"EEGNet-4,2",3,203,8,0,left hand,1,right hand,0.39757275581359863
+2,"EEGNet-4,2",3,204,8,0,left hand,3,tongue,0.5488709807395935
+2,"EEGNet-4,2",3,205,8,1,right hand,3,tongue,0.5256116390228271
+2,"EEGNet-4,2",3,206,8,3,tongue,3,tongue,0.5240306258201599
+2,"EEGNet-4,2",3,207,8,2,feet,2,feet,0.619845449924469
+2,"EEGNet-4,2",3,208,8,1,right hand,0,left hand,0.4070081114768982
+2,"EEGNet-4,2",3,209,8,3,tongue,3,tongue,0.4377071261405945
+2,"EEGNet-4,2",3,210,8,2,feet,3,tongue,0.31547296047210693
+2,"EEGNet-4,2",3,211,8,3,tongue,0,left hand,0.44285187125205994
+2,"EEGNet-4,2",3,212,8,2,feet,2,feet,0.925312340259552
+2,"EEGNet-4,2",3,213,8,3,tongue,1,right hand,0.3839115798473358
+2,"EEGNet-4,2",3,214,8,1,right hand,0,left hand,0.6256684064865112
+2,"EEGNet-4,2",3,215,8,1,right hand,3,tongue,0.41128942370414734
+2,"EEGNet-4,2",3,216,8,3,tongue,2,feet,0.9801851511001587
+2,"EEGNet-4,2",4,217,8,0,left hand,1,right hand,0.34501922130584717
+2,"EEGNet-4,2",4,218,8,1,right hand,3,tongue,0.37169402837753296
+2,"EEGNet-4,2",4,219,8,1,right hand,1,right hand,0.3459629714488983
+2,"EEGNet-4,2",4,220,8,1,right hand,1,right hand,0.3071822226047516
+2,"EEGNet-4,2",4,221,8,2,feet,3,tongue,0.35124799609184265
+2,"EEGNet-4,2",4,222,8,3,tongue,1,right hand,0.29642254114151
+2,"EEGNet-4,2",4,223,8,0,left hand,0,left hand,0.3005351722240448
+2,"EEGNet-4,2",4,224,8,3,tongue,3,tongue,0.4315173327922821
+2,"EEGNet-4,2",4,225,8,0,left hand,3,tongue,0.3863232731819153
+2,"EEGNet-4,2",4,226,8,2,feet,3,tongue,0.46048665046691895
+2,"EEGNet-4,2",4,227,8,0,left hand,0,left hand,0.38218411803245544
+2,"EEGNet-4,2",4,228,8,3,tongue,1,right hand,0.3990509808063507
+2,"EEGNet-4,2",4,229,8,0,left hand,3,tongue,0.49499884247779846
+2,"EEGNet-4,2",4,230,8,2,feet,3,tongue,0.416301429271698
+2,"EEGNet-4,2",4,231,8,0,left hand,1,right hand,0.30708447098731995
+2,"EEGNet-4,2",4,232,8,1,right hand,1,right hand,0.31043678522109985
+2,"EEGNet-4,2",4,233,8,2,feet,3,tongue,0.42360982298851013
+2,"EEGNet-4,2",4,234,8,2,feet,0,left hand,0.29091885685920715
+2,"EEGNet-4,2",4,235,8,3,tongue,1,right hand,0.3226702809333801
+2,"EEGNet-4,2",4,236,8,0,left hand,0,left hand,0.31687721610069275
+2,"EEGNet-4,2",4,237,8,1,right hand,1,right hand,0.3382059633731842
+2,"EEGNet-4,2",4,238,8,3,tongue,3,tongue,0.3077418804168701
+2,"EEGNet-4,2",4,239,8,1,right hand,1,right hand,0.31699904799461365
+2,"EEGNet-4,2",4,240,8,2,feet,2,feet,0.32631945610046387
+2,"EEGNet-4,2",4,241,9,2,feet,3,tongue,0.3543318510055542
+2,"EEGNet-4,2",4,242,9,0,left hand,3,tongue,0.3467121124267578
+2,"EEGNet-4,2",4,243,9,3,tongue,1,right hand,0.2892795503139496
+2,"EEGNet-4,2",4,244,9,1,right hand,1,right hand,0.33925285935401917
+2,"EEGNet-4,2",4,245,9,3,tongue,0,left hand,0.3572298288345337
+2,"EEGNet-4,2",4,246,9,0,left hand,0,left hand,0.36930304765701294
+2,"EEGNet-4,2",4,247,9,0,left hand,3,tongue,0.2965654730796814
+2,"EEGNet-4,2",4,248,9,2,feet,3,tongue,0.4630005955696106
+2,"EEGNet-4,2",4,249,9,2,feet,2,feet,0.375497967004776
+2,"EEGNet-4,2",4,250,9,1,right hand,0,left hand,0.25153812766075134
+2,"EEGNet-4,2",4,251,9,3,tongue,1,right hand,0.34141120314598083
+2,"EEGNet-4,2",4,252,9,1,right hand,0,left hand,0.5084402561187744
+2,"EEGNet-4,2",4,253,9,1,right hand,0,left hand,0.26579686999320984
+2,"EEGNet-4,2",4,254,9,0,left hand,0,left hand,0.3917684853076935
+2,"EEGNet-4,2",4,255,9,1,right hand,1,right hand,0.35421815514564514
+2,"EEGNet-4,2",4,256,9,3,tongue,3,tongue,0.2947295606136322
+2,"EEGNet-4,2",4,257,9,3,tongue,3,tongue,0.6140908598899841
+2,"EEGNet-4,2",4,258,9,1,right hand,2,feet,0.2982903718948364
+2,"EEGNet-4,2",4,259,9,1,right hand,3,tongue,0.26879581809043884
+2,"EEGNet-4,2",4,260,9,1,right hand,0,left hand,0.2795282006263733
+2,"EEGNet-4,2",4,261,9,1,right hand,1,right hand,0.35417798161506653
+2,"EEGNet-4,2",4,262,9,3,tongue,3,tongue,0.34578993916511536
+2,"EEGNet-4,2",4,263,9,3,tongue,0,left hand,0.6300937533378601
+2,"EEGNet-4,2",4,264,9,2,feet,3,tongue,0.2774698734283447
+2,"EEGNet-4,2",4,265,9,3,tongue,0,left hand,0.4438748061656952
+2,"EEGNet-4,2",4,266,9,0,left hand,3,tongue,0.3117348849773407
+2,"EEGNet-4,2",4,267,9,1,right hand,0,left hand,0.3070284128189087
+2,"EEGNet-4,2",4,268,9,2,feet,1,right hand,0.3508812487125397
+2,"EEGNet-4,2",4,269,9,1,right hand,2,feet,0.5314602851867676
+2,"EEGNet-4,2",4,270,9,0,left hand,1,right hand,0.2997223734855652
+2,"EEGNet-4,2",4,271,9,3,tongue,0,left hand,0.32120880484580994
+2,"EEGNet-4,2",4,272,9,0,left hand,1,right hand,0.31230786442756653
+2,"EEGNet-4,2",4,273,9,3,tongue,0,left hand,0.2717110514640808
+2,"EEGNet-4,2",4,274,9,0,left hand,1,right hand,0.37572264671325684
+2,"EEGNet-4,2",4,275,9,0,left hand,2,feet,0.4195251166820526
+2,"EEGNet-4,2",4,276,9,0,left hand,1,right hand,0.3282531201839447
+2,"EEGNet-4,2",4,277,9,0,left hand,1,right hand,0.3427830636501312
+2,"EEGNet-4,2",4,278,9,2,feet,3,tongue,0.30486175417900085
+2,"EEGNet-4,2",4,279,9,2,feet,3,tongue,0.44489625096321106
+2,"EEGNet-4,2",4,280,9,3,tongue,1,right hand,0.3693234622478485
+2,"EEGNet-4,2",4,281,9,1,right hand,1,right hand,0.3990858793258667
+2,"EEGNet-4,2",4,282,9,2,feet,3,tongue,0.38685280084609985
+2,"EEGNet-4,2",4,283,9,2,feet,3,tongue,0.478525847196579
+2,"EEGNet-4,2",4,284,9,2,feet,3,tongue,0.3249569535255432
+2,"EEGNet-4,2",4,285,9,3,tongue,1,right hand,0.2830151319503784
+2,"EEGNet-4,2",4,286,9,2,feet,0,left hand,0.34604117274284363
+2,"EEGNet-4,2",4,287,9,0,left hand,0,left hand,0.42459043860435486
+2,"EEGNet-4,2",4,288,9,2,feet,3,tongue,0.2938587963581085
+2,"EEGNet-8,2",1,1,4,0,left hand,0,left hand,0.6072664260864258
+2,"EEGNet-8,2",1,2,4,1,right hand,0,left hand,0.6033744812011719
+2,"EEGNet-8,2",1,3,4,1,right hand,1,right hand,0.5085150599479675
+2,"EEGNet-8,2",1,4,4,0,left hand,1,right hand,0.5029923319816589
+2,"EEGNet-8,2",1,5,4,1,right hand,1,right hand,0.3871143162250519
+2,"EEGNet-8,2",1,6,4,0,left hand,0,left hand,0.4292651116847992
+2,"EEGNet-8,2",1,7,4,1,right hand,1,right hand,0.43776407837867737
+2,"EEGNet-8,2",1,8,4,2,feet,2,feet,0.4946150481700897
+2,"EEGNet-8,2",1,9,4,1,right hand,0,left hand,0.6885648369789124
+2,"EEGNet-8,2",1,10,4,3,tongue,1,right hand,0.5424110293388367
+2,"EEGNet-8,2",1,11,4,0,left hand,0,left hand,0.4591104984283447
+2,"EEGNet-8,2",1,12,4,2,feet,2,feet,0.614234983921051
+2,"EEGNet-8,2",1,13,4,1,right hand,0,left hand,0.6814190149307251
+2,"EEGNet-8,2",1,14,4,0,left hand,1,right hand,0.4452937841415405
+2,"EEGNet-8,2",1,15,4,3,tongue,1,right hand,0.4354952871799469
+2,"EEGNet-8,2",1,16,4,3,tongue,0,left hand,0.3391048014163971
+2,"EEGNet-8,2",1,17,4,3,tongue,0,left hand,0.4705585241317749
+2,"EEGNet-8,2",1,18,4,3,tongue,1,right hand,0.43127235770225525
+2,"EEGNet-8,2",1,19,4,3,tongue,0,left hand,0.5374855399131775
+2,"EEGNet-8,2",1,20,4,0,left hand,1,right hand,0.45280981063842773
+2,"EEGNet-8,2",1,21,4,2,feet,2,feet,0.8087436556816101
+2,"EEGNet-8,2",1,22,4,1,right hand,1,right hand,0.6315942406654358
+2,"EEGNet-8,2",1,23,4,0,left hand,1,right hand,0.5607182383537292
+2,"EEGNet-8,2",1,24,4,0,left hand,1,right hand,0.5297190546989441
+2,"EEGNet-8,2",1,25,4,2,feet,2,feet,0.5492532253265381
+2,"EEGNet-8,2",1,26,4,3,tongue,1,right hand,0.38481971621513367
+2,"EEGNet-8,2",1,27,4,0,left hand,0,left hand,0.6294184923171997
+2,"EEGNet-8,2",1,28,4,2,feet,2,feet,0.5061310529708862
+2,"EEGNet-8,2",1,29,4,2,feet,1,right hand,0.4134679436683655
+2,"EEGNet-8,2",1,30,4,2,feet,2,feet,0.4288650453090668
+2,"EEGNet-8,2",1,31,4,0,left hand,0,left hand,0.5974363684654236
+2,"EEGNet-8,2",1,32,4,1,right hand,1,right hand,0.5695345401763916
+2,"EEGNet-8,2",1,33,4,0,left hand,0,left hand,0.5121398568153381
+2,"EEGNet-8,2",1,34,4,1,right hand,0,left hand,0.6311688423156738
+2,"EEGNet-8,2",1,35,4,1,right hand,0,left hand,0.5032732486724854
+2,"EEGNet-8,2",1,36,4,0,left hand,0,left hand,0.4725571572780609
+2,"EEGNet-8,2",1,37,4,1,right hand,0,left hand,0.3781656324863434
+2,"EEGNet-8,2",1,38,4,2,feet,2,feet,0.5138757824897766
+2,"EEGNet-8,2",1,39,4,1,right hand,1,right hand,0.308423787355423
+2,"EEGNet-8,2",1,40,4,2,feet,0,left hand,0.4028698205947876
+2,"EEGNet-8,2",1,41,4,2,feet,0,left hand,0.6288172602653503
+2,"EEGNet-8,2",1,42,4,3,tongue,0,left hand,0.47743117809295654
+2,"EEGNet-8,2",1,43,4,2,feet,2,feet,0.7866658568382263
+2,"EEGNet-8,2",1,44,4,2,feet,1,right hand,0.45768630504608154
+2,"EEGNet-8,2",1,45,4,3,tongue,0,left hand,0.503626823425293
+2,"EEGNet-8,2",1,46,4,3,tongue,1,right hand,0.5269144177436829
+2,"EEGNet-8,2",1,47,4,3,tongue,1,right hand,0.45594918727874756
+2,"EEGNet-8,2",1,48,4,3,tongue,1,right hand,0.4831804633140564
+2,"EEGNet-8,2",1,49,5,3,tongue,3,tongue,0.48658180236816406
+2,"EEGNet-8,2",1,50,5,2,feet,2,feet,0.3774987757205963
+2,"EEGNet-8,2",1,51,5,1,right hand,1,right hand,0.43563660979270935
+2,"EEGNet-8,2",1,52,5,0,left hand,1,right hand,0.4229402244091034
+2,"EEGNet-8,2",1,53,5,0,left hand,2,feet,0.4710512161254883
+2,"EEGNet-8,2",1,54,5,1,right hand,1,right hand,0.3322831988334656
+2,"EEGNet-8,2",1,55,5,2,feet,2,feet,0.7615227103233337
+2,"EEGNet-8,2",1,56,5,3,tongue,1,right hand,0.3864721655845642
+2,"EEGNet-8,2",1,57,5,1,right hand,2,feet,0.7171416282653809
+2,"EEGNet-8,2",1,58,5,2,feet,2,feet,0.7760552763938904
+2,"EEGNet-8,2",1,59,5,0,left hand,1,right hand,0.44532185792922974
+2,"EEGNet-8,2",1,60,5,0,left hand,1,right hand,0.32658106088638306
+2,"EEGNet-8,2",1,61,5,0,left hand,3,tongue,0.46136394143104553
+2,"EEGNet-8,2",1,62,5,3,tongue,1,right hand,0.3468470573425293
+2,"EEGNet-8,2",1,63,5,1,right hand,3,tongue,0.3054453730583191
+2,"EEGNet-8,2",1,64,5,1,right hand,3,tongue,0.31488141417503357
+2,"EEGNet-8,2",1,65,5,0,left hand,3,tongue,0.486431747674942
+2,"EEGNet-8,2",1,66,5,0,left hand,1,right hand,0.27352654933929443
+2,"EEGNet-8,2",1,67,5,2,feet,2,feet,0.7675868272781372
+2,"EEGNet-8,2",1,68,5,0,left hand,3,tongue,0.34168797731399536
+2,"EEGNet-8,2",1,69,5,1,right hand,2,feet,0.35385188460350037
+2,"EEGNet-8,2",1,70,5,3,tongue,3,tongue,0.5277783870697021
+2,"EEGNet-8,2",1,71,5,3,tongue,3,tongue,0.5229198336601257
+2,"EEGNet-8,2",1,72,5,2,feet,2,feet,0.5998502969741821
+2,"EEGNet-8,2",2,73,5,0,left hand,3,tongue,0.45636263489723206
+2,"EEGNet-8,2",2,74,5,3,tongue,2,feet,0.49245917797088623
+2,"EEGNet-8,2",2,75,5,3,tongue,3,tongue,0.45841681957244873
+2,"EEGNet-8,2",2,76,5,1,right hand,1,right hand,0.7021456956863403
+2,"EEGNet-8,2",2,77,5,3,tongue,2,feet,0.7002875804901123
+2,"EEGNet-8,2",2,78,5,3,tongue,3,tongue,0.6665546894073486
+2,"EEGNet-8,2",2,79,5,1,right hand,0,left hand,0.6340555548667908
+2,"EEGNet-8,2",2,80,5,0,left hand,2,feet,0.7892051935195923
+2,"EEGNet-8,2",2,81,5,1,right hand,1,right hand,0.5773488283157349
+2,"EEGNet-8,2",2,82,5,2,feet,3,tongue,0.5730705857276917
+2,"EEGNet-8,2",2,83,5,2,feet,2,feet,0.5468457341194153
+2,"EEGNet-8,2",2,84,5,2,feet,2,feet,0.7594978213310242
+2,"EEGNet-8,2",2,85,5,3,tongue,3,tongue,0.6108532547950745
+2,"EEGNet-8,2",2,86,5,2,feet,2,feet,0.4185647666454315
+2,"EEGNet-8,2",2,87,5,0,left hand,1,right hand,0.3683570921421051
+2,"EEGNet-8,2",2,88,5,3,tongue,3,tongue,0.6206543445587158
+2,"EEGNet-8,2",2,89,5,1,right hand,1,right hand,0.33818596601486206
+2,"EEGNet-8,2",2,90,5,2,feet,2,feet,0.8040105700492859
+2,"EEGNet-8,2",2,91,5,1,right hand,3,tongue,0.43835070729255676
+2,"EEGNet-8,2",2,92,5,2,feet,0,left hand,0.39962857961654663
+2,"EEGNet-8,2",2,93,5,3,tongue,3,tongue,0.4860348701477051
+2,"EEGNet-8,2",2,94,5,1,right hand,2,feet,0.6155509352684021
+2,"EEGNet-8,2",2,95,5,2,feet,2,feet,0.5595036149024963
+2,"EEGNet-8,2",2,96,5,0,left hand,0,left hand,0.6527093648910522
+2,"EEGNet-8,2",2,97,6,0,left hand,2,feet,0.38375335931777954
+2,"EEGNet-8,2",2,98,6,0,left hand,3,tongue,0.5492391586303711
+2,"EEGNet-8,2",2,99,6,3,tongue,3,tongue,0.5909646153450012
+2,"EEGNet-8,2",2,100,6,1,right hand,1,right hand,0.4625951647758484
+2,"EEGNet-8,2",2,101,6,0,left hand,2,feet,0.3409191966056824
+2,"EEGNet-8,2",2,102,6,2,feet,2,feet,0.4469431936740875
+2,"EEGNet-8,2",2,103,6,0,left hand,0,left hand,0.4672369658946991
+2,"EEGNet-8,2",2,104,6,2,feet,2,feet,0.6538955569267273
+2,"EEGNet-8,2",2,105,6,1,right hand,2,feet,0.31140509247779846
+2,"EEGNet-8,2",2,106,6,3,tongue,3,tongue,0.4415282607078552
+2,"EEGNet-8,2",2,107,6,0,left hand,0,left hand,0.40611857175827026
+2,"EEGNet-8,2",2,108,6,2,feet,1,right hand,0.41562116146087646
+2,"EEGNet-8,2",2,109,6,2,feet,3,tongue,0.3288452625274658
+2,"EEGNet-8,2",2,110,6,0,left hand,1,right hand,0.47748124599456787
+2,"EEGNet-8,2",2,111,6,2,feet,2,feet,0.9452723860740662
+2,"EEGNet-8,2",2,112,6,1,right hand,1,right hand,0.40972310304641724
+2,"EEGNet-8,2",2,113,6,3,tongue,3,tongue,0.6392593383789062
+2,"EEGNet-8,2",2,114,6,3,tongue,0,left hand,0.37483862042427063
+2,"EEGNet-8,2",2,115,6,3,tongue,0,left hand,0.37127822637557983
+2,"EEGNet-8,2",2,116,6,2,feet,2,feet,0.5061729550361633
+2,"EEGNet-8,2",2,117,6,0,left hand,3,tongue,0.37443503737449646
+2,"EEGNet-8,2",2,118,6,3,tongue,3,tongue,0.32498398423194885
+2,"EEGNet-8,2",2,119,6,1,right hand,0,left hand,0.4961790144443512
+2,"EEGNet-8,2",2,120,6,3,tongue,3,tongue,0.47916364669799805
+2,"EEGNet-8,2",2,121,6,1,right hand,2,feet,0.4299233555793762
+2,"EEGNet-8,2",2,122,6,0,left hand,3,tongue,0.2967173457145691
+2,"EEGNet-8,2",2,123,6,2,feet,0,left hand,0.40392088890075684
+2,"EEGNet-8,2",2,124,6,1,right hand,1,right hand,0.6999942660331726
+2,"EEGNet-8,2",2,125,6,0,left hand,1,right hand,0.471636027097702
+2,"EEGNet-8,2",2,126,6,2,feet,2,feet,0.6161443591117859
+2,"EEGNet-8,2",2,127,6,2,feet,2,feet,0.5700889825820923
+2,"EEGNet-8,2",2,128,6,0,left hand,1,right hand,0.5373398661613464
+2,"EEGNet-8,2",2,129,6,2,feet,2,feet,0.6424014568328857
+2,"EEGNet-8,2",2,130,6,3,tongue,3,tongue,0.37846606969833374
+2,"EEGNet-8,2",2,131,6,3,tongue,2,feet,0.5588476061820984
+2,"EEGNet-8,2",2,132,6,1,right hand,0,left hand,0.5389178395271301
+2,"EEGNet-8,2",2,133,6,0,left hand,1,right hand,0.5306850671768188
+2,"EEGNet-8,2",2,134,6,1,right hand,3,tongue,0.7309558391571045
+2,"EEGNet-8,2",2,135,6,3,tongue,0,left hand,0.38525766134262085
+2,"EEGNet-8,2",2,136,6,1,right hand,0,left hand,0.6291478276252747
+2,"EEGNet-8,2",2,137,6,3,tongue,3,tongue,0.435467004776001
+2,"EEGNet-8,2",2,138,6,2,feet,2,feet,0.49164602160453796
+2,"EEGNet-8,2",2,139,6,1,right hand,3,tongue,0.5498971939086914
+2,"EEGNet-8,2",2,140,6,1,right hand,1,right hand,0.4987422823905945
+2,"EEGNet-8,2",2,141,6,1,right hand,1,right hand,0.5256126523017883
+2,"EEGNet-8,2",2,142,6,2,feet,2,feet,0.9971901774406433
+2,"EEGNet-8,2",2,143,6,3,tongue,3,tongue,0.5942350625991821
+2,"EEGNet-8,2",2,144,6,0,left hand,1,right hand,0.4804181456565857
+2,"EEGNet-8,2",3,145,7,1,right hand,3,tongue,0.612698495388031
+2,"EEGNet-8,2",3,146,7,3,tongue,0,left hand,0.5068744421005249
+2,"EEGNet-8,2",3,147,7,0,left hand,3,tongue,0.42678871750831604
+2,"EEGNet-8,2",3,148,7,2,feet,0,left hand,0.31812554597854614
+2,"EEGNet-8,2",3,149,7,2,feet,1,right hand,0.4124608039855957
+2,"EEGNet-8,2",3,150,7,3,tongue,1,right hand,0.5727256536483765
+2,"EEGNet-8,2",3,151,7,0,left hand,3,tongue,0.4430924355983734
+2,"EEGNet-8,2",3,152,7,0,left hand,0,left hand,0.360909104347229
+2,"EEGNet-8,2",3,153,7,2,feet,2,feet,0.5158771872520447
+2,"EEGNet-8,2",3,154,7,1,right hand,2,feet,0.5942426919937134
+2,"EEGNet-8,2",3,155,7,3,tongue,3,tongue,0.4416353404521942
+2,"EEGNet-8,2",3,156,7,3,tongue,0,left hand,0.39286771416664124
+2,"EEGNet-8,2",3,157,7,3,tongue,3,tongue,0.46632176637649536
+2,"EEGNet-8,2",3,158,7,1,right hand,2,feet,0.4824182987213135
+2,"EEGNet-8,2",3,159,7,0,left hand,0,left hand,0.4593465030193329
+2,"EEGNet-8,2",3,160,7,2,feet,1,right hand,0.6052106618881226
+2,"EEGNet-8,2",3,161,7,1,right hand,0,left hand,0.3990388810634613
+2,"EEGNet-8,2",3,162,7,3,tongue,3,tongue,0.40417078137397766
+2,"EEGNet-8,2",3,163,7,0,left hand,3,tongue,0.6951714754104614
+2,"EEGNet-8,2",3,164,7,3,tongue,3,tongue,0.6092557311058044
+2,"EEGNet-8,2",3,165,7,2,feet,2,feet,0.7226763963699341
+2,"EEGNet-8,2",3,166,7,1,right hand,2,feet,0.3890576660633087
+2,"EEGNet-8,2",3,167,7,3,tongue,3,tongue,0.3045107424259186
+2,"EEGNet-8,2",3,168,7,3,tongue,1,right hand,0.4659547805786133
+2,"EEGNet-8,2",3,169,7,0,left hand,2,feet,0.3262931704521179
+2,"EEGNet-8,2",3,170,7,1,right hand,2,feet,0.7668499946594238
+2,"EEGNet-8,2",3,171,7,1,right hand,2,feet,0.38043490052223206
+2,"EEGNet-8,2",3,172,7,2,feet,2,feet,0.526262640953064
+2,"EEGNet-8,2",3,173,7,3,tongue,3,tongue,0.7165965437889099
+2,"EEGNet-8,2",3,174,7,1,right hand,2,feet,0.775203287601471
+2,"EEGNet-8,2",3,175,7,0,left hand,2,feet,0.41062241792678833
+2,"EEGNet-8,2",3,176,7,0,left hand,3,tongue,0.6149144172668457
+2,"EEGNet-8,2",3,177,7,3,tongue,2,feet,0.5431159138679504
+2,"EEGNet-8,2",3,178,7,1,right hand,3,tongue,0.5750276446342468
+2,"EEGNet-8,2",3,179,7,0,left hand,1,right hand,0.4367179274559021
+2,"EEGNet-8,2",3,180,7,2,feet,2,feet,0.9553660750389099
+2,"EEGNet-8,2",3,181,7,1,right hand,1,right hand,0.605009138584137
+2,"EEGNet-8,2",3,182,7,1,right hand,1,right hand,0.4413316547870636
+2,"EEGNet-8,2",3,183,7,2,feet,2,feet,0.9890614748001099
+2,"EEGNet-8,2",3,184,7,0,left hand,2,feet,0.3769414722919464
+2,"EEGNet-8,2",3,185,7,3,tongue,3,tongue,0.7668059468269348
+2,"EEGNet-8,2",3,186,7,2,feet,2,feet,0.9436885714530945
+2,"EEGNet-8,2",3,187,7,2,feet,3,tongue,0.303630530834198
+2,"EEGNet-8,2",3,188,7,2,feet,2,feet,0.7680695056915283
+2,"EEGNet-8,2",3,189,7,2,feet,2,feet,0.6083044409751892
+2,"EEGNet-8,2",3,190,7,0,left hand,3,tongue,0.4275375306606293
+2,"EEGNet-8,2",3,191,7,1,right hand,1,right hand,0.5625613927841187
+2,"EEGNet-8,2",3,192,7,0,left hand,2,feet,0.48705920577049255
+2,"EEGNet-8,2",3,193,8,1,right hand,2,feet,0.35792574286460876
+2,"EEGNet-8,2",3,194,8,0,left hand,3,tongue,0.5267307758331299
+2,"EEGNet-8,2",3,195,8,0,left hand,0,left hand,0.4739034175872803
+2,"EEGNet-8,2",3,196,8,2,feet,2,feet,0.9921769499778748
+2,"EEGNet-8,2",3,197,8,2,feet,2,feet,0.41963815689086914
+2,"EEGNet-8,2",3,198,8,1,right hand,1,right hand,0.3424789011478424
+2,"EEGNet-8,2",3,199,8,2,feet,2,feet,0.6561847925186157
+2,"EEGNet-8,2",3,200,8,3,tongue,3,tongue,0.7275456190109253
+2,"EEGNet-8,2",3,201,8,0,left hand,1,right hand,0.3417535722255707
+2,"EEGNet-8,2",3,202,8,3,tongue,3,tongue,0.33402809500694275
+2,"EEGNet-8,2",3,203,8,0,left hand,3,tongue,0.405001699924469
+2,"EEGNet-8,2",3,204,8,0,left hand,3,tongue,0.5090523958206177
+2,"EEGNet-8,2",3,205,8,1,right hand,3,tongue,0.5057193040847778
+2,"EEGNet-8,2",3,206,8,3,tongue,3,tongue,0.5196858644485474
+2,"EEGNet-8,2",3,207,8,2,feet,2,feet,0.4142962694168091
+2,"EEGNet-8,2",3,208,8,1,right hand,1,right hand,0.4457983374595642
+2,"EEGNet-8,2",3,209,8,3,tongue,3,tongue,0.4399471580982208
+2,"EEGNet-8,2",3,210,8,2,feet,3,tongue,0.3724521994590759
+2,"EEGNet-8,2",3,211,8,3,tongue,1,right hand,0.3827733099460602
+2,"EEGNet-8,2",3,212,8,2,feet,2,feet,0.9306854009628296
+2,"EEGNet-8,2",3,213,8,3,tongue,1,right hand,0.49310779571533203
+2,"EEGNet-8,2",3,214,8,1,right hand,0,left hand,0.41014230251312256
+2,"EEGNet-8,2",3,215,8,1,right hand,2,feet,0.3298489451408386
+2,"EEGNet-8,2",3,216,8,3,tongue,2,feet,0.9393707513809204
+2,"EEGNet-8,2",4,217,8,0,left hand,3,tongue,0.43028926849365234
+2,"EEGNet-8,2",4,218,8,1,right hand,1,right hand,0.7001999020576477
+2,"EEGNet-8,2",4,219,8,1,right hand,1,right hand,0.4197274446487427
+2,"EEGNet-8,2",4,220,8,1,right hand,1,right hand,0.37076032161712646
+2,"EEGNet-8,2",4,221,8,2,feet,2,feet,0.9650304317474365
+2,"EEGNet-8,2",4,222,8,3,tongue,1,right hand,0.4172995388507843
+2,"EEGNet-8,2",4,223,8,0,left hand,1,right hand,0.3792361617088318
+2,"EEGNet-8,2",4,224,8,3,tongue,3,tongue,0.5424566864967346
+2,"EEGNet-8,2",4,225,8,0,left hand,3,tongue,0.3916105329990387
+2,"EEGNet-8,2",4,226,8,2,feet,3,tongue,0.5317161083221436
+2,"EEGNet-8,2",4,227,8,0,left hand,0,left hand,0.7027624845504761
+2,"EEGNet-8,2",4,228,8,3,tongue,0,left hand,0.4077441394329071
+2,"EEGNet-8,2",4,229,8,0,left hand,2,feet,0.457531213760376
+2,"EEGNet-8,2",4,230,8,2,feet,2,feet,0.8912689089775085
+2,"EEGNet-8,2",4,231,8,0,left hand,0,left hand,0.7195847034454346
+2,"EEGNet-8,2",4,232,8,1,right hand,0,left hand,0.5654906034469604
+2,"EEGNet-8,2",4,233,8,2,feet,3,tongue,0.4839285910129547
+2,"EEGNet-8,2",4,234,8,2,feet,2,feet,0.3941754996776581
+2,"EEGNet-8,2",4,235,8,3,tongue,1,right hand,0.5796099305152893
+2,"EEGNet-8,2",4,236,8,0,left hand,0,left hand,0.5343728065490723
+2,"EEGNet-8,2",4,237,8,1,right hand,0,left hand,0.4561079442501068
+2,"EEGNet-8,2",4,238,8,3,tongue,0,left hand,0.6718657612800598
+2,"EEGNet-8,2",4,239,8,1,right hand,1,right hand,0.5633870363235474
+2,"EEGNet-8,2",4,240,8,2,feet,2,feet,0.4256484806537628
+2,"EEGNet-8,2",4,241,9,2,feet,2,feet,0.4831584095954895
+2,"EEGNet-8,2",4,242,9,0,left hand,3,tongue,0.5534990429878235
+2,"EEGNet-8,2",4,243,9,3,tongue,0,left hand,0.4739857316017151
+2,"EEGNet-8,2",4,244,9,1,right hand,1,right hand,0.38463932275772095
+2,"EEGNet-8,2",4,245,9,3,tongue,0,left hand,0.5947989821434021
+2,"EEGNet-8,2",4,246,9,0,left hand,0,left hand,0.4708773195743561
+2,"EEGNet-8,2",4,247,9,0,left hand,3,tongue,0.4641653597354889
+2,"EEGNet-8,2",4,248,9,2,feet,3,tongue,0.5576526522636414
+2,"EEGNet-8,2",4,249,9,2,feet,3,tongue,0.35177573561668396
+2,"EEGNet-8,2",4,250,9,1,right hand,0,left hand,0.468402236700058
+2,"EEGNet-8,2",4,251,9,3,tongue,3,tongue,0.3704373836517334
+2,"EEGNet-8,2",4,252,9,1,right hand,0,left hand,0.5394994020462036
+2,"EEGNet-8,2",4,253,9,1,right hand,3,tongue,0.6302966475486755
+2,"EEGNet-8,2",4,254,9,0,left hand,1,right hand,0.3003145456314087
+2,"EEGNet-8,2",4,255,9,1,right hand,3,tongue,0.40851879119873047
+2,"EEGNet-8,2",4,256,9,3,tongue,3,tongue,0.4284859299659729
+2,"EEGNet-8,2",4,257,9,3,tongue,3,tongue,0.9033122062683105
+2,"EEGNet-8,2",4,258,9,1,right hand,0,left hand,0.45846322178840637
+2,"EEGNet-8,2",4,259,9,1,right hand,1,right hand,0.450734943151474
+2,"EEGNet-8,2",4,260,9,1,right hand,0,left hand,0.3336024582386017
+2,"EEGNet-8,2",4,261,9,1,right hand,1,right hand,0.7278820872306824
+2,"EEGNet-8,2",4,262,9,3,tongue,3,tongue,0.5534137487411499
+2,"EEGNet-8,2",4,263,9,3,tongue,0,left hand,0.8037020564079285
+2,"EEGNet-8,2",4,264,9,2,feet,2,feet,0.47684475779533386
+2,"EEGNet-8,2",4,265,9,3,tongue,0,left hand,0.5413938164710999
+2,"EEGNet-8,2",4,266,9,0,left hand,3,tongue,0.4367104172706604
+2,"EEGNet-8,2",4,267,9,1,right hand,1,right hand,0.4863566756248474
+2,"EEGNet-8,2",4,268,9,2,feet,1,right hand,0.5106223821640015
+2,"EEGNet-8,2",4,269,9,1,right hand,3,tongue,0.45906588435173035
+2,"EEGNet-8,2",4,270,9,0,left hand,1,right hand,0.3859331011772156
+2,"EEGNet-8,2",4,271,9,3,tongue,0,left hand,0.40674957633018494
+2,"EEGNet-8,2",4,272,9,0,left hand,1,right hand,0.3859442174434662
+2,"EEGNet-8,2",4,273,9,3,tongue,0,left hand,0.4695851504802704
+2,"EEGNet-8,2",4,274,9,0,left hand,1,right hand,0.4490661025047302
+2,"EEGNet-8,2",4,275,9,0,left hand,1,right hand,0.39423173666000366
+2,"EEGNet-8,2",4,276,9,0,left hand,2,feet,0.7905213832855225
+2,"EEGNet-8,2",4,277,9,0,left hand,1,right hand,0.4590558111667633
+2,"EEGNet-8,2",4,278,9,2,feet,2,feet,0.9702398180961609
+2,"EEGNet-8,2",4,279,9,2,feet,2,feet,0.7614740133285522
+2,"EEGNet-8,2",4,280,9,3,tongue,0,left hand,0.6765999794006348
+2,"EEGNet-8,2",4,281,9,1,right hand,0,left hand,0.41798052191734314
+2,"EEGNet-8,2",4,282,9,2,feet,3,tongue,0.36136192083358765
+2,"EEGNet-8,2",4,283,9,2,feet,3,tongue,0.5275221467018127
+2,"EEGNet-8,2",4,284,9,2,feet,2,feet,0.7657757997512817
+2,"EEGNet-8,2",4,285,9,3,tongue,1,right hand,0.3940863609313965
+2,"EEGNet-8,2",4,286,9,2,feet,2,feet,0.531410813331604
+2,"EEGNet-8,2",4,287,9,0,left hand,0,left hand,0.660376250743866
+2,"EEGNet-8,2",4,288,9,2,feet,3,tongue,0.4740619659423828
+3,"EEGNet-4,2",1,1,4,0,left hand,0,left hand,0.6303473114967346
+3,"EEGNet-4,2",1,2,4,1,right hand,0,left hand,0.43443113565444946
+3,"EEGNet-4,2",1,3,4,1,right hand,1,right hand,0.6286637783050537
+3,"EEGNet-4,2",1,4,4,0,left hand,0,left hand,0.6566221117973328
+3,"EEGNet-4,2",1,5,4,1,right hand,1,right hand,0.6281230449676514
+3,"EEGNet-4,2",1,6,4,0,left hand,0,left hand,0.8580568432807922
+3,"EEGNet-4,2",1,7,4,1,right hand,1,right hand,0.5782375931739807
+3,"EEGNet-4,2",1,8,4,2,feet,2,feet,0.8378394842147827
+3,"EEGNet-4,2",1,9,4,1,right hand,1,right hand,0.538975179195404
+3,"EEGNet-4,2",1,10,4,3,tongue,3,tongue,0.998977780342102
+3,"EEGNet-4,2",1,11,4,0,left hand,0,left hand,0.815687358379364
+3,"EEGNet-4,2",1,12,4,2,feet,1,right hand,0.7405518293380737
+3,"EEGNet-4,2",1,13,4,1,right hand,1,right hand,0.7461665272712708
+3,"EEGNet-4,2",1,14,4,0,left hand,0,left hand,0.8708829879760742
+3,"EEGNet-4,2",1,15,4,3,tongue,3,tongue,0.9583865404129028
+3,"EEGNet-4,2",1,16,4,3,tongue,1,right hand,0.5876058340072632
+3,"EEGNet-4,2",1,17,4,3,tongue,2,feet,0.5669068694114685
+3,"EEGNet-4,2",1,18,4,3,tongue,2,feet,0.7366390824317932
+3,"EEGNet-4,2",1,19,4,3,tongue,3,tongue,0.7841129302978516
+3,"EEGNet-4,2",1,20,4,0,left hand,0,left hand,0.5750538110733032
+3,"EEGNet-4,2",1,21,4,2,feet,1,right hand,0.37535256147384644
+3,"EEGNet-4,2",1,22,4,1,right hand,0,left hand,0.5423256754875183
+3,"EEGNet-4,2",1,23,4,0,left hand,0,left hand,0.8040620684623718
+3,"EEGNet-4,2",1,24,4,0,left hand,0,left hand,0.7916770577430725
+3,"EEGNet-4,2",1,25,4,2,feet,1,right hand,0.3850518763065338
+3,"EEGNet-4,2",1,26,4,3,tongue,3,tongue,0.7426837086677551
+3,"EEGNet-4,2",1,27,4,0,left hand,0,left hand,0.8570623397827148
+3,"EEGNet-4,2",1,28,4,2,feet,2,feet,0.7840173840522766
+3,"EEGNet-4,2",1,29,4,2,feet,2,feet,0.8117093443870544
+3,"EEGNet-4,2",1,30,4,2,feet,2,feet,0.4692285358905792
+3,"EEGNet-4,2",1,31,4,0,left hand,0,left hand,0.7268427014350891
+3,"EEGNet-4,2",1,32,4,1,right hand,1,right hand,0.8096724152565002
+3,"EEGNet-4,2",1,33,4,0,left hand,0,left hand,0.6653922200202942
+3,"EEGNet-4,2",1,34,4,1,right hand,1,right hand,0.8938040137290955
+3,"EEGNet-4,2",1,35,4,1,right hand,1,right hand,0.5627651214599609
+3,"EEGNet-4,2",1,36,4,0,left hand,0,left hand,0.5365006327629089
+3,"EEGNet-4,2",1,37,4,1,right hand,1,right hand,0.940917432308197
+3,"EEGNet-4,2",1,38,4,2,feet,3,tongue,0.6934735178947449
+3,"EEGNet-4,2",1,39,4,1,right hand,1,right hand,0.6157010197639465
+3,"EEGNet-4,2",1,40,4,2,feet,2,feet,0.6471024751663208
+3,"EEGNet-4,2",1,41,4,2,feet,1,right hand,0.5166395902633667
+3,"EEGNet-4,2",1,42,4,3,tongue,3,tongue,0.9708768725395203
+3,"EEGNet-4,2",1,43,4,2,feet,2,feet,0.7656213045120239
+3,"EEGNet-4,2",1,44,4,2,feet,2,feet,0.7948926687240601
+3,"EEGNet-4,2",1,45,4,3,tongue,3,tongue,0.898972749710083
+3,"EEGNet-4,2",1,46,4,3,tongue,3,tongue,0.9062230587005615
+3,"EEGNet-4,2",1,47,4,3,tongue,3,tongue,0.6207614541053772
+3,"EEGNet-4,2",1,48,4,3,tongue,3,tongue,0.5055221915245056
+3,"EEGNet-4,2",1,49,5,3,tongue,3,tongue,0.7073568105697632
+3,"EEGNet-4,2",1,50,5,2,feet,0,left hand,0.5078320503234863
+3,"EEGNet-4,2",1,51,5,1,right hand,1,right hand,0.4951958656311035
+3,"EEGNet-4,2",1,52,5,0,left hand,0,left hand,0.7362751364707947
+3,"EEGNet-4,2",1,53,5,0,left hand,0,left hand,0.7911877632141113
+3,"EEGNet-4,2",1,54,5,1,right hand,1,right hand,0.9292086958885193
+3,"EEGNet-4,2",1,55,5,2,feet,2,feet,0.6154595017433167
+3,"EEGNet-4,2",1,56,5,3,tongue,3,tongue,0.9677861928939819
+3,"EEGNet-4,2",1,57,5,1,right hand,1,right hand,0.7868360877037048
+3,"EEGNet-4,2",1,58,5,2,feet,2,feet,0.58050137758255
+3,"EEGNet-4,2",1,59,5,0,left hand,0,left hand,0.6115288734436035
+3,"EEGNet-4,2",1,60,5,0,left hand,0,left hand,0.7449302077293396
+3,"EEGNet-4,2",1,61,5,0,left hand,2,feet,0.619557797908783
+3,"EEGNet-4,2",1,62,5,3,tongue,3,tongue,0.9370301961898804
+3,"EEGNet-4,2",1,63,5,1,right hand,1,right hand,0.5411754250526428
+3,"EEGNet-4,2",1,64,5,1,right hand,0,left hand,0.5085554122924805
+3,"EEGNet-4,2",1,65,5,0,left hand,0,left hand,0.8293445706367493
+3,"EEGNet-4,2",1,66,5,0,left hand,0,left hand,0.49963095784187317
+3,"EEGNet-4,2",1,67,5,2,feet,2,feet,0.4527982771396637
+3,"EEGNet-4,2",1,68,5,0,left hand,0,left hand,0.7764447331428528
+3,"EEGNet-4,2",1,69,5,1,right hand,1,right hand,0.8419503569602966
+3,"EEGNet-4,2",1,70,5,3,tongue,3,tongue,0.9945383667945862
+3,"EEGNet-4,2",1,71,5,3,tongue,3,tongue,0.9366484880447388
+3,"EEGNet-4,2",1,72,5,2,feet,0,left hand,0.4730631709098816
+3,"EEGNet-4,2",2,73,5,0,left hand,0,left hand,0.6039178967475891
+3,"EEGNet-4,2",2,74,5,3,tongue,3,tongue,0.6235175728797913
+3,"EEGNet-4,2",2,75,5,3,tongue,3,tongue,0.7075355648994446
+3,"EEGNet-4,2",2,76,5,1,right hand,1,right hand,0.4839284420013428
+3,"EEGNet-4,2",2,77,5,3,tongue,3,tongue,0.967438280582428
+3,"EEGNet-4,2",2,78,5,3,tongue,3,tongue,0.5568391680717468
+3,"EEGNet-4,2",2,79,5,1,right hand,1,right hand,0.8022939562797546
+3,"EEGNet-4,2",2,80,5,0,left hand,0,left hand,0.8377615809440613
+3,"EEGNet-4,2",2,81,5,1,right hand,1,right hand,0.70468670129776
+3,"EEGNet-4,2",2,82,5,2,feet,2,feet,0.5385727882385254
+3,"EEGNet-4,2",2,83,5,2,feet,3,tongue,0.8233624696731567
+3,"EEGNet-4,2",2,84,5,2,feet,3,tongue,0.5060944557189941
+3,"EEGNet-4,2",2,85,5,3,tongue,3,tongue,0.8100646138191223
+3,"EEGNet-4,2",2,86,5,2,feet,2,feet,0.6364374160766602
+3,"EEGNet-4,2",2,87,5,0,left hand,0,left hand,0.5381227135658264
+3,"EEGNet-4,2",2,88,5,3,tongue,3,tongue,0.9749594926834106
+3,"EEGNet-4,2",2,89,5,1,right hand,1,right hand,0.7851486802101135
+3,"EEGNet-4,2",2,90,5,2,feet,0,left hand,0.6589751243591309
+3,"EEGNet-4,2",2,91,5,1,right hand,1,right hand,0.8329958319664001
+3,"EEGNet-4,2",2,92,5,2,feet,3,tongue,0.8319060802459717
+3,"EEGNet-4,2",2,93,5,3,tongue,3,tongue,0.9112789630889893
+3,"EEGNet-4,2",2,94,5,1,right hand,1,right hand,0.8416875004768372
+3,"EEGNet-4,2",2,95,5,2,feet,2,feet,0.5882425308227539
+3,"EEGNet-4,2",2,96,5,0,left hand,0,left hand,0.8649165034294128
+3,"EEGNet-4,2",2,97,6,0,left hand,0,left hand,0.49982118606567383
+3,"EEGNet-4,2",2,98,6,0,left hand,0,left hand,0.5995160937309265
+3,"EEGNet-4,2",2,99,6,3,tongue,1,right hand,0.5037282109260559
+3,"EEGNet-4,2",2,100,6,1,right hand,1,right hand,0.7984279990196228
+3,"EEGNet-4,2",2,101,6,0,left hand,0,left hand,0.7477086782455444
+3,"EEGNet-4,2",2,102,6,2,feet,0,left hand,0.5411353707313538
+3,"EEGNet-4,2",2,103,6,0,left hand,0,left hand,0.6040939688682556
+3,"EEGNet-4,2",2,104,6,2,feet,2,feet,0.7539028525352478
+3,"EEGNet-4,2",2,105,6,1,right hand,1,right hand,0.6450248956680298
+3,"EEGNet-4,2",2,106,6,3,tongue,3,tongue,0.7707657217979431
+3,"EEGNet-4,2",2,107,6,0,left hand,0,left hand,0.7733365893363953
+3,"EEGNet-4,2",2,108,6,2,feet,2,feet,0.35837265849113464
+3,"EEGNet-4,2",2,109,6,2,feet,0,left hand,0.28909334540367126
+3,"EEGNet-4,2",2,110,6,0,left hand,0,left hand,0.6954314112663269
+3,"EEGNet-4,2",2,111,6,2,feet,3,tongue,0.53972989320755
+3,"EEGNet-4,2",2,112,6,1,right hand,1,right hand,0.5334494113922119
+3,"EEGNet-4,2",2,113,6,3,tongue,3,tongue,0.8459329605102539
+3,"EEGNet-4,2",2,114,6,3,tongue,3,tongue,0.997919499874115
+3,"EEGNet-4,2",2,115,6,3,tongue,3,tongue,0.6750069260597229
+3,"EEGNet-4,2",2,116,6,2,feet,2,feet,0.5457700490951538
+3,"EEGNet-4,2",2,117,6,0,left hand,0,left hand,0.7195976376533508
+3,"EEGNet-4,2",2,118,6,3,tongue,3,tongue,0.8027604222297668
+3,"EEGNet-4,2",2,119,6,1,right hand,1,right hand,0.5889915823936462
+3,"EEGNet-4,2",2,120,6,3,tongue,3,tongue,0.8146576285362244
+3,"EEGNet-4,2",2,121,6,1,right hand,1,right hand,0.7465079426765442
+3,"EEGNet-4,2",2,122,6,0,left hand,0,left hand,0.5662569403648376
+3,"EEGNet-4,2",2,123,6,2,feet,2,feet,0.8012043833732605
+3,"EEGNet-4,2",2,124,6,1,right hand,2,feet,0.3876554071903229
+3,"EEGNet-4,2",2,125,6,0,left hand,0,left hand,0.7825748324394226
+3,"EEGNet-4,2",2,126,6,2,feet,2,feet,0.5414304733276367
+3,"EEGNet-4,2",2,127,6,2,feet,2,feet,0.8781052827835083
+3,"EEGNet-4,2",2,128,6,0,left hand,2,feet,0.6462303400039673
+3,"EEGNet-4,2",2,129,6,2,feet,2,feet,0.5926783680915833
+3,"EEGNet-4,2",2,130,6,3,tongue,3,tongue,0.5130107998847961
+3,"EEGNet-4,2",2,131,6,3,tongue,2,feet,0.5503718256950378
+3,"EEGNet-4,2",2,132,6,1,right hand,1,right hand,0.3821507394313812
+3,"EEGNet-4,2",2,133,6,0,left hand,0,left hand,0.8863201141357422
+3,"EEGNet-4,2",2,134,6,1,right hand,1,right hand,0.4793299734592438
+3,"EEGNet-4,2",2,135,6,3,tongue,3,tongue,0.8487991094589233
+3,"EEGNet-4,2",2,136,6,1,right hand,3,tongue,0.36165907979011536
+3,"EEGNet-4,2",2,137,6,3,tongue,3,tongue,0.7687532901763916
+3,"EEGNet-4,2",2,138,6,2,feet,2,feet,0.4324764311313629
+3,"EEGNet-4,2",2,139,6,1,right hand,1,right hand,0.7502709031105042
+3,"EEGNet-4,2",2,140,6,1,right hand,2,feet,0.5424360036849976
+3,"EEGNet-4,2",2,141,6,1,right hand,1,right hand,0.7467586398124695
+3,"EEGNet-4,2",2,142,6,2,feet,0,left hand,0.35072842240333557
+3,"EEGNet-4,2",2,143,6,3,tongue,3,tongue,0.7914080619812012
+3,"EEGNet-4,2",2,144,6,0,left hand,0,left hand,0.7108835577964783
+3,"EEGNet-4,2",3,145,7,1,right hand,1,right hand,0.4903237521648407
+3,"EEGNet-4,2",3,146,7,3,tongue,3,tongue,0.5643766522407532
+3,"EEGNet-4,2",3,147,7,0,left hand,0,left hand,0.8255172371864319
+3,"EEGNet-4,2",3,148,7,2,feet,0,left hand,0.5655190944671631
+3,"EEGNet-4,2",3,149,7,2,feet,3,tongue,0.7339844107627869
+3,"EEGNet-4,2",3,150,7,3,tongue,3,tongue,0.9937785267829895
+3,"EEGNet-4,2",3,151,7,0,left hand,0,left hand,0.7121759653091431
+3,"EEGNet-4,2",3,152,7,0,left hand,0,left hand,0.7185497879981995
+3,"EEGNet-4,2",3,153,7,2,feet,2,feet,0.5382965803146362
+3,"EEGNet-4,2",3,154,7,1,right hand,1,right hand,0.8070559501647949
+3,"EEGNet-4,2",3,155,7,3,tongue,3,tongue,0.9314566254615784
+3,"EEGNet-4,2",3,156,7,3,tongue,3,tongue,0.9663600325584412
+3,"EEGNet-4,2",3,157,7,3,tongue,3,tongue,0.7966052889823914
+3,"EEGNet-4,2",3,158,7,1,right hand,1,right hand,0.7859563231468201
+3,"EEGNet-4,2",3,159,7,0,left hand,0,left hand,0.858637273311615
+3,"EEGNet-4,2",3,160,7,2,feet,2,feet,0.4580605626106262
+3,"EEGNet-4,2",3,161,7,1,right hand,1,right hand,0.5693280100822449
+3,"EEGNet-4,2",3,162,7,3,tongue,3,tongue,0.9138897061347961
+3,"EEGNet-4,2",3,163,7,0,left hand,0,left hand,0.7741332650184631
+3,"EEGNet-4,2",3,164,7,3,tongue,2,feet,0.46633654832839966
+3,"EEGNet-4,2",3,165,7,2,feet,3,tongue,0.6560861468315125
+3,"EEGNet-4,2",3,166,7,1,right hand,1,right hand,0.5775917172431946
+3,"EEGNet-4,2",3,167,7,3,tongue,3,tongue,0.8067396283149719
+3,"EEGNet-4,2",3,168,7,3,tongue,3,tongue,0.8847249150276184
+3,"EEGNet-4,2",3,169,7,0,left hand,0,left hand,0.7989618182182312
+3,"EEGNet-4,2",3,170,7,1,right hand,1,right hand,0.8126832842826843
+3,"EEGNet-4,2",3,171,7,1,right hand,1,right hand,0.5619121789932251
+3,"EEGNet-4,2",3,172,7,2,feet,3,tongue,0.5863474011421204
+3,"EEGNet-4,2",3,173,7,3,tongue,3,tongue,0.9922971129417419
+3,"EEGNet-4,2",3,174,7,1,right hand,1,right hand,0.47662556171417236
+3,"EEGNet-4,2",3,175,7,0,left hand,0,left hand,0.736754834651947
+3,"EEGNet-4,2",3,176,7,0,left hand,0,left hand,0.6958519220352173
+3,"EEGNet-4,2",3,177,7,3,tongue,3,tongue,0.5563268065452576
+3,"EEGNet-4,2",3,178,7,1,right hand,1,right hand,0.8753502368927002
+3,"EEGNet-4,2",3,179,7,0,left hand,3,tongue,0.734874963760376
+3,"EEGNet-4,2",3,180,7,2,feet,2,feet,0.7106249928474426
+3,"EEGNet-4,2",3,181,7,1,right hand,1,right hand,0.8232215046882629
+3,"EEGNet-4,2",3,182,7,1,right hand,1,right hand,0.7238231301307678
+3,"EEGNet-4,2",3,183,7,2,feet,2,feet,0.5878059267997742
+3,"EEGNet-4,2",3,184,7,0,left hand,0,left hand,0.7410815954208374
+3,"EEGNet-4,2",3,185,7,3,tongue,3,tongue,0.9419272541999817
+3,"EEGNet-4,2",3,186,7,2,feet,3,tongue,0.6143128275871277
+3,"EEGNet-4,2",3,187,7,2,feet,3,tongue,0.5994028449058533
+3,"EEGNet-4,2",3,188,7,2,feet,1,right hand,0.5226030945777893
+3,"EEGNet-4,2",3,189,7,2,feet,3,tongue,0.8799803256988525
+3,"EEGNet-4,2",3,190,7,0,left hand,0,left hand,0.8467323780059814
+3,"EEGNet-4,2",3,191,7,1,right hand,1,right hand,0.8402500748634338
+3,"EEGNet-4,2",3,192,7,0,left hand,0,left hand,0.8784795999526978
+3,"EEGNet-4,2",3,193,8,1,right hand,1,right hand,0.6464321613311768
+3,"EEGNet-4,2",3,194,8,0,left hand,0,left hand,0.5573799014091492
+3,"EEGNet-4,2",3,195,8,0,left hand,0,left hand,0.7050096392631531
+3,"EEGNet-4,2",3,196,8,2,feet,0,left hand,0.795101523399353
+3,"EEGNet-4,2",3,197,8,2,feet,0,left hand,0.5938663482666016
+3,"EEGNet-4,2",3,198,8,1,right hand,1,right hand,0.6595528721809387
+3,"EEGNet-4,2",3,199,8,2,feet,1,right hand,0.39935195446014404
+3,"EEGNet-4,2",3,200,8,3,tongue,3,tongue,0.5387163162231445
+3,"EEGNet-4,2",3,201,8,0,left hand,0,left hand,0.5461872220039368
+3,"EEGNet-4,2",3,202,8,3,tongue,1,right hand,0.2986210584640503
+3,"EEGNet-4,2",3,203,8,0,left hand,0,left hand,0.6084445714950562
+3,"EEGNet-4,2",3,204,8,0,left hand,0,left hand,0.7827911972999573
+3,"EEGNet-4,2",3,205,8,1,right hand,1,right hand,0.8360366821289062
+3,"EEGNet-4,2",3,206,8,3,tongue,3,tongue,0.9439478516578674
+3,"EEGNet-4,2",3,207,8,2,feet,2,feet,0.6602339744567871
+3,"EEGNet-4,2",3,208,8,1,right hand,1,right hand,0.8858879804611206
+3,"EEGNet-4,2",3,209,8,3,tongue,2,feet,0.4698456823825836
+3,"EEGNet-4,2",3,210,8,2,feet,2,feet,0.5641844272613525
+3,"EEGNet-4,2",3,211,8,3,tongue,3,tongue,0.4169445037841797
+3,"EEGNet-4,2",3,212,8,2,feet,2,feet,0.5558938384056091
+3,"EEGNet-4,2",3,213,8,3,tongue,2,feet,0.5616782307624817
+3,"EEGNet-4,2",3,214,8,1,right hand,1,right hand,0.8391980528831482
+3,"EEGNet-4,2",3,215,8,1,right hand,1,right hand,0.9224183559417725
+3,"EEGNet-4,2",3,216,8,3,tongue,3,tongue,0.5146222710609436
+3,"EEGNet-4,2",4,217,8,0,left hand,2,feet,0.6400657296180725
+3,"EEGNet-4,2",4,218,8,1,right hand,3,tongue,0.6656798124313354
+3,"EEGNet-4,2",4,219,8,1,right hand,1,right hand,0.7949701547622681
+3,"EEGNet-4,2",4,220,8,1,right hand,3,tongue,0.6606358289718628
+3,"EEGNet-4,2",4,221,8,2,feet,2,feet,0.5578895211219788
+3,"EEGNet-4,2",4,222,8,3,tongue,2,feet,0.6550816893577576
+3,"EEGNet-4,2",4,223,8,0,left hand,2,feet,0.6229657530784607
+3,"EEGNet-4,2",4,224,8,3,tongue,3,tongue,0.8033517599105835
+3,"EEGNet-4,2",4,225,8,0,left hand,3,tongue,0.46366265416145325
+3,"EEGNet-4,2",4,226,8,2,feet,1,right hand,0.4212404787540436
+3,"EEGNet-4,2",4,227,8,0,left hand,0,left hand,0.6054732799530029
+3,"EEGNet-4,2",4,228,8,3,tongue,3,tongue,0.7450753450393677
+3,"EEGNet-4,2",4,229,8,0,left hand,0,left hand,0.8352853059768677
+3,"EEGNet-4,2",4,230,8,2,feet,3,tongue,0.7703788876533508
+3,"EEGNet-4,2",4,231,8,0,left hand,0,left hand,0.4684092402458191
+3,"EEGNet-4,2",4,232,8,1,right hand,3,tongue,0.5274772644042969
+3,"EEGNet-4,2",4,233,8,2,feet,3,tongue,0.5472772121429443
+3,"EEGNet-4,2",4,234,8,2,feet,2,feet,0.3458256125450134
+3,"EEGNet-4,2",4,235,8,3,tongue,3,tongue,0.49322226643562317
+3,"EEGNet-4,2",4,236,8,0,left hand,0,left hand,0.4676031470298767
+3,"EEGNet-4,2",4,237,8,1,right hand,1,right hand,0.4898167848587036
+3,"EEGNet-4,2",4,238,8,3,tongue,3,tongue,0.7124569416046143
+3,"EEGNet-4,2",4,239,8,1,right hand,3,tongue,0.6643515825271606
+3,"EEGNet-4,2",4,240,8,2,feet,2,feet,0.8281607031822205
+3,"EEGNet-4,2",4,241,9,2,feet,1,right hand,0.7565480470657349
+3,"EEGNet-4,2",4,242,9,0,left hand,2,feet,0.6362857222557068
+3,"EEGNet-4,2",4,243,9,3,tongue,3,tongue,0.6880411505699158
+3,"EEGNet-4,2",4,244,9,1,right hand,1,right hand,0.9845411777496338
+3,"EEGNet-4,2",4,245,9,3,tongue,3,tongue,0.7378866076469421
+3,"EEGNet-4,2",4,246,9,0,left hand,0,left hand,0.5433191061019897
+3,"EEGNet-4,2",4,247,9,0,left hand,0,left hand,0.7681954503059387
+3,"EEGNet-4,2",4,248,9,2,feet,2,feet,0.5768339037895203
+3,"EEGNet-4,2",4,249,9,2,feet,3,tongue,0.8216447234153748
+3,"EEGNet-4,2",4,250,9,1,right hand,1,right hand,0.9028359055519104
+3,"EEGNet-4,2",4,251,9,3,tongue,3,tongue,0.7583020329475403
+3,"EEGNet-4,2",4,252,9,1,right hand,1,right hand,0.5476630926132202
+3,"EEGNet-4,2",4,253,9,1,right hand,1,right hand,0.9611184000968933
+3,"EEGNet-4,2",4,254,9,0,left hand,2,feet,0.5099753141403198
+3,"EEGNet-4,2",4,255,9,1,right hand,1,right hand,0.9577207565307617
+3,"EEGNet-4,2",4,256,9,3,tongue,3,tongue,0.9081960320472717
+3,"EEGNet-4,2",4,257,9,3,tongue,3,tongue,0.929414689540863
+3,"EEGNet-4,2",4,258,9,1,right hand,1,right hand,0.5326249599456787
+3,"EEGNet-4,2",4,259,9,1,right hand,1,right hand,0.9361322522163391
+3,"EEGNet-4,2",4,260,9,1,right hand,1,right hand,0.4838193953037262
+3,"EEGNet-4,2",4,261,9,1,right hand,3,tongue,0.5856792330741882
+3,"EEGNet-4,2",4,262,9,3,tongue,3,tongue,0.600563108921051
+3,"EEGNet-4,2",4,263,9,3,tongue,3,tongue,0.6125409007072449
+3,"EEGNet-4,2",4,264,9,2,feet,3,tongue,0.7701587677001953
+3,"EEGNet-4,2",4,265,9,3,tongue,3,tongue,0.48745447397232056
+3,"EEGNet-4,2",4,266,9,0,left hand,0,left hand,0.4318943917751312
+3,"EEGNet-4,2",4,267,9,1,right hand,1,right hand,0.7721065282821655
+3,"EEGNet-4,2",4,268,9,2,feet,2,feet,0.5504240393638611
+3,"EEGNet-4,2",4,269,9,1,right hand,3,tongue,0.5286823511123657
+3,"EEGNet-4,2",4,270,9,0,left hand,0,left hand,0.6052777767181396
+3,"EEGNet-4,2",4,271,9,3,tongue,3,tongue,0.7230210900306702
+3,"EEGNet-4,2",4,272,9,0,left hand,0,left hand,0.8280996680259705
+3,"EEGNet-4,2",4,273,9,3,tongue,2,feet,0.5614023208618164
+3,"EEGNet-4,2",4,274,9,0,left hand,1,right hand,0.6779301762580872
+3,"EEGNet-4,2",4,275,9,0,left hand,1,right hand,0.4700700640678406
+3,"EEGNet-4,2",4,276,9,0,left hand,2,feet,0.7258070707321167
+3,"EEGNet-4,2",4,277,9,0,left hand,2,feet,0.8556818962097168
+3,"EEGNet-4,2",4,278,9,2,feet,3,tongue,0.8410119414329529
+3,"EEGNet-4,2",4,279,9,2,feet,3,tongue,0.6789172291755676
+3,"EEGNet-4,2",4,280,9,3,tongue,3,tongue,0.9091448783874512
+3,"EEGNet-4,2",4,281,9,1,right hand,1,right hand,0.9878398776054382
+3,"EEGNet-4,2",4,282,9,2,feet,2,feet,0.3780682682991028
+3,"EEGNet-4,2",4,283,9,2,feet,2,feet,0.6046119928359985
+3,"EEGNet-4,2",4,284,9,2,feet,2,feet,0.8182903528213501
+3,"EEGNet-4,2",4,285,9,3,tongue,3,tongue,0.8666380047798157
+3,"EEGNet-4,2",4,286,9,2,feet,1,right hand,0.47009894251823425
+3,"EEGNet-4,2",4,287,9,0,left hand,1,right hand,0.5483596324920654
+3,"EEGNet-4,2",4,288,9,2,feet,1,right hand,0.5267283916473389
+3,"EEGNet-8,2",1,1,4,0,left hand,1,right hand,0.6173666715621948
+3,"EEGNet-8,2",1,2,4,1,right hand,1,right hand,0.6646089553833008
+3,"EEGNet-8,2",1,3,4,1,right hand,1,right hand,0.9504712224006653
+3,"EEGNet-8,2",1,4,4,0,left hand,0,left hand,0.5881367921829224
+3,"EEGNet-8,2",1,5,4,1,right hand,1,right hand,0.8451688885688782
+3,"EEGNet-8,2",1,6,4,0,left hand,0,left hand,0.9598269462585449
+3,"EEGNet-8,2",1,7,4,1,right hand,1,right hand,0.679440438747406
+3,"EEGNet-8,2",1,8,4,2,feet,2,feet,0.8740100860595703
+3,"EEGNet-8,2",1,9,4,1,right hand,1,right hand,0.7516054511070251
+3,"EEGNet-8,2",1,10,4,3,tongue,3,tongue,0.9907152652740479
+3,"EEGNet-8,2",1,11,4,0,left hand,0,left hand,0.8498878479003906
+3,"EEGNet-8,2",1,12,4,2,feet,1,right hand,0.8556215763092041
+3,"EEGNet-8,2",1,13,4,1,right hand,1,right hand,0.8381704092025757
+3,"EEGNet-8,2",1,14,4,0,left hand,0,left hand,0.9412274956703186
+3,"EEGNet-8,2",1,15,4,3,tongue,3,tongue,0.9933214783668518
+3,"EEGNet-8,2",1,16,4,3,tongue,1,right hand,0.7473313212394714
+3,"EEGNet-8,2",1,17,4,3,tongue,2,feet,0.5908240079879761
+3,"EEGNet-8,2",1,18,4,3,tongue,2,feet,0.8700512051582336
+3,"EEGNet-8,2",1,19,4,3,tongue,3,tongue,0.9066144824028015
+3,"EEGNet-8,2",1,20,4,0,left hand,0,left hand,0.5623417496681213
+3,"EEGNet-8,2",1,21,4,2,feet,1,right hand,0.3850417137145996
+3,"EEGNet-8,2",1,22,4,1,right hand,1,right hand,0.5690751671791077
+3,"EEGNet-8,2",1,23,4,0,left hand,0,left hand,0.9340893626213074
+3,"EEGNet-8,2",1,24,4,0,left hand,0,left hand,0.909218966960907
+3,"EEGNet-8,2",1,25,4,2,feet,0,left hand,0.43058326840400696
+3,"EEGNet-8,2",1,26,4,3,tongue,3,tongue,0.9688687324523926
+3,"EEGNet-8,2",1,27,4,0,left hand,0,left hand,0.972804605960846
+3,"EEGNet-8,2",1,28,4,2,feet,2,feet,0.8170722723007202
+3,"EEGNet-8,2",1,29,4,2,feet,2,feet,0.8871999979019165
+3,"EEGNet-8,2",1,30,4,2,feet,2,feet,0.5126788020133972
+3,"EEGNet-8,2",1,31,4,0,left hand,0,left hand,0.8374741077423096
+3,"EEGNet-8,2",1,32,4,1,right hand,1,right hand,0.9718466401100159
+3,"EEGNet-8,2",1,33,4,0,left hand,0,left hand,0.797247052192688
+3,"EEGNet-8,2",1,34,4,1,right hand,1,right hand,0.8715894222259521
+3,"EEGNet-8,2",1,35,4,1,right hand,1,right hand,0.7652803063392639
+3,"EEGNet-8,2",1,36,4,0,left hand,0,left hand,0.926949143409729
+3,"EEGNet-8,2",1,37,4,1,right hand,1,right hand,0.8990736603736877
+3,"EEGNet-8,2",1,38,4,2,feet,2,feet,0.9460671544075012
+3,"EEGNet-8,2",1,39,4,1,right hand,0,left hand,0.5279929041862488
+3,"EEGNet-8,2",1,40,4,2,feet,2,feet,0.6863164901733398
+3,"EEGNet-8,2",1,41,4,2,feet,1,right hand,0.6305577754974365
+3,"EEGNet-8,2",1,42,4,3,tongue,3,tongue,0.9758859276771545
+3,"EEGNet-8,2",1,43,4,2,feet,2,feet,0.9054446816444397
+3,"EEGNet-8,2",1,44,4,2,feet,2,feet,0.7588424682617188
+3,"EEGNet-8,2",1,45,4,3,tongue,3,tongue,0.915964663028717
+3,"EEGNet-8,2",1,46,4,3,tongue,3,tongue,0.9971306920051575
+3,"EEGNet-8,2",1,47,4,3,tongue,3,tongue,0.8046996593475342
+3,"EEGNet-8,2",1,48,4,3,tongue,0,left hand,0.4851653575897217
+3,"EEGNet-8,2",1,49,5,3,tongue,3,tongue,0.8454838395118713
+3,"EEGNet-8,2",1,50,5,2,feet,0,left hand,0.43278345465660095
+3,"EEGNet-8,2",1,51,5,1,right hand,1,right hand,0.6822411417961121
+3,"EEGNet-8,2",1,52,5,0,left hand,1,right hand,0.5558661222457886
+3,"EEGNet-8,2",1,53,5,0,left hand,0,left hand,0.7986863255500793
+3,"EEGNet-8,2",1,54,5,1,right hand,1,right hand,0.9850268959999084
+3,"EEGNet-8,2",1,55,5,2,feet,3,tongue,0.46300265192985535
+3,"EEGNet-8,2",1,56,5,3,tongue,3,tongue,0.9921424388885498
+3,"EEGNet-8,2",1,57,5,1,right hand,1,right hand,0.9117587208747864
+3,"EEGNet-8,2",1,58,5,2,feet,2,feet,0.7221842408180237
+3,"EEGNet-8,2",1,59,5,0,left hand,0,left hand,0.5874104499816895
+3,"EEGNet-8,2",1,60,5,0,left hand,0,left hand,0.88496333360672
+3,"EEGNet-8,2",1,61,5,0,left hand,3,tongue,0.4607696235179901
+3,"EEGNet-8,2",1,62,5,3,tongue,3,tongue,0.9929051995277405
+3,"EEGNet-8,2",1,63,5,1,right hand,1,right hand,0.8511090278625488
+3,"EEGNet-8,2",1,64,5,1,right hand,1,right hand,0.7981634736061096
+3,"EEGNet-8,2",1,65,5,0,left hand,0,left hand,0.850276529788971
+3,"EEGNet-8,2",1,66,5,0,left hand,0,left hand,0.7645541429519653
+3,"EEGNet-8,2",1,67,5,2,feet,2,feet,0.4449276924133301
+3,"EEGNet-8,2",1,68,5,0,left hand,0,left hand,0.9211853742599487
+3,"EEGNet-8,2",1,69,5,1,right hand,1,right hand,0.8500968813896179
+3,"EEGNet-8,2",1,70,5,3,tongue,3,tongue,0.996993899345398
+3,"EEGNet-8,2",1,71,5,3,tongue,3,tongue,0.9723511934280396
+3,"EEGNet-8,2",1,72,5,2,feet,0,left hand,0.5887683033943176
+3,"EEGNet-8,2",2,73,5,0,left hand,0,left hand,0.8563090562820435
+3,"EEGNet-8,2",2,74,5,3,tongue,3,tongue,0.5059784650802612
+3,"EEGNet-8,2",2,75,5,3,tongue,3,tongue,0.6400331854820251
+3,"EEGNet-8,2",2,76,5,1,right hand,1,right hand,0.7991734743118286
+3,"EEGNet-8,2",2,77,5,3,tongue,3,tongue,0.9353391528129578
+3,"EEGNet-8,2",2,78,5,3,tongue,3,tongue,0.7172353863716125
+3,"EEGNet-8,2",2,79,5,1,right hand,1,right hand,0.8851175904273987
+3,"EEGNet-8,2",2,80,5,0,left hand,0,left hand,0.7757041454315186
+3,"EEGNet-8,2",2,81,5,1,right hand,1,right hand,0.8757203817367554
+3,"EEGNet-8,2",2,82,5,2,feet,2,feet,0.7974259257316589
+3,"EEGNet-8,2",2,83,5,2,feet,2,feet,0.6902686953544617
+3,"EEGNet-8,2",2,84,5,2,feet,2,feet,0.44292378425598145
+3,"EEGNet-8,2",2,85,5,3,tongue,3,tongue,0.9371606111526489
+3,"EEGNet-8,2",2,86,5,2,feet,2,feet,0.8011758327484131
+3,"EEGNet-8,2",2,87,5,0,left hand,0,left hand,0.47180482745170593
+3,"EEGNet-8,2",2,88,5,3,tongue,3,tongue,0.9567565321922302
+3,"EEGNet-8,2",2,89,5,1,right hand,1,right hand,0.9604645371437073
+3,"EEGNet-8,2",2,90,5,2,feet,0,left hand,0.5358039736747742
+3,"EEGNet-8,2",2,91,5,1,right hand,1,right hand,0.9753652215003967
+3,"EEGNet-8,2",2,92,5,2,feet,3,tongue,0.6083324551582336
+3,"EEGNet-8,2",2,93,5,3,tongue,3,tongue,0.9441715478897095
+3,"EEGNet-8,2",2,94,5,1,right hand,1,right hand,0.9339995980262756
+3,"EEGNet-8,2",2,95,5,2,feet,2,feet,0.90705806016922
+3,"EEGNet-8,2",2,96,5,0,left hand,0,left hand,0.9392558932304382
+3,"EEGNet-8,2",2,97,6,0,left hand,0,left hand,0.44949448108673096
+3,"EEGNet-8,2",2,98,6,0,left hand,0,left hand,0.6942387819290161
+3,"EEGNet-8,2",2,99,6,3,tongue,2,feet,0.5466604828834534
+3,"EEGNet-8,2",2,100,6,1,right hand,1,right hand,0.9337083697319031
+3,"EEGNet-8,2",2,101,6,0,left hand,0,left hand,0.6640549302101135
+3,"EEGNet-8,2",2,102,6,2,feet,2,feet,0.5635380148887634
+3,"EEGNet-8,2",2,103,6,0,left hand,0,left hand,0.61104416847229
+3,"EEGNet-8,2",2,104,6,2,feet,2,feet,0.41003844141960144
+3,"EEGNet-8,2",2,105,6,1,right hand,1,right hand,0.6939306855201721
+3,"EEGNet-8,2",2,106,6,3,tongue,3,tongue,0.7320854663848877
+3,"EEGNet-8,2",2,107,6,0,left hand,0,left hand,0.6209809184074402
+3,"EEGNet-8,2",2,108,6,2,feet,2,feet,0.7467498779296875
+3,"EEGNet-8,2",2,109,6,2,feet,2,feet,0.9095166921615601
+3,"EEGNet-8,2",2,110,6,0,left hand,0,left hand,0.7527527213096619
+3,"EEGNet-8,2",2,111,6,2,feet,2,feet,0.8908205628395081
+3,"EEGNet-8,2",2,112,6,1,right hand,1,right hand,0.7980282306671143
+3,"EEGNet-8,2",2,113,6,3,tongue,3,tongue,0.769320547580719
+3,"EEGNet-8,2",2,114,6,3,tongue,3,tongue,0.9932643175125122
+3,"EEGNet-8,2",2,115,6,3,tongue,3,tongue,0.9086319208145142
+3,"EEGNet-8,2",2,116,6,2,feet,2,feet,0.9015771150588989
+3,"EEGNet-8,2",2,117,6,0,left hand,0,left hand,0.7366087436676025
+3,"EEGNet-8,2",2,118,6,3,tongue,3,tongue,0.6079421639442444
+3,"EEGNet-8,2",2,119,6,1,right hand,1,right hand,0.9523321390151978
+3,"EEGNet-8,2",2,120,6,3,tongue,3,tongue,0.8651690483093262
+3,"EEGNet-8,2",2,121,6,1,right hand,1,right hand,0.9640229940414429
+3,"EEGNet-8,2",2,122,6,0,left hand,0,left hand,0.5521888136863708
+3,"EEGNet-8,2",2,123,6,2,feet,2,feet,0.9746562242507935
+3,"EEGNet-8,2",2,124,6,1,right hand,2,feet,0.7561571002006531
+3,"EEGNet-8,2",2,125,6,0,left hand,0,left hand,0.8487864136695862
+3,"EEGNet-8,2",2,126,6,2,feet,2,feet,0.635589063167572
+3,"EEGNet-8,2",2,127,6,2,feet,3,tongue,0.5446783900260925
+3,"EEGNet-8,2",2,128,6,0,left hand,0,left hand,0.6270443797111511
+3,"EEGNet-8,2",2,129,6,2,feet,2,feet,0.875053882598877
+3,"EEGNet-8,2",2,130,6,3,tongue,3,tongue,0.4824669361114502
+3,"EEGNet-8,2",2,131,6,3,tongue,2,feet,0.7989622354507446
+3,"EEGNet-8,2",2,132,6,1,right hand,1,right hand,0.5368831157684326
+3,"EEGNet-8,2",2,133,6,0,left hand,0,left hand,0.8946292996406555
+3,"EEGNet-8,2",2,134,6,1,right hand,1,right hand,0.6805022358894348
+3,"EEGNet-8,2",2,135,6,3,tongue,3,tongue,0.8429819941520691
+3,"EEGNet-8,2",2,136,6,1,right hand,1,right hand,0.7753539085388184
+3,"EEGNet-8,2",2,137,6,3,tongue,3,tongue,0.5237175822257996
+3,"EEGNet-8,2",2,138,6,2,feet,2,feet,0.7023814916610718
+3,"EEGNet-8,2",2,139,6,1,right hand,1,right hand,0.9565113186836243
+3,"EEGNet-8,2",2,140,6,1,right hand,1,right hand,0.6061311364173889
+3,"EEGNet-8,2",2,141,6,1,right hand,1,right hand,0.9115426540374756
+3,"EEGNet-8,2",2,142,6,2,feet,2,feet,0.6881619095802307
+3,"EEGNet-8,2",2,143,6,3,tongue,3,tongue,0.8102865219116211
+3,"EEGNet-8,2",2,144,6,0,left hand,0,left hand,0.6664906144142151
+3,"EEGNet-8,2",3,145,7,1,right hand,1,right hand,0.8428003191947937
+3,"EEGNet-8,2",3,146,7,3,tongue,0,left hand,0.49572864174842834
+3,"EEGNet-8,2",3,147,7,0,left hand,0,left hand,0.9454550743103027
+3,"EEGNet-8,2",3,148,7,2,feet,2,feet,0.605582594871521
+3,"EEGNet-8,2",3,149,7,2,feet,2,feet,0.6950519680976868
+3,"EEGNet-8,2",3,150,7,3,tongue,3,tongue,0.9990997314453125
+3,"EEGNet-8,2",3,151,7,0,left hand,0,left hand,0.8803894519805908
+3,"EEGNet-8,2",3,152,7,0,left hand,0,left hand,0.9158114790916443
+3,"EEGNet-8,2",3,153,7,2,feet,2,feet,0.7907668948173523
+3,"EEGNet-8,2",3,154,7,1,right hand,1,right hand,0.8601756691932678
+3,"EEGNet-8,2",3,155,7,3,tongue,3,tongue,0.9114758968353271
+3,"EEGNet-8,2",3,156,7,3,tongue,3,tongue,0.91405189037323
+3,"EEGNet-8,2",3,157,7,3,tongue,3,tongue,0.7581796050071716
+3,"EEGNet-8,2",3,158,7,1,right hand,1,right hand,0.8081684112548828
+3,"EEGNet-8,2",3,159,7,0,left hand,0,left hand,0.9556757211685181
+3,"EEGNet-8,2",3,160,7,2,feet,2,feet,0.5384618043899536
+3,"EEGNet-8,2",3,161,7,1,right hand,1,right hand,0.41724562644958496
+3,"EEGNet-8,2",3,162,7,3,tongue,3,tongue,0.9537017345428467
+3,"EEGNet-8,2",3,163,7,0,left hand,0,left hand,0.9369794130325317
+3,"EEGNet-8,2",3,164,7,3,tongue,2,feet,0.7089021801948547
+3,"EEGNet-8,2",3,165,7,2,feet,2,feet,0.5471495985984802
+3,"EEGNet-8,2",3,166,7,1,right hand,1,right hand,0.6292111873626709
+3,"EEGNet-8,2",3,167,7,3,tongue,3,tongue,0.7264948487281799
+3,"EEGNet-8,2",3,168,7,3,tongue,3,tongue,0.8281564116477966
+3,"EEGNet-8,2",3,169,7,0,left hand,0,left hand,0.9497508406639099
+3,"EEGNet-8,2",3,170,7,1,right hand,1,right hand,0.9455313682556152
+3,"EEGNet-8,2",3,171,7,1,right hand,1,right hand,0.7936065196990967
+3,"EEGNet-8,2",3,172,7,2,feet,2,feet,0.7001882195472717
+3,"EEGNet-8,2",3,173,7,3,tongue,3,tongue,0.997080385684967
+3,"EEGNet-8,2",3,174,7,1,right hand,1,right hand,0.5588825345039368
+3,"EEGNet-8,2",3,175,7,0,left hand,0,left hand,0.9565214514732361
+3,"EEGNet-8,2",3,176,7,0,left hand,0,left hand,0.9179209470748901
+3,"EEGNet-8,2",3,177,7,3,tongue,3,tongue,0.493150532245636
+3,"EEGNet-8,2",3,178,7,1,right hand,1,right hand,0.9464942216873169
+3,"EEGNet-8,2",3,179,7,0,left hand,3,tongue,0.7381118535995483
+3,"EEGNet-8,2",3,180,7,2,feet,2,feet,0.6879944205284119
+3,"EEGNet-8,2",3,181,7,1,right hand,1,right hand,0.8954931497573853
+3,"EEGNet-8,2",3,182,7,1,right hand,1,right hand,0.6757275462150574
+3,"EEGNet-8,2",3,183,7,2,feet,2,feet,0.5135043859481812
+3,"EEGNet-8,2",3,184,7,0,left hand,0,left hand,0.9418792128562927
+3,"EEGNet-8,2",3,185,7,3,tongue,3,tongue,0.9692910313606262
+3,"EEGNet-8,2",3,186,7,2,feet,3,tongue,0.5980642437934875
+3,"EEGNet-8,2",3,187,7,2,feet,2,feet,0.597875714302063
+3,"EEGNet-8,2",3,188,7,2,feet,1,right hand,0.4589601755142212
+3,"EEGNet-8,2",3,189,7,2,feet,2,feet,0.57802414894104
+3,"EEGNet-8,2",3,190,7,0,left hand,0,left hand,0.9637511968612671
+3,"EEGNet-8,2",3,191,7,1,right hand,1,right hand,0.8733950257301331
+3,"EEGNet-8,2",3,192,7,0,left hand,0,left hand,0.9400587677955627
+3,"EEGNet-8,2",3,193,8,1,right hand,1,right hand,0.6444286704063416
+3,"EEGNet-8,2",3,194,8,0,left hand,0,left hand,0.6623082756996155
+3,"EEGNet-8,2",3,195,8,0,left hand,0,left hand,0.8297519683837891
+3,"EEGNet-8,2",3,196,8,2,feet,0,left hand,0.8177686929702759
+3,"EEGNet-8,2",3,197,8,2,feet,0,left hand,0.7640610337257385
+3,"EEGNet-8,2",3,198,8,1,right hand,1,right hand,0.643324613571167
+3,"EEGNet-8,2",3,199,8,2,feet,2,feet,0.40106284618377686
+3,"EEGNet-8,2",3,200,8,3,tongue,1,right hand,0.37145137786865234
+3,"EEGNet-8,2",3,201,8,0,left hand,0,left hand,0.7457336187362671
+3,"EEGNet-8,2",3,202,8,3,tongue,3,tongue,0.5414454340934753
+3,"EEGNet-8,2",3,203,8,0,left hand,0,left hand,0.6455127000808716
+3,"EEGNet-8,2",3,204,8,0,left hand,0,left hand,0.9554049968719482
+3,"EEGNet-8,2",3,205,8,1,right hand,1,right hand,0.9017811417579651
+3,"EEGNet-8,2",3,206,8,3,tongue,3,tongue,0.6726722717285156
+3,"EEGNet-8,2",3,207,8,2,feet,2,feet,0.710972785949707
+3,"EEGNet-8,2",3,208,8,1,right hand,1,right hand,0.9649609327316284
+3,"EEGNet-8,2",3,209,8,3,tongue,3,tongue,0.5100061893463135
+3,"EEGNet-8,2",3,210,8,2,feet,2,feet,0.516394317150116
+3,"EEGNet-8,2",3,211,8,3,tongue,0,left hand,0.40691593289375305
+3,"EEGNet-8,2",3,212,8,2,feet,3,tongue,0.6344366669654846
+3,"EEGNet-8,2",3,213,8,3,tongue,3,tongue,0.45151734352111816
+3,"EEGNet-8,2",3,214,8,1,right hand,1,right hand,0.9136725068092346
+3,"EEGNet-8,2",3,215,8,1,right hand,1,right hand,0.9067546129226685
+3,"EEGNet-8,2",3,216,8,3,tongue,3,tongue,0.8816279768943787

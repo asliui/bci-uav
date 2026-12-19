@@ -1,0 +1,2 @@
+subject,model,n_test,n_artifact_flags_retained,accuracy,kappa,macro_f1
+1,"EEGNet-8,2",288,7,0.28125,0.04166666666666663,0.2086309736055974

@@ -1,0 +1,47 @@
+﻿{
+    "status":  "aborted_preprocessing_mismatch",
+    "analysis":  "paper SMR within-subject four-fold blockwise CV",
+    "started_at":  "2026-12-18T23:04:16.824232+03:00",
+    "subjects":  [
+                     1,
+                     2,
+                     3,
+                     4,
+                     5,
+                     6,
+                     7,
+                     8,
+                     9
+                 ],
+    "raw_dataset":  "BCI Competition IV-2a (MOABB BNCI2014_001 MAT files)",
+    "source_sampling_rate_hz":  250,
+    "model_sampling_rate_hz":  128.0,
+    "channels":  22,
+    "classes":  [
+                    "left hand",
+                    "right hand",
+                    "feet",
+                    "tongue"
+                ],
+    "bandpass_hz":  [
+                        4.0,
+                        40.0
+                    ],
+    "cue_relative_epoch_seconds":  [
+                                       0.5,
+                                       2.5
+                                   ],
+    "temporal_kernel_samples":  32,
+    "dropout":  0.5,
+    "cv_folds":  4,
+    "block_definition":  "Concatenate the six imagery runs in recording order and split 288 trials into four consecutive equal blocks of 72.",
+    "fold_assignment":  "Two blocks train, the next cyclic block validates, and the remaining block tests; each block tests once.",
+    "max_epochs":  500,
+    "batch_size":  16,
+    "optimizer":  "Adam",
+    "loss":  "categorical_crossentropy",
+    "validation_checkpoint":  "restore the epoch with minimum validation loss",
+    "artifact_flags":  "retained and recorded, not used as class labels",
+    "stopped_at":  "2026-12-18T23:55:42.9154949+03:00",
+    "note":  "Do not use these partial folds as a paper reproduction: code used zero-phase FIR and omitted the paper-reported causal 3rd-order Butterworth filter and exponential moving-average standardization (decay 0.999)."
+}

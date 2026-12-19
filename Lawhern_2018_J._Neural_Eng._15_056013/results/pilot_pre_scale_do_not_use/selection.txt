@@ -1,0 +1,2 @@
+Selected using mean subject-level Cohen's kappa on session T only: EEGNet-8,2 (F1=8, D=2).
+Session E was not used for model selection.

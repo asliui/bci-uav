@@ -1,0 +1,55 @@
+﻿{
+    "status":  "interrupted",
+    "started_at":  "2026-12-18T18:45:25.316898+03:00",
+    "subjects":  [
+                     1,
+                     2,
+                     3,
+                     4,
+                     5,
+                     6,
+                     7,
+                     8,
+                     9
+                 ],
+    "dataset_dir":  "C:\\Users\\Emirhan\\Desktop\\bci-uav\\data\\mne_data\\MNE-bnci-data\\~bci\\database\\001-2014",
+    "sampling_rate_hz":  250,
+    "channels":  22,
+    "classes":  [
+                    "left hand",
+                    "right hand",
+                    "feet",
+                    "tongue"
+                ],
+    "filter_hz":  [
+                      4.0,
+                      38.0
+                  ],
+    "filter_phase":  "minimum",
+    "filter_type":  "FIR, firwin, continuous runs",
+    "epoch_seconds_after_marker":  [
+                                       2.5,
+                                       5.5
+                                   ],
+    "random_seed":  42,
+    "cv_folds":  5,
+    "models":  [
+                   {
+                       "name":  "EEGNet-4,2",
+                       "F1":  4,
+                       "D":  2
+                   },
+                   {
+                       "name":  "EEGNet-8,2",
+                       "F1":  8,
+                       "D":  2
+                   }
+               ],
+    "max_epochs":  500,
+    "early_stopping_patience":  50,
+    "temporal_kernel_samples":  64,
+    "model_input_units":  "microvolts",
+    "artifact_flagged_trials":  "retained",
+    "interrupted_at":  "2026-12-18T22:58:12.9972599+03:00",
+    "interruption_reason":  "Stopped because this run uses a project-specific protocol and is not a paper-protocol reproduction."
+}

@@ -1,0 +1,2 @@
+analysis,model,subjects_or_targets,folds,accuracy_mean,accuracy_2se,accuracy_fold_std
+within,FBCSP,1,4,0.7638888888888888,0.049430917833478305,0.049430917833478305

@@ -1,0 +1,30 @@
+Run directory: C:\Users\Emirhan\Desktop\bci-uav\Lawhern_2018_J._Neural_Eng._15_056013\results\paper_smr\within_20261218_230416
+Analysis: paper SMR within-subject four-fold blockwise CV.
+Test blocks are never used for validation or model selection.
+subject=1 session=T shape=(288, 22, 257) class_counts=[72, 72, 72, 72] artifact_flags=15
+subject=1 model=EEGNet-4,2 fold=1/4 epochs=500 best_epoch=441 accuracy=0.667 kappa=0.557 elapsed=96.8s
+subject=1 model=EEGNet-4,2 fold=2/4 epochs=500 best_epoch=283 accuracy=0.486 kappa=0.318 elapsed=93.8s
+subject=1 model=EEGNet-4,2 fold=3/4 epochs=500 best_epoch=468 accuracy=0.736 kappa=0.646 elapsed=93.3s
+subject=1 model=EEGNet-4,2 fold=4/4 epochs=500 best_epoch=451 accuracy=0.653 kappa=0.544 elapsed=94.4s
+subject=1 model=EEGNet-8,2 fold=1/4 epochs=500 best_epoch=467 accuracy=0.653 kappa=0.539 elapsed=131.4s
+subject=1 model=EEGNet-8,2 fold=2/4 epochs=500 best_epoch=306 accuracy=0.694 kappa=0.594 elapsed=130.9s
+subject=1 model=EEGNet-8,2 fold=3/4 epochs=500 best_epoch=487 accuracy=0.597 kappa=0.465 elapsed=133.0s
+subject=1 model=EEGNet-8,2 fold=4/4 epochs=500 best_epoch=455 accuracy=0.708 kappa=0.613 elapsed=134.7s
+subject=2 session=T shape=(288, 22, 257) class_counts=[72, 72, 72, 72] artifact_flags=18
+subject=2 model=EEGNet-4,2 fold=1/4 epochs=500 best_epoch=185 accuracy=0.375 kappa=0.171 elapsed=132.8s
+subject=2 model=EEGNet-4,2 fold=2/4 epochs=500 best_epoch=372 accuracy=0.472 kappa=0.289 elapsed=129.9s
+subject=2 model=EEGNet-4,2 fold=3/4 epochs=500 best_epoch=327 accuracy=0.417 kappa=0.220 elapsed=128.4s
+subject=2 model=EEGNet-4,2 fold=4/4 epochs=500 best_epoch=97 accuracy=0.306 kappa=0.076 elapsed=129.2s
+subject=2 model=EEGNet-8,2 fold=1/4 epochs=500 best_epoch=118 accuracy=0.431 kappa=0.238 elapsed=141.8s
+subject=2 model=EEGNet-8,2 fold=2/4 epochs=500 best_epoch=188 accuracy=0.528 kappa=0.367 elapsed=141.0s
+subject=2 model=EEGNet-8,2 fold=3/4 epochs=500 best_epoch=154 accuracy=0.444 kappa=0.256 elapsed=140.8s
+subject=2 model=EEGNet-8,2 fold=4/4 epochs=500 best_epoch=220 accuracy=0.389 kappa=0.185 elapsed=140.7s
+subject=3 session=T shape=(288, 22, 257) class_counts=[72, 72, 72, 72] artifact_flags=18
+subject=3 model=EEGNet-4,2 fold=1/4 epochs=500 best_epoch=499 accuracy=0.806 kappa=0.739 elapsed=129.2s
+subject=3 model=EEGNet-4,2 fold=2/4 epochs=500 best_epoch=487 accuracy=0.806 kappa=0.741 elapsed=128.8s
+subject=3 model=EEGNet-4,2 fold=3/4 epochs=500 best_epoch=490 accuracy=0.778 kappa=0.703 elapsed=129.0s
+subject=3 model=EEGNet-4,2 fold=4/4 epochs=500 best_epoch=466 accuracy=0.611 kappa=0.484 elapsed=129.4s
+subject=3 model=EEGNet-8,2 fold=1/4 epochs=500 best_epoch=497 accuracy=0.792 kappa=0.721 elapsed=140.3s
+subject=3 model=EEGNet-8,2 fold=2/4 epochs=500 best_epoch=451 accuracy=0.917 kappa=0.889 elapsed=141.4s
+subject=3 model=EEGNet-8,2 fold=3/4 epochs=500 best_epoch=452 accuracy=0.861 kappa=0.815 elapsed=141.4s
+STOPPED: preprocessing did not match the paper; these partial folds are retained for audit only and are not paper-comparable.
